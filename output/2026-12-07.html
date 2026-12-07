@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morning Briefing · Monday, 7 December 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:        #0d0d0d;
+      --surface:   #161616;
+      --surface2:  #1e1e1e;
+      --border:    rgba(255,255,255,0.07);
+      --border2:   rgba(255,255,255,0.13);
+      --text:      #f0ede7;
+      --muted:     #b0ada5;
+      --faint:     #7a7870;
+      --accent:    #c8a96e;
+      --accent2:   #4a8fa8;
+      --up:        #5aaa78;
+      --down:      #c26060;
+      --flat:      #7a7870;
+      --ff-serif:  'Playfair Display', Georgia, serif;
+      --ff-sans:   'DM Sans', system-ui, sans-serif;
+      --ff-mono:   'DM Mono', monospace;
+      --r:         6px;
+    }
+
+    html { background: var(--bg); color: var(--text); font-family: var(--ff-sans); font-size: 15px; line-height: 1.6; }
+    body { min-height: 100vh; }
+
+    /* ─── Layout ─────────────────────────────── */
+    .page { max-width: 1200px; margin: 0 auto; padding: 0 2rem 4rem; }
+
+    /* ─── Masthead ────────────────────────────── */
+    .masthead {
+      border-bottom: 1px solid var(--border2);
+      padding: 2.5rem 0 1.5rem;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .masthead-title {
+      font-family: var(--ff-serif);
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      line-height: 1.1;
+    }
+    .masthead-title em { color: var(--accent); font-style: italic; }
+    .masthead-meta {
+      text-align: right;
+      font-size: 0.75rem;
+      color: var(--muted);
+      font-family: var(--ff-mono);
+      letter-spacing: 0.05em;
+      line-height: 1.7;
+    }
+    .masthead-meta .live-dot {
+      display: inline-block;
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--up);
+      margin-right: 5px;
+      vertical-align: middle;
+      animation: pulse 2s ease-in-out infinite;
+    }
+    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.3} }
+
+    /* ─── Section headings ────────────────────── */
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin: 2.5rem 0 1rem;
+    }
+    .section-head h2 {
+      font-family: var(--ff-mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+      text-transform: uppercase;
+      font-weight: 400;
+    }
+    .section-head::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    /* ─── Markets ─────────────────────────────── */
+    .markets-tabs { display: flex; gap: 0; margin-bottom: 1rem; border-bottom: 1px solid var(--border); }
+    .tab-btn {
+      background: none; border: none; color: var(--muted); cursor: pointer;
+      font-family: var(--ff-mono); font-size: 0.7rem; letter-spacing: 0.08em;
+      text-transform: uppercase; padding: 0.5rem 1rem; border-bottom: 2px solid transparent;
+      transition: color .15s, border-color .15s; margin-bottom: -1px;
+    }
+    .tab-btn.active { color: var(--accent); border-bottom-color: var(--accent); }
+    .tab-btn:hover:not(.active) { color: var(--text); }
+
+    .tab-panel { display: none; }
+    .tab-panel.active { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; }
+
+    .market-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      padding: 0.85rem 1rem;
+      transition: border-color .15s;
+    }
+    .market-card:hover { border-color: var(--border2); }
+    .market-label { font-size: 0.68rem; color: var(--muted); font-family: var(--ff-mono); letter-spacing: 0.05em; margin-bottom: 0.35rem; }
+    .market-price { font-size: 1.15rem; font-weight: 500; color: var(--text); font-variant-numeric: tabular-nums; }
+    .market-change { font-size: 0.72rem; font-family: var(--ff-mono); margin-top: 0.25rem; }
+    .market-change.up   { color: var(--up); }
+    .market-change.down { color: var(--down); }
+    .market-change.flat { color: var(--flat); }
+
+    /* ─── AI Briefing ─────────────────────────── */
+    .briefing {
+      border: 1px solid var(--border2);
+      border-left: 3px solid var(--accent);
+      background: var(--surface);
+      border-radius: 0 var(--r) var(--r) 0;
+      padding: 1.4rem 1.6rem;
+      margin: 2rem 0;
+    }
+    .briefing-label {
+      font-family: var(--ff-mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+    .briefing-text {
+      font-family: var(--ff-serif);
+      font-size: 1.05rem;
+      line-height: 1.75;
+      color: var(--text);
+    }
+
+    /* ─── News tabs ───────────────────────────── */
+    .news-tabs-bar {
+      display: flex;
+      gap: 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .news-tab-btn {
+      background: none; border: none; color: var(--muted); cursor: pointer;
+      font-family: var(--ff-mono); font-size: 0.7rem; letter-spacing: 0.08em;
+      text-transform: uppercase; padding: 0.6rem 1.1rem; border-bottom: 2px solid transparent;
+      transition: color .15s, border-color .15s; margin-bottom: -1px;
+      display: flex; align-items: center; gap: 0.45rem;
+    }
+    .news-tab-btn.active { color: var(--accent); border-bottom-color: var(--accent); }
+    .news-tab-btn:hover:not(.active) { color: var(--text); }
+    .tab-count {
+      font-size: 0.6rem;
+      background: var(--surface2);
+      border: 1px solid var(--border2);
+      border-radius: 9px;
+      padding: 1px 5px;
+      letter-spacing: 0;
+      color: var(--faint);
+    }
+    .news-tab-btn.active .tab-count { color: var(--accent); border-color: rgba(200,169,110,0.3); }
+
+    .news-tab-panel { display: none; padding-top: 1rem; }
+    .news-tab-panel.active { display: block; }
+
+    .col-digest {
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.65;
+      padding: 0.75rem 0.85rem;
+      border-left: 2px solid var(--border2);
+      margin-bottom: 0.75rem;
+      font-style: italic;
+    }
+
+    .news-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    @media (max-width: 720px) { .news-grid { grid-template-columns: 1fr; } }
+
+    /* ─── Story cards ─────────────────────────── */
+    .story {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      padding: 0.85rem 1rem;
+      text-decoration: none;
+      display: block;
+      transition: background .15s, border-color .15s, transform .1s;
+    }
+    .story:hover {
+      background: var(--surface2);
+      border-color: var(--border2);
+      transform: translateX(2px);
+    }
+    .story-source {
+      font-size: 0.65rem;
+      font-family: var(--ff-mono);
+      letter-spacing: 0.07em;
+      color: var(--faint);
+      text-transform: uppercase;
+      margin-bottom: 0.35rem;
+    }
+    .story-title {
+      font-size: 0.9rem;
+      font-weight: 400;
+      color: var(--text);
+      line-height: 1.45;
+    }
+    .story-summary {
+      font-size: 0.8rem;
+      color: var(--muted);
+      line-height: 1.55;
+      margin-top: 0.35rem;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* ─── Economist cards ─────────────────────── */
+    .econ-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      padding: 1rem 1.1rem;
+      text-decoration: none;
+      display: block;
+      transition: background .15s, border-color .15s;
+    }
+    .econ-card:hover { background: var(--surface2); border-color: var(--border2); }
+    .econ-cat {
+      font-size: 0.62rem; font-family: var(--ff-mono); letter-spacing: 0.1em;
+      color: var(--accent2); text-transform: uppercase; margin-bottom: 0.4rem;
+    }
+    .econ-title {
+      font-family: var(--ff-serif);
+      font-size: 0.9rem;
+      line-height: 1.4;
+      color: var(--text);
+      margin-bottom: 0.35rem;
+    }
+    .econ-summary { font-size: 0.8rem; color: var(--muted); line-height: 1.55; }
+
+    /* ─── Bypass toggle ─────────────────────── */
+    .bypass-btn {
+      background: none;
+      border: 1px solid var(--border2);
+      border-radius: var(--r);
+      color: var(--faint);
+      cursor: pointer;
+      font-family: var(--ff-mono);
+      font-size: 0.6rem;
+      letter-spacing: 0.1em;
+      padding: 0.3rem 0.65rem;
+      text-transform: uppercase;
+      transition: color .15s, border-color .15s, background .15s;
+      margin-top: 0.6rem;
+      display: inline-block;
+    }
+    .bypass-btn:hover { color: var(--muted); border-color: var(--border2); }
+    .bypass-btn.active {
+      color: var(--accent);
+      border-color: rgba(200,169,110,0.45);
+      background: rgba(200,169,110,0.07);
+    }
+
+    /* ─── Source warning ─────────────────────── */
+    .source-warning {
+      font-size: 0.72rem;
+      font-family: var(--ff-mono);
+      color: var(--down);
+      background: rgba(194, 96, 96, 0.08);
+      border: 1px solid rgba(194, 96, 96, 0.25);
+      border-radius: var(--r);
+      padding: 0.5rem 0.85rem;
+      margin-bottom: 1rem;
+    }
+
+    /* ─── Footer ──────────────────────────────── */
+    .footer {
+      border-top: 1px solid var(--border);
+      margin-top: 3rem;
+      padding-top: 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.7rem;
+      color: var(--faint);
+      font-family: var(--ff-mono);
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ── Masthead ── -->
+  <header class="masthead">
+    <h1 class="masthead-title">Morning<br><em>Briefing</em></h1>
+    <div class="masthead-meta">
+      <span class="live-dot"></span>DAILY BRIEF<br>
+      Monday, 7 December 2026<br>
+      10:56 SGT<br>
+      Singapore &amp; Global<br>
+      <button id="bypass-btn" class="bypass-btn" onclick="toggleBypass()">⬡ bypass off</button>
+    </div>
+  </header>
+
+  <!-- ── Source failures ── -->
+  
+  <div class="source-warning">Sources unavailable today: AP News · Reuters</div>
+  
+
+  <!-- ── AI Briefing ── -->
+  
+
+  <!-- ── Markets ── -->
+  <div class="section-head"><h2>Financial markets</h2></div>
+
+  <div class="markets-tabs">
+    <button class="tab-btn active" onclick="switchTab('indices', this)">Indices</button>
+    <button class="tab-btn" onclick="switchTab('fx', this)">FX · SGD</button>
+    <button class="tab-btn" onclick="switchTab('commodities', this)">Commodities</button>
+    <button class="tab-btn" onclick="switchTab('crypto', this)">Crypto</button>
+  </div>
+
+  
+  <div id="tab-indices" class="tab-panel active">
+    
+    <div class="market-card">
+      <div class="market-label">STI</div>
+      <div class="market-price">4,963.5</div>
+      <div class="market-change down">
+        ▼
+        -0.90%
+      </div>
+    </div>
+    
+    <div class="market-card">
+      <div class="market-label">S&amp;P 500</div>
+      <div class="market-price">7,297.1</div>
+      <div class="market-change down">
+        ▼
+        -1.47%
+      </div>
+    </div>
+    
+    <div class="market-card">
+      <div class="market-label">Hang Seng</div>
+      <div class="market-price">22,328</div>
+      <div class="market-change up">
+        ▲
+        +0.25%
+      </div>
+    </div>
+    
+    <div class="market-card">
+      <div class="market-label">Nikkei 225</div>
+      <div class="market-price">59,918</div>
+      <div class="market-change down">
+        ▼
+        -0.04%
+      </div>
+    </div>
+    
+    <div class="market-card">
+      <div class="market-label">FTSE 100</div>
+      <div class="market-price">10,976</div>
+      <div class="market-change up">
+        ▲
+        +0.46%
+      </div>
+    </div>
+    
+    <div class="market-card">
+      <div class="market-label">ASX 200</div>
+      <div class="market-price">9,149.7</div>
+      <div class="market-change down">
+        ▼
+        -0.13%
+      </div>
+    </div>
+    
+  </div>
+  
+  <div id="tab-fx" class="tab-panel ">
+    
+    <div class="market-card">
+      <div class="market-label">USD/SGD</div>
+      <div class="market-price">1.30</div>
+      <div class="market-change up">
+        ▲
+        +0.16%
+      </div>
+    </div>
+    
+    <div class="market-card">
+      <div class="market-label">EUR/SGD</div>
+      <div class="market-price">1.40</div>
+      <div class="market-change up">
+        ▲
+        +0.16%
+      </div>
+    </div>
+    
+    <div class="market-card">
+      <div class="market-label">GBP/SGD</div>
+      <div class="market-price">1.68</div>
+      <div class="market-change up">
+        ▲
+        +0.24%
+      </div>
+    </div>
+    
+    <div class="market-card">
+      <div class="market-label">JPY/SGD</div>
+      <div class="market-price">0.01</div>
+      <div class="market-change up">
+        ▲
+        0.00%
+      </div>
+    </div>
+    
+    <div class="market-card">
+      <div class="market-label">CNY/SGD</div>
+      <div class="market-price">0.19</div>
+      <div class="market-change up">
+        ▲
+        +0.05%
+      </div>
+    </div>
+    
+  </div>
+  
+  <div id="tab-commodities" class="tab-panel ">
+    
+    <div class="market-card">
+      <div class="market-label">Brent Crude</div>
+      <div class="market-price">92.88</div>
+      <div class="market-change up">
+        ▲
+        +1.36%
+      </div>
+    </div>
+    
+    <div class="market-card">
+      <div class="market-label">Gold</div>
+      <div class="market-price">3,794.5</div>
+      <div class="market-change up">
+        ▲
+        +0.30%
+      </div>
+    </div>
+    
+    <div class="market-card">
+      <div class="market-label">Silver</div>
+      <div class="market-price">46.17</div>
+      <div class="market-change up">
+        ▲
+        +1.07%
+      </div>
+    </div>
+    
+    <div class="market-card">
+      <div class="market-label">Nat. Gas</div>
+      <div class="market-price">3.52</div>
+      <div class="market-change down">
+        ▼
+        -1.70%
+      </div>
+    </div>
+    
+  </div>
+  
+  <div id="tab-crypto" class="tab-panel ">
+    
+    <div class="market-card">
+      <div class="market-label">Bitcoin</div>
+      <div class="market-price">47,131</div>
+      <div class="market-change up">
+        ▲
+        +9.56%
+      </div>
+    </div>
+    
+    <div class="market-card">
+      <div class="market-label">Ethereum</div>
+      <div class="market-price">1,465.0</div>
+      <div class="market-change up">
+        ▲
+        +10.33%
+      </div>
+    </div>
+    
+  </div>
+  
+
+  <!-- ── News ── -->
+  <div class="section-head"><h2>News</h2></div>
+
+  <div class="news-tabs-bar">
+    <button class="news-tab-btn active" onclick="switchNewsTab('singapore', this)">
+      Singapore <span class="tab-count">8</span>
+    </button>
+    <button class="news-tab-btn" onclick="switchNewsTab('us', this)">
+      US <span class="tab-count">8</span>
+    </button>
+    <button class="news-tab-btn" onclick="switchNewsTab('asia', this)">
+      Asia <span class="tab-count">8</span>
+    </button>
+    <button class="news-tab-btn" onclick="switchNewsTab('others', this)">
+      Others <span class="tab-count">8</span>
+    </button>
+    <button class="news-tab-btn" onclick="switchNewsTab('tech', this)">
+      Technology <span class="tab-count">8</span>
+    </button>
+    <button class="news-tab-btn" onclick="switchNewsTab('economist', this)">
+      Economist <span class="tab-count">8</span>
+    </button>
+  </div>
+
+  <div id="news-tab-singapore" class="news-tab-panel active">
+    
+    <div class="news-grid">
+      
+      <a class="story" href="https://www.straitstimes.com/singapore/body-of-man-who-went-missing-after-swimming-in-canal-along-punggol-waterway-found" target="_blank" rel="noopener">
+        <div class="story-source">The Straits Times</div>
+        <div class="story-title">Body of 35-year-old man found more than a day after he goes missing in Punggol Waterway canal</div>
+        <div class="story-summary">The man ignored police officers&#39; instructions to come out, and later submerged himself underwater.</div>
+      </a>
+      
+      <a class="story" href="https://www.straitstimes.com/singapore/owners-of-8000-eligible-vehicles-urged-to-install-obus-ahead-of-spores-move-to-erp-2" target="_blank" rel="noopener">
+        <div class="story-source">The Straits Times</div>
+        <div class="story-title">Owners of 8,000 eligible vehicles urged to install OBUs ahead of S’pore’s move to ERP 2</div>
+        <div class="story-summary">As at Dec 1, 99% of eligible Singapore-registered vehicles have an OBU fitted.</div>
+      </a>
+      
+      <a class="story" href="https://www.channelnewsasia.com/singapore/cna-now-dec-7-live-blog-6608336" target="_blank" rel="noopener">
+        <div class="story-source">Channel NewsAsia</div>
+        <div class="story-title">CNA Now: Off-peak cars will no longer need red licence plates from Jan 1, plus other news as it happens</div>
+        <div class="story-summary">Stay on top of the day&#39;s biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.</div>
+      </a>
+      
+      <a class="story" href="https://www.straitstimes.com/singapore/st-live-news-as-it-happens12" target="_blank" rel="noopener">
+        <div class="story-source">The Straits Times</div>
+        <div class="story-title">ST Live: Man City financial charges, new OBU, Singapore crime</div>
+        <div class="story-summary">Follow the latest updates on ST.</div>
+      </a>
+      
+      <a class="story" href="https://www.channelnewsasia.com/lifestyle/women/women-return-school-part-time-polytechnic-diploma-6574211" target="_blank" rel="noopener">
+        <div class="story-source">Channel NewsAsia</div>
+        <div class="story-title">Back to school in their late 40s and 50s: These women are scoring As while juggling work and family</div>
+        <div class="story-summary">Two sisters and a fellow student formed a friendship while pursuing a part-time polytechnic diploma. With two other women, they started The Incredible Mommies study group, helping one another overcome self-doubt and gain confidence.</div>
+      </a>
+      
+      <a class="story" href="https://www.channelnewsasia.com/luxury/experiences/private-members-clubs-singapore-6478466" target="_blank" rel="noopener">
+        <div class="story-source">Channel NewsAsia</div>
+        <div class="story-title">The changing face of private members’ clubs in Singapore</div>
+        <div class="story-summary">From wellness-focused retreats and co-working spaces to clubs built around a shared love of wine or watches, here’s what six private members’ clubs offer and how to join them.</div>
+      </a>
+      
+      <a class="story" href="https://www.channelnewsasia.com/singapore/choa-chu-kang-hdb-residents-laundry-racks-home-improvement-programme-6593591" target="_blank" rel="noopener">
+        <div class="story-source">Channel NewsAsia</div>
+        <div class="story-title">One block, two laundry racks: Some Choa Chu Kang residents puzzled by mix of designs in HDB upgrading scheme</div>
+        <div class="story-summary">About 91,000 HDB flats have been fitted with retractable clothes drying racks to reduce safety risks posed by bamboo poles, says HDB.</div>
+      </a>
+      
+      <a class="story" href="https://www.channelnewsasia.com/commentary/home-renovation-stranger-visiting-without-permission-trespassing-6602151" target="_blank" rel="noopener">
+        <div class="story-source">Channel NewsAsia</div>
+        <div class="story-title">Commentary: Just looking or trespassing? When curiosity about a home under renovation goes too far</div>
+        <div class="story-summary">Even if those who visit homes under renovations are motivated by nothing more than curiosity, one cannot help but question the assumption that a home undergoing renovation is somehow open for public viewing, says lawyer Gloria James.</div>
+      </a>
+      
+    </div>
+  </div>
+
+  <div id="news-tab-us" class="news-tab-panel">
+    
+    <div class="news-grid">
+      
+      <a class="story" href="https://thehill.com/homenews/administration/6262598-trump-blames-fed-housing-market/" target="_blank" rel="noopener">
+        <div class="story-source">The Hill</div>
+        <div class="story-title">Trump blames Fed for ‘dead’ housing market, demands immediate major rate cut</div>
+        <div class="story-summary">President Trump on Sunday blamed the Federal Reserve for a “dead” housing market and called for an immediate major rate cut ahead of the central bank’s meeting this week, when it is likely to raise its benchmark again to tackle inflation. “U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT!” Trump…</div>
+      </a>
+      
+      <a class="story" href="https://thehill.com/homenews/senate/6262609-capito-schumer-retirement-prediction/" target="_blank" rel="noopener">
+        <div class="story-source">The Hill</div>
+        <div class="story-title">Capito predicts Schumer will ‘go out big’</div>
+        <div class="story-summary">Sen. Shelley Moore Capito (R-W.Va.) said she thinks Senate Minority Leader Chuck Schumer (D-N.Y.) will “go out big” with his final years of Senate leadership before he retires. “He’s been a longtime leader. He’s worked hard, and it’s not an easy job,” Capito told NewsNation’s Chris Stirewalt on “The Hill Sunday,” discussing Schumer’s recent retirement…</div>
+      </a>
+      
+      <a class="story" href="https://thehill.com/policy/defense/6262542-us-military-latest-strike-suspected-drug-boat-caribbean/" target="_blank" rel="noopener">
+        <div class="story-source">The Hill</div>
+        <div class="story-title">US military kills 2 in latest strike on suspected drug boat in Caribbean</div>
+        <div class="story-summary">U.S. Southern Command (Southcom) on Sunday confirmed that a strike on an alleged drug-smuggling boat in the Caribbean killed two people onboard. Joint Task Force Western Hemisphere “executed a lethal, kinetic strike on a go-fast vessel operating along established narco-trafficking routes in the Caribbean” on Saturday, according to Southcom. Joint Task Force Western Hemisphere was…</div>
+      </a>
+      
+      <a class="story" href="https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/" target="_blank" rel="noopener">
+        <div class="story-source">The Hill</div>
+        <div class="story-title">US military disables tanker attempting to break Iran naval blockade in Gulf of Oman</div>
+        <div class="story-summary">The U.S. military disabled a commercial tanker that it said was trying to break the Iran blockade, according to U.S. Central Command (Centcom). Centcom said in a press release that on Sunday in the Gulf of Oman, it “disabled” the commercial tanker “after the ship’s crew repeatedly disregarded directions from U.S. forces while trying to…</div>
+      </a>
+      
+      <a class="story" href="https://thehill.com/policy/defense/6262469-centcom-confirms-us-f16-friendly-fire/" target="_blank" rel="noopener">
+        <div class="story-source">The Hill</div>
+        <div class="story-title">Centcom confirms F-16 downed by friendly fire near Strait of Hormuz</div>
+        <div class="story-summary">U.S. Central Command (Centcom) on Sunday confirmed that friendly fire struck the U.S. military F-16 fighter jet which went down into the Strait of Hormuz last week. Centcom said in a statement that the incident was “due to incorrect targeting by another U.S. aircraft,” according to a preliminary assessment. “The incident occurred in a highly…</div>
+      </a>
+      
+      <a class="story" href="https://thehill.com/policy/international/6262365-idf-kills-hamas-commander-sabih/" target="_blank" rel="noopener">
+        <div class="story-source">The Hill</div>
+        <div class="story-title">Israel says it killed Hamas commander in Gaza strike</div>
+        <div class="story-summary">The Israeli military announced Sunday that it killed the commander of Hamas’s military wing, Nafez Sabih, in an overnight air strike in Gaza City. “Recently, Hamas under his leadership continued efforts to restore its capabilities and obstruct disarmament, in violation of the ceasefire agreement,” the Israeli military said in a statement, adding that the strike…</div>
+      </a>
+      
+      <a class="story" href="https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot" target="_blank" rel="noopener">
+        <div class="story-source">NPR</div>
+        <div class="story-title">Gadi Eisenkot set to become Israel&#39;s next prime minister: Here&#39;s what to know</div>
+        <div class="story-summary">Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel&#39;s 15th prime minister.</div>
+      </a>
+      
+      <a class="story" href="https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis" target="_blank" rel="noopener">
+        <div class="story-source">NPR</div>
+        <div class="story-title">A skyscraper in Saudi Arabia&#39;s capital is hit in attack claimed by Iran-backed Houthis</div>
+        <div class="story-summary">A skyscraper in Saudi Arabia&#39;s capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.</div>
+      </a>
+      
+    </div>
+  </div>
+
+  <div id="news-tab-asia" class="news-tab-panel">
+    
+    <div class="news-grid">
+      
+      <a class="story" href="https://www.scmp.com/week-asia/health-environment/article/3377060/deadly-unrest-indonesias-papua-tests-prabowos-push-food-energy-security" target="_blank" rel="noopener">
+        <div class="story-source">South China Morning Post</div>
+        <div class="story-title">Deadly unrest in Indonesia’s Papua tests Prabowo’s push for food, energy security</div>
+        <div class="story-summary">Deadly unrest in Indonesia’s Papuan provinces has exposed the risks of President Prabowo Subianto’s drive to harness the resource-rich region for federal priorities, raising questions over whether Jakarta’s development strategy could undermine its national unity efforts. Clashes between indigenous Papuans and non-Papuan residents last week left at least 62 people dead, 69 injured and around 11,000 displaced. Authorities blamed them on online disinformation but analysts pointed to deeper...</div>
+      </a>
+      
+      <a class="story" href="https://www.scmp.com/business/markets/article/3377023/nyse-and-nasdaq-kick-asian-time-zone-trading-adding-pressure-hong-kong" target="_blank" rel="noopener">
+        <div class="story-source">South China Morning Post</div>
+        <div class="story-title">NYSE and Nasdaq kick off Asian time-zone trading, adding pressure on Hong Kong</div>
+        <div class="story-summary">Hong Kong investors may increase trading in US stocks after the New York Stock Exchange (NYSE) and Nasdaq begin offering 23-hour trading on Monday, adding pressure on the local bourse operator, according to brokers. From 9pm on Sunday in New York, or 10am on Monday in Hong Kong, Nasdaq and NYSE Arca – the NYSE’s all-electronic trading platform – are scheduled to offer trading during Asian market hours as they expand operations to 23 hours a day, from 16 hours previously. The move allows...</div>
+      </a>
+      
+      <a class="story" href="https://www.scmp.com/plus/economy/china-economy/article/3377057/ex-merkel-adviser-how-avoid-eu-china-trade-war" target="_blank" rel="noopener">
+        <div class="story-source">South China Morning Post</div>
+        <div class="story-title">Ex-Merkel adviser on how to avoid an EU-China trade war</div>
+        <div class="story-summary">Lars-Hendrik Roller is the chairman and founder of the Berlin Global Dialogue think tank and served as former German Chancellor Angela Merkel’s director general for economic and financial policy between 2011 and 2021. Before that, he was president of the European School of Management and Technology (ESMT) in Berlin and the chief competition economist at the European Commission. In this Open Questions interview with the South China Morning Post, Roller explains why he’s relatively optimistic as..</div>
+      </a>
+      
+      <a class="story" href="https://www.channelnewsasia.com/asia/search-missing-malaysia-airlines-mh370-plane-resumes-6607581" target="_blank" rel="noopener">
+        <div class="story-source">CNA Asia</div>
+        <div class="story-title">Search for missing MH370 plane resumes, families say</div>
+        <div class="story-summary">The renewed search for missing MH370 comes more than 12 years after the Malaysia Airlines plane disappeared with 239 people on board, leaving families still waiting for answers.</div>
+      </a>
+      
+      <a class="story" href="https://www.scmp.com/news/world/africa/article/3377054/gambias-president-clinches-controversial-third-term" target="_blank" rel="noopener">
+        <div class="story-source">South China Morning Post</div>
+        <div class="story-title">Gambia’s president clinches controversial third term</div>
+        <div class="story-summary">Gambia’s President Adama Barrow secured a third term on Sunday in the West African country’s election, despite voter concerns over stalled democratic reforms and economic hardship that pushed many young Gambians to risk dangerous sea crossings to Europe. Barrow, who was facing six challengers, won about 39 per cent of the vote in Saturday’s election, according to results from the Independent Electoral Commission announced Sunday. The main opposition candidate, Ousainou Darboe of the United...</div>
+      </a>
+      
+      <a class="story" href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3377030/no-robot-can-replace-human-touch-retiring-hong-kong-police-stalwart-warns" target="_blank" rel="noopener">
+        <div class="story-source">South China Morning Post</div>
+        <div class="story-title">No robot can replace human touch, retiring Hong Kong police stalwart warns</div>
+        <div class="story-summary">Hong Kong police officers must take ultimate accountability for the legality and ethics of decisions made with drones and surveillance cameras, because technology can never replace empathy on the front line, a retiring senior officer has said. David Jordan, outgoing assistant commissioner for operations, told the South China Morning Post in an exclusive interview that the force had also been testing hi-tech tools such as smart glasses for operational use, though he cautioned that they must prove</div>
+      </a>
+      
+      <a class="story" href="https://www.scmp.com/tech/article/3376916/can-space-diplomacy-hold-us-and-china-race-back-moon" target="_blank" rel="noopener">
+        <div class="story-source">South China Morning Post</div>
+        <div class="story-title">Can ‘space diplomacy’ hold as the US and China race back to the moon?</div>
+        <div class="story-summary">As a new space race gathers pace between the US and China, a leading industry figure has urged the world not to lose sight of “space diplomacy” in maintaining dialogues and fostering collaboration – even between countries with competing interests. “Space is an area of fierce competition,” Christian Feichtinger, executive director of the International Astronautical Federation (IAF), said in a recent interview. “But it is also an area where countries that compete, have unfriendly relations or are.</div>
+      </a>
+      
+      <a class="story" href="https://www.channelnewsasia.com/asia/southeast-asia-ghost-story-podcasts-horror-6608606" target="_blank" rel="noopener">
+        <div class="story-source">CNA Asia</div>
+        <div class="story-title">Southeast Asia’s ghost stories live on as hit horror podcasts</div>
+        <div class="story-summary">Age-old tales of vengeful spirits and banana-tree ghosts are getting tens of millions of plays, offering fans a &#34;safe&#34; scare.</div>
+      </a>
+      
+    </div>
+  </div>
+
+  <div id="news-tab-others" class="news-tab-panel">
+    
+    <div class="news-grid">
+      
+      <a class="story" href="https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss" target="_blank" rel="noopener">
+        <div class="story-source">Al Jazeera</div>
+        <div class="story-title">Pakistan says huge car bomb used in mine attack, blames India</div>
+        <div class="story-summary">Pakistani interior minister accuses India&#39;s intelligence agency of orchestrating the deadly assault.</div>
+      </a>
+      
+      <a class="story" href="https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">
+        <div class="story-source">BBC World</div>
+        <div class="story-title">Eisenkot says he&#39;s ready to form Israeli government</div>
+        <div class="story-summary">His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.</div>
+      </a>
+      
+      <a class="story" href="https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss" target="_blank" rel="noopener">
+        <div class="story-source">Al Jazeera</div>
+        <div class="story-title">Eisenkot wants to be different from Netanyahu</div>
+        <div class="story-summary">Al Jazeera’s Marwan Bishara says Eisenkot’s bid to replace Netanyahu is a turning point for Israeli politics.</div>
+      </a>
+      
+      <a class="story" href="https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss" target="_blank" rel="noopener">
+        <div class="story-source">Al Jazeera</div>
+        <div class="story-title">Context as Eisenkot says he has formed a new government in Israel</div>
+        <div class="story-summary">Gadi Eisenkot says he is ready to present a new government to Israel’s parliament, potentially ending Netanyahu&#39;s rule.</div>
+      </a>
+      
+      <a class="story" href="https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">
+        <div class="story-source">BBC World</div>
+        <div class="story-title">Fighter jet downed near Hormuz was &#39;friendly fire&#39; incident, US military says</div>
+        <div class="story-summary">The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.</div>
+      </a>
+      
+      <a class="story" href="https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">
+        <div class="story-source">BBC World</div>
+        <div class="story-title">Democratic Senate leader Chuck Schumer will not seek re-election in 2028</div>
+        <div class="story-summary">The incoming Senate majority leader, who first won office in 1974, says that &#34;this is where I pass the baton&#34;.</div>
+      </a>
+      
+      <a class="story" href="https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">
+        <div class="story-source">BBC World</div>
+        <div class="story-title">New Yorkers march to honour immigrant chef killed in subway attack</div>
+        <div class="story-summary">Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.</div>
+      </a>
+      
+      <a class="story" href="https://www.dw.com/en/some-scientists-have-linked-tear-gas-to-reproduction-issues/a-80151025?maca=en-rss-en-world-4025-rdf" target="_blank" rel="noopener">
+        <div class="story-source">Deutsche Welle</div>
+        <div class="story-title">Some scientists have linked tear gas to reproduction issues</div>
+        <div class="story-summary">Cramps, bleeding, even miscarriages: That is what respondents to a French survey described after being exposed to police tear gas. Is the harm caused by tear gas underestimated? And should it be banned?</div>
+      </a>
+      
+    </div>
+  </div>
+
+  <div id="news-tab-tech" class="news-tab-panel">
+    
+    <div class="news-grid">
+      
+      <a class="story" href="https://www.math.ias.edu/~bhatt/resolutions/index.html" target="_blank" rel="noopener">
+        <div class="story-source">Hacker News (Top)</div>
+        <div class="story-title">Anonymous Lean proof of resolution of singularities</div>
+        <div class="story-summary">Article URL: https://www.math.ias.edu/~bhatt/resolutions/index.html Comments URL: https://news.ycombinator.com/item?id=50790089 Points: 36 # Comments: 8</div>
+      </a>
+      
+      <a class="story" href="https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover" target="_blank" rel="noopener">
+        <div class="story-source">The Verge</div>
+        <div class="story-title">Trump reportedly used TikTok settlement to fund DC arch and ballroom projects</div>
+        <div class="story-summary">The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]</div>
+      </a>
+      
+      <a class="story" href="https://maddo.xxx/thoughts/arr-stands-for-fraud.html" target="_blank" rel="noopener">
+        <div class="story-source">Hacker News (Top)</div>
+        <div class="story-title">&#34;ARR&#34; Stands for &#34;Fraud&#34;</div>
+        <div class="story-summary">Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html Comments URL: https://news.ycombinator.com/item?id=50789142 Points: 85 # Comments: 34</div>
+      </a>
+      
+      <a class="story" href="https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140" target="_blank" rel="noopener">
+        <div class="story-source">Hacker News (Top)</div>
+        <div class="story-title">French chateau owner takes Google to court over fake reviews</div>
+        <div class="story-summary">Article URL: https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140 Comments URL: https://news.ycombinator.com/item?id=50788870 Points: 68 # Comments: 31</div>
+      </a>
+      
+      <a class="story" href="https://unseen-japan.com/karte-data-leak-japan-banks/" target="_blank" rel="noopener">
+        <div class="story-source">Hacker News (Top)</div>
+        <div class="story-title">A Wave of Data Leaks in Japan Comes from a Single Marketing Tool</div>
+        <div class="story-summary">Article URL: https://unseen-japan.com/karte-data-leak-japan-banks/ Comments URL: https://news.ycombinator.com/item?id=50788834 Points: 32 # Comments: 5</div>
+      </a>
+      
+      <a class="story" href="https://twitter.com/game00dev/status/2129709935953076495" target="_blank" rel="noopener">
+        <div class="story-source">Hacker News (Top)</div>
+        <div class="story-title">Claude now burns your own tokens preparing bug reports for Anthropic</div>
+        <div class="story-summary">Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 170 # Comments: 41</div>
+      </a>
+      
+      <a class="story" href="https://twitter.com/rohanpaul_ai/status/2128994665320079536" target="_blank" rel="noopener">
+        <div class="story-source">Hacker News (Top)</div>
+        <div class="story-title">Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts</div>
+        <div class="story-summary">Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536 Comments URL: https://news.ycombinator.com/item?id=50788570 Points: 135 # Comments: 51</div>
+      </a>
+      
+      <a class="story" href="https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store" target="_blank" rel="noopener">
+        <div class="story-source">The Verge</div>
+        <div class="story-title">Apple could build an App Store for AI agents</div>
+        <div class="story-summary">We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg&#39;s Mark Gurman suggests the company might go further, essentially bundling […]</div>
+      </a>
+      
+    </div>
+  </div>
+
+  <div id="news-tab-economist" class="news-tab-panel">
+    
+    <div class="news-grid">
+      
+      <a class="econ-card" href="https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value" target="_blank" rel="noopener">
+        <div class="econ-cat">Finance</div>
+        <div class="econ-title">The stock market has become impossible to value</div>
+        <div class="econ-summary">Soaring earnings are confounding the usual gauges</div>
+      </a>
+      
+      <a class="econ-card" href="https://www.economist.com/business/2026/12/06/chinas-mighty-oil-majors-have-had-a-rollercoaster-year" target="_blank" rel="noopener">
+        <div class="econ-cat">Business</div>
+        <div class="econ-title">China’s mighty oil majors have had a rollercoaster year</div>
+        <div class="econ-summary">PetroChina and Sinopec are now riding high. But can it last?</div>
+      </a>
+      
+      <a class="econ-card" href="https://www.economist.com/asia/2026/12/06/indias-lawmakers-have-just-made-things-worse" target="_blank" rel="noopener">
+        <div class="econ-cat">Asia</div>
+        <div class="econ-title">India’s lawmakers have just made things worse</div>
+        <div class="econ-summary">An overhaul of parliament will weaken the country’s democracy</div>
+      </a>
+      
+      <a class="econ-card" href="https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-raises-tricky-new-questions-for-nvidia" target="_blank" rel="noopener">
+        <div class="econ-cat">Business</div>
+        <div class="econ-title">Jensen Huang’s testimony raises tricky new questions for Nvidia</div>
+        <div class="econ-summary">The tech boss failed to settle lawmakers’ doubts</div>
+      </a>
+      
+      <a class="econ-card" href="https://www.economist.com/asia/2026/12/03/the-evacuation-of-a-tiny-atoll-worries-china-hawks" target="_blank" rel="noopener">
+        <div class="econ-cat">Asia</div>
+        <div class="econ-title">The evacuation of a tiny atoll worries China hawks</div>
+        <div class="econ-summary">China has long had its eye on an old wartime airfield in Kiribati</div>
+      </a>
+      
+      <a class="econ-card" href="https://www.economist.com/business/2026/12/03/lessons-for-boards-from-nvidia-and-berkshire-hathaway" target="_blank" rel="noopener">
+        <div class="econ-cat">Business</div>
+        <div class="econ-title">Lessons for boards from Nvidia and Berkshire Hathaway</div>
+        <div class="econ-summary">Structure, tenure and liability can all shore up independent-mindedness</div>
+      </a>
+      
+      <a class="econ-card" href="https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai" target="_blank" rel="noopener">
+        <div class="econ-cat">Business</div>
+        <div class="econ-title">What Bill Gates expects from AI</div>
+        <div class="econ-summary">An interview with Microsoft’s co-founder</div>
+      </a>
+      
+      <a class="econ-card" href="https://www.economist.com/business/2026/12/03/marketers-are-rethinking-advertising-for-the-ai-age" target="_blank" rel="noopener">
+        <div class="econ-cat">Business</div>
+        <div class="econ-title">Marketers are rethinking advertising for the AI age</div>
+        <div class="econ-summary">Silicon Valley is well-placed to cash in</div>
+      </a>
+      
+    </div>
+  </div>
+
+  <!-- ── Footer ── -->
+  <div class="footer">
+    <span>Daily Briefing · Generated 2026-12-07 10:56 SGT</span>
+    <span>Sources: CNA · ST · Reuters · BBC · The Verge · The Economist · yfinance</span>
+  </div>
+
+</div>
+
+<script>
+  function switchTab(group, btn) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('tab-' + group).classList.add('active');
+  }
+
+  function switchNewsTab(key, btn) {
+    document.querySelectorAll('.news-tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.news-tab-panel').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('news-tab-' + key).classList.add('active');
+  }
+
+  // ── Paywall bypass ────────────────────────────────────────────────────────
+  // archive.ph/newest/ prepends the URL directly — no encoding needed
+  const BYPASS_PREFIX = 'https://archive.ph/newest/';
+
+  function applyBypass(active) {
+    document.querySelectorAll('a.story, a.econ-card').forEach(a => {
+      a.href = active ? BYPASS_PREFIX + a.dataset.orig : a.dataset.orig;
+    });
+    const btn = document.getElementById('bypass-btn');
+    btn.classList.toggle('active', active);
+    btn.textContent = active ? '⬡ bypass on' : '⬡ bypass off';
+  }
+
+  function toggleBypass() {
+    const next = localStorage.getItem('bypass') !== 'on';
+    localStorage.setItem('bypass', next ? 'on' : 'off');
+    applyBypass(next);
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    // Store original URLs before any rewriting
+    document.querySelectorAll('a.story, a.econ-card').forEach(a => {
+      a.dataset.orig = a.getAttribute('href');
+    });
+    applyBypass(localStorage.getItem('bypass') === 'on');
+  });
+</script>
+</body>
+</html>
