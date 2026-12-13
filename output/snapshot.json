@@ -2,301 +2,364 @@
   "news": {
     "singapore": [
       {
-        "id": "3ecb6c07e095b4b23fc598ddbda39b7e",
-        "title": "New $50 million fund to support community projects received 500 applications",
-        "summary": "The SG Partnerships Fund offers three tiers of financial support for community projects at different stages of development.",
-        "source": "The Straits Times",
-        "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/new-50-million-fund-to-support-community-projects-received-500-applications",
-        "published": "2026-12-12T11:08:48+00:00"
-      },
-      {
-        "id": "0ae902f5e79c227054cf21b56608f059",
-        "title": "Small e-waste can soon be dropped off at 20,000 HDB, condo letterboxes",
-        "summary": "The bag holds up to 5kg of small items such as phones, compact tablets, cables and earphones.",
-        "source": "The Straits Times",
-        "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/environment/small-e-waste-can-soon-be-dropped-off-at-20000-hdb-condo-letterboxes",
-        "published": "2026-12-12T06:29:39+00:00"
-      },
-      {
-        "id": "9e4fce512c89f2f3ecffb33d0535bf00",
-        "title": "Singapore records 14 new mpox cases in a week, reaching a new high of 76 cases in 2026",
-        "summary": "Nearly half of the 76 mpox cases reported in Singapore this year were imported.",
+        "id": "378da7b4ed1bd416ea7494a03bfc287e",
+        "title": "Eight new pop-up spaces for migrant workers to be rolled out from December",
+        "summary": "They are part of the Ministry of Manpower's ongoing efforts to provide more space for migrant workers and migrant domestic workers to socialise, learn and pursue their interests outside of work.",
         "source": "Channel NewsAsia",
         "category": "singapore",
-        "url": "https://www.channelnewsasia.com/singapore/mpox-14-cases-new-high-2026-cda-6711746",
-        "published": "2026-12-12T05:49:00+00:00"
+        "url": "https://www.channelnewsasia.com/singapore/migrant-workers-pop-up-ministry-manpower-6712741",
+        "published": "2026-12-13T09:00:18+00:00"
       },
       {
-        "id": "33b8a24f50f6d7cc5cb063081174a2a2",
-        "title": "Man arrested for drink-driving after accident in Sengkang",
-        "summary": "No injuries were reported after the accident, which occurred on the morning of Dec 12.",
-        "source": "The Straits Times",
-        "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/man-arrested-for-drink-driving-after-accident-in-sengkang",
-        "published": "2026-12-12T05:40:00+00:00"
-      },
-      {
-        "id": "5f72a79746d17cfe1654b7498dfcbbb4",
-        "title": "Have unused CDC and SG60 vouchers expiring on Dec 31? ’Tis the season to give to charity",
-        "summary": "Residents can access the KampungSpirit donation page directly from their voucher balance pages.",
-        "source": "The Straits Times",
-        "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/community/have-unused-cdc-and-sg60-vouchers-expiring-on-dec-31-tis-the-season-to-give-to-charity",
-        "published": "2026-12-12T05:15:00+00:00"
-      },
-      {
-        "id": "765477c73010379afb1845e62f2b845b",
-        "title": "Navy officer is Singapore’s first female military Rhodes scholar",
-        "summary": "She plans to study social data science and evidence-based social intervention and policy evaluation.",
-        "source": "The Straits Times",
-        "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/politics/navy-officer-is-singapores-first-female-military-rhodes-scholar",
-        "published": "2026-12-12T04:00:00+00:00"
-      },
-      {
-        "id": "92f2c084d44e499cc4d9ca99bc1167ac",
-        "title": "Cigarette brand linked to S’pore-registered firm smuggled from Vietnam into Malaysia",
-        "summary": "As at July, illicit cigarettes accounted for 56% of all cigarettes smoked in Malaysia in 2026.",
-        "source": "The Straits Times",
-        "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/courts-crime/cigarette-brand-linked-to-spore-registered-firm-smuggled-from-vietnam-into-malaysia",
-        "published": "2026-12-12T04:00:00+00:00"
-      },
-      {
-        "id": "5fdee4eb4859e7bad022e00e3ffa8ad3",
-        "title": "How Wu Boxun went from curious intern to sommelier at three-Michelin-starred Odette",
-        "summary": "Initially drawn to the business of wine, the award-winning sommelier has had to overcome self-doubt, earn diners’ trust and learn to thrive under pressure.",
+        "id": "b6a8770a4de7e9ff871dd438bc4aee1b",
+        "title": "Navy officer Lye Yu Xuan named Singapore’s first female military Rhodes Scholar",
+        "summary": "Lieutenant Lye, 23, will be heading to the University of Oxford in October 2027.",
         "source": "Channel NewsAsia",
         "category": "singapore",
-        "url": "https://www.channelnewsasia.com/luxury/people/wu-boxun-odette-sommelier-singapore-6585721",
-        "published": "2026-12-11T22:32:00+00:00"
+        "url": "https://www.channelnewsasia.com/singapore/rhodes-scholarship-lye-yu-xuan-navy-first-female-military-6712866",
+        "published": "2026-12-13T08:54:24+00:00"
+      },
+      {
+        "id": "7f3f2b6cd362e455ac07d8060b33ee31",
+        "title": "Female cyclist dies after accident with rubbish truck in Woodlands",
+        "summary": "A 52-year-old male garbage truck driver was conscious when taken to the hospital.",
+        "source": "The Straits Times",
+        "category": "singapore",
+        "url": "https://www.straitstimes.com/singapore/female-cyclist-dies-after-accident-with-rubbish-truck-in-woodlands",
+        "published": "2026-12-13T08:19:10+00:00"
+      },
+      {
+        "id": "9db6657ea72abbce36380076814e74de",
+        "title": "Missing: 20-year-old man last seen in Ang Mo Kio",
+        "summary": "Ronald Htun was last spotted near Block 588A Ang Mo Kio Street 52 at about 4pm on Dec 12.",
+        "source": "The Straits Times",
+        "category": "singapore",
+        "url": "https://www.straitstimes.com/singapore/missing-20-year-old-man-last-seen-in-ang-mo-kio",
+        "published": "2026-12-13T06:33:00+00:00"
+      },
+      {
+        "id": "1ecfe66657fb4d271987724772a5738a",
+        "title": "Missing: Man, 56, last seen in Ang Mo Kio on Dec 12",
+        "summary": "Rosli Hakim, 56, was last seen near Block 406 Ang Mo Kio Avenue 10.",
+        "source": "The Straits Times",
+        "category": "singapore",
+        "url": "https://www.straitstimes.com/singapore/missing-man-56-last-seen-in-ang-mo-kio-on-dec-12",
+        "published": "2026-12-13T05:57:00+00:00"
+      },
+      {
+        "id": "f562ef2e216c93bf13f428bc97bd0ad4",
+        "title": "SIA flight from Amsterdam to Singapore diverted to Istanbul after cabin smoke",
+        "summary": "Singapore Airlines said it is investigating the cause of the smoke on flight SQ323.",
+        "source": "The Straits Times",
+        "category": "singapore",
+        "url": "https://www.straitstimes.com/singapore/sia-flight-from-amsterdam-to-singapore-diverted-to-istanbul-after-cabin-smoke",
+        "published": "2026-12-13T05:05:00+00:00"
+      },
+      {
+        "id": "ce9d86f46cd2d0abbd74aa4357ab16d5",
+        "title": "‘I didn’t have to stress about social stuff’: What it takes for people with autism to stay in a job",
+        "summary": "As at 2025, only about 1 in 4 employed residents with disabilities worked for the same employer for at least one year.",
+        "source": "The Straits Times",
+        "category": "singapore",
+        "url": "https://www.straitstimes.com/singapore/community/i-didnt-have-to-stress-about-social-stuff-what-it-takes-for-people-with-autism-to-stay-in-a-job",
+        "published": "2026-12-13T04:00:00+00:00"
+      },
+      {
+        "id": "961cb935e442a1501225266169cc82f1",
+        "title": "Why one mum took her four sons worldschooling across 12 countries",
+        "summary": "Families who have tried this out share practical tips for worldschooling on any schedule.",
+        "source": "The Straits Times",
+        "category": "singapore",
+        "url": "https://www.straitstimes.com/singapore/parenting-education/why-one-mum-took-her-four-sons-worldschooling-across-12-countries",
+        "published": "2026-12-13T03:44:00+00:00"
       }
     ],
     "us": [
       {
-        "id": "4ab6ea91b438e78df166675ad6e57f55",
-        "title": "Mike Johnson’s chaotic final days on shutdown sum up his Speakership",
-        "summary": "The last week has been a fitting legislative swan song for Mike Johnson’s (R-La.) Speakership: A floor holdup, concessions to obstructionist Republicans and historic procedural vote failures. But through all the procedural mess to which he has grown accustomed over the last two years, Johnson — once again — defied expectations on a “clean” stopgap…",
-        "source": "The Hill",
-        "category": "us",
-        "url": "https://thehill.com/homenews/house/6276076-mike-johnson-defies-expectations/",
-        "published": "2026-12-12T11:00:00+00:00"
-      },
-      {
-        "id": "b1e4bcdcbe3db3a8f53f8492568946fc",
-        "title": "Outside health groups step in as federal measles response draws scrutiny",
-        "summary": "Outside groups are seeking to fill a void by offering their own guidance and recommendations for combatting measles outbreaks as the U.S. nears the end of a year marked by the loss of its elimination status for the disease amid the worst stretch of transmission in over three decades. In the past week, two different…",
-        "source": "The Hill",
-        "category": "us",
-        "url": "https://thehill.com/policy/healthcare/6276160-outside-groups-fill-measles-void/",
-        "published": "2026-12-12T11:00:00+00:00"
-      },
-      {
-        "id": "d072731d17a9cc612b4f826c4be6a408",
-        "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
-        "summary": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, women are among the early adaptors.",
+        "id": "3b0ddc0dc55ee0f6b0bf610fd6f56911",
+        "title": "New law bans Japanese princess from becoming empress, prompting protests",
+        "summary": "Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that.",
         "source": "NPR",
         "category": "us",
-        "url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
-        "published": "2026-12-12T10:00:00+00:00"
+        "url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
+        "published": "2026-12-13T09:07:25+00:00"
       },
       {
-        "id": "095727ef3a00ce6b1da3e6abe18d0510",
-        "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
-        "summary": "A growing number of people have called the National Alliance for Eating Disorders helpline, saying chatbots reinforced their disordered eating habits.",
+        "id": "7623c2addd4d5b30b95b0c186b92e3d1",
+        "title": "Trump says Putin will join G20 via Zoom",
+        "summary": "President Trump said Saturday evening that Russian President Vladimir Putin would join the upcoming Group of 20 (G20) Leaders’ Summit virtually, after previously indicating the leader would likely skip the annual meeting. “President Putin will be working, will be going through Zoom,” the president told members of the media after landing in West Palm Beach,…",
+        "source": "The Hill",
+        "category": "us",
+        "url": "https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/",
+        "published": "2026-12-13T03:37:17+00:00"
+      },
+      {
+        "id": "01733108888c6c56f3b12937a10a5cf7",
+        "title": "Moskowitz says he’ll ‘take a look’ at 2028 Senate run against Ashley Moody",
+        "summary": "Democratic Rep. Jared Moskowitz (Fla.) indicated this week he was considering launching a challenge to GOP Sen. Ashley Moody (Fla.) in the 2028 Senate election. The Democratic lawmaker, who won reelection to Congress in a competitive House race, told CBS Miami on Sunday his central focus remains on serving his district and addressing issues like…",
+        "source": "The Hill",
+        "category": "us",
+        "url": "https://thehill.com/homenews/campaign/6277077-moskowitz-considers-florida-senate-run/",
+        "published": "2026-12-13T03:06:15+00:00"
+      },
+      {
+        "id": "5b6fc2e922b34d63662806a689b80be8",
+        "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
+        "summary": "In the wake of a Friday \"targeted attack\" by a gunman, leaders of a Milwaukee mosque praised the 21-year-old volunteer security guard who they said saved lives by sacrificing himself.",
         "source": "NPR",
         "category": "us",
-        "url": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
-        "published": "2026-12-12T10:00:00+00:00"
+        "url": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
+        "published": "2026-12-13T03:02:46+00:00"
       },
       {
-        "id": "dee2532a166be66ae3c85751644685bf",
-        "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
-        "summary": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured hundreds, damaged houses and forced evacuations.",
-        "source": "NPR",
-        "category": "us",
-        "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-        "published": "2026-12-12T09:18:01+00:00"
-      },
-      {
-        "id": "d54f3446ef8586cefb312669b863882c",
-        "title": "Waters says congressional career ‘will be over when I die’",
-        "summary": "Rep. Maxine Waters (D-Calif.), who was elected earlier this week to chair the House Financial Services Committee for the 120th Congress, said she does not plan to ever take leave from Congress. “My career will be over when I die,” Waters, who’s served in the House for just over 35 years, told reporters when asked…",
+        "id": "4f30f92c06bf04c7fe9874f5d1ccf3ac",
+        "title": "Republican wins Louisiana runoff for Letlow seat",
+        "summary": "Republican Gabe Firment is projected to win the Louisiana runoff for Sen.-elect Julia Letlow’s (R) House seat in the 5th District, according to Decision Desk HQ. With 70 percent reporting, Firment leads with about 56 percent to state Rep. Pat Moore’s (D) 44 percent. Firment, a state representative, defeated Moore for a House district that…",
         "source": "The Hill",
         "category": "us",
-        "url": "https://thehill.com/homenews/house/6276497-maxine-waters-congressional-career-death-quip/",
-        "published": "2026-12-12T04:02:40+00:00"
+        "url": "https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/",
+        "published": "2026-12-13T02:57:57+00:00"
       },
       {
-        "id": "fe8c27a11c356e99fd9d9d1a9f0a5dce",
-        "title": "What we know about the Milwaukee mosque shooting",
-        "summary": "A Friday afternoon shooting at a mosque in Milwaukee, Wis. resulted in the deaths of two people, including the gunman. The attack occurred outside of the Milwaukee Islamic Dawah Center, where the shooter killed one person and injured another before an armed bystander shot him. The gunman died after being transported to the hospital. Here’s…",
+        "id": "70e34515438bee626b9013e15499e169",
+        "title": "Republican wins Fields’s redistricted House seat in Louisiana",
+        "summary": "Republican Blake Miguez is projected to win a House runoff in Louisiana, successfully flipping the 6th District after redistricting made it redder, according to Decision Desk HQ. With 56 percent reporting, Miguez holds about 55 percent of the vote to Democrat Chauna Banks’ nearly 45 percent. Miguez, a state senator, defeated Banks in their Saturday…",
         "source": "The Hill",
         "category": "us",
-        "url": "https://thehill.com/homenews/state-watch/6276429-milwaukee-mosque-shooting-what-to-know/",
-        "published": "2026-12-12T03:11:49+00:00"
+        "url": "https://thehill.com/homenews/house/6272844-miguez-wins-louisiana-house-runoff/",
+        "published": "2026-12-13T02:46:09+00:00"
       },
       {
-        "id": "8568384715bc238479cea158d060a721",
-        "title": "Live updates: Senate passes bill to avoid government shutdown",
-        "summary": "Following a series of obstacles, the Senate voted Friday night in favor of a House-approved stopgap funding bill, which passed a procedural hurdle in the upper chamber earlier in the day, to avoid a government shutdown just hours before the funding deadline. The Senate’s action sends the funding measure, which passed the House on Wednesday,…",
+        "id": "5a22a6f191ece16de190fb3ac7d53d50",
+        "title": "Louisiana’s Fields wins state Senate seat after declining House reelection bid",
+        "summary": "Rep. Cleo Fields (D-La.) has won a seat in the Louisiana state Senate after he forewent a reelection bid for his redistricted U.S. House seat, Decision Desk HQ projects. With 47 percent reporting, Fields holds about 82 percent of the vote to his opponent Joel Porter’s 18 percent. Porter dropped out of the race last…",
         "source": "The Hill",
         "category": "us",
-        "url": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/",
-        "published": "2026-12-12T02:04:57+00:00"
+        "url": "https://thehill.com/homenews/campaign/6275713-fields-wins-louisiana-state-senate-election/",
+        "published": "2026-12-13T02:13:37+00:00"
+      },
+      {
+        "id": "9c524e091535b1418bc0f979de5ad1ac",
+        "title": "Vance compares tablets in classrooms to cigarettes in WSJ interview",
+        "summary": "Vice President JD Vance this week criticized the adoption of Google Chromebooks and tablet devices in classrooms across the country and suggested public school systems should crack down on student screen time as they would smoking. In an interview with The Wall Street Journal published Friday, Vance expressed concern about economic inequities between how public…",
+        "source": "The Hill",
+        "category": "us",
+        "url": "https://thehill.com/homenews/administration/6277037-vance-criticizes-school-tablets/",
+        "published": "2026-12-13T00:41:37+00:00"
       }
     ],
     "asia": [
       {
-        "id": "2c9bb23d62e6c04de5f6c97123b565da",
-        "title": "PM Modi four-nation tour LIVE: India, Canada eye trade deal as Modi begins Ottawa leg",
-        "summary": "PM Mark Carney was not present, but PM Modi credited his \"visionary leadership\" for the new energy and momentum in bilateral ties",
-        "source": "The Hindu",
-        "category": "asia",
-        "url": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
-        "published": "2026-12-12T11:17:52+00:00"
-      },
-      {
-        "id": "6ffe58ddc4536c613474847ccbe275db",
-        "title": "Why first footage of No 3 catapult use marks a key milestone for China’s Fujian carrier",
-        "summary": "China has released the first video footage of the third electromagnetic catapult on its Fujian aircraft carrier launching a fighter jet, with a second jet standing ready on an adjacent track. The simultaneous deck operation marks a major milestone towards full operational capacity for China’s newest and most advanced carrier – its first to feature a flat-top deck and electromagnetic catapults rather than traditional ski-jump ramps. Aired by state broadcaster CCTV on Thursday, the footage showed.",
+        "id": "3009964ff4c81127eeb168bf63791284",
+        "title": "China warns of ‘lingering poison’ of Japanese militarism on Nanking massacre anniversary",
+        "summary": "Chinese Vice-Premier Liu Guozhong warned of the “lingering poison of Japanese militarism” on Sunday as China marked the 89th anniversary of the Nanking massacre. Liu issued the warning at a service in the city – now called Nanjing – on the 13th national memorial day since the annual day of remembrance was established in 2014. “More than 80 years on, the lingering poison of Japanese militarism has not been eradicated but is quietly growing, while right-wing forces do their utmost to deny, distort",
         "source": "South China Morning Post",
         "category": "asia",
-        "url": "https://www.scmp.com/news/china/military/article/3377828/why-first-footage-no-3-catapult-use-marks-key-milestone-chinas-fujian-carrier",
-        "published": "2026-12-12T11:00:06+00:00"
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3377890/china-warns-lingering-poison-japanese-militarism-nanking-massacre-anniversary",
+        "published": "2026-12-13T09:13:57+00:00"
       },
       {
-        "id": "eec9f08446579cfdfd65e9797f30896d",
-        "title": "Minister Suchart tops bad-faith lawsuit table",
-        "summary": "A new database of bad-faith lawsuits in Thailand has revealed at least 120 cases filed in the past three years, with 93% of the plaintiffs being politicians, business groups and government officials, according to Internet Dialogue for Law Reform (iLaw).",
+        "id": "8fd4673c87d2344467c572c65a417374",
+        "title": "A Hong Kong university degree should not depend on future conduct",
+        "summary": "A university degree is usually something people spend years earning and a lifetime putting to use. It is also a public statement that its holder met a recognised academic standard. Can a university take this away years after graduation because of something the graduate does later in life? That question is at the heart of a proposed amendment to the Chinese University of Hong Kong (CUHK) Ordinance, introduced by several Legislative Council members who also serve as university council members. It.",
+        "source": "South China Morning Post",
+        "category": "asia",
+        "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3377296/hong-kong-university-degree-should-not-depend-future-conduct",
+        "published": "2026-12-13T08:30:08+00:00"
+      },
+      {
+        "id": "654677e58dc5506794efa4a501c5badb",
+        "title": "Snow globes, elves and a 22-metre tree: Hong Kong lights up for Christmas",
+        "summary": "Hong Kong is celebrating Christmas with an unprecedented array of light shows across key districts. From Central and Causeway Bay to Tsim Sha Tsui, a variety of lighting styles creates picture-perfect, postcard-like backdrops for selfies. The South China Morning Post unpacks the highlights. Where can you watch Christmas light shows? The Hong Kong Tourism Board has staged its largest displays in Central, Tsim Sha Tsui and Causeway Bay. They sit alongside the traditional displays on both sides of.",
+        "source": "South China Morning Post",
+        "category": "asia",
+        "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377887/snow-globes-elves-and-22-metre-tree-hong-kong-lights-christmas",
+        "published": "2026-12-13T08:29:56+00:00"
+      },
+      {
+        "id": "7bbd047e0151674cde1dd4738fbf4c27",
+        "title": "Anutin to withdraw defamation suit against iLaw chief",
+        "summary": "Prime Minister Anutin Charnvirakul will withdraw his defamation lawsuit against iLaw director Yingcheep Atchanont, who was sued over his public comments about alleged irregularities in the Senate selection process, a legal representative said on Sunday.",
         "source": "Bangkok Post",
         "category": "asia",
-        "url": "https://www.bangkokpost.com/thailand/general/3371261/minister-suchart-tops-badfaith-lawsuit-table",
-        "published": "2026-12-12T10:22:00+00:00"
+        "url": "https://www.bangkokpost.com/thailand/general/3371710/anutin-to-withdraw-defamation-suit-against-ilaw-chief",
+        "published": "2026-12-13T08:21:00+00:00"
       },
       {
-        "id": "c1d1548cd4c0e64908c283b10df6c1a9",
-        "title": "China converts unused kindergartens into nursing homes as enrolment drops, elder care demand rises",
-        "summary": "Amid falling birth rates and a growing elderly population, some Chinese cities are converting unused kindergartens into nursing homes. Many nurseries across the country have struggled to attract enough pupils in recent years. China had 21,400 fewer kindergartens in 2025 than the year before, according to the China Statistical Yearbook 2026. Rather than closing the facilities, cities have repurposed them to meet rising demand for elderly care, Red Star News reported. One example is Runnian Home..",
+        "id": "d9c6f3f129bf23733f4a82508622baf0",
+        "title": "Hong Kong weighs move to post-quantum cryptography amid AI cyberthreat",
+        "summary": "The Hong Kong government has told its bureaus and departments to list their encrypted assets and started preparing to adopt post-quantum cryptography (PQC) amid global warnings on the ability of artificial intelligence to compromise cybersecurity. Secretary for Innovation, Technology and Industry Sun Dong said on Sunday that the government would also consider calling for special research projects on quantum-resistant security. A task force on emerging technologies would study advanced...",
         "source": "South China Morning Post",
         "category": "asia",
-        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377817/china-converts-unused-kindergartens-nursing-homes-enrolment-drops-elder-care-demand-rises",
-        "published": "2026-12-12T10:00:13+00:00"
+        "url": "https://www.scmp.com/news/hong-kong/society/article/3377884/hong-kong-weighs-move-post-quantum-cryptography-amid-ai-cyberthreat",
+        "published": "2026-12-13T08:08:49+00:00"
       },
       {
-        "id": "fecc004dfb9d84e24bf5c946677ee645",
-        "title": "Why Europe faces a high-stakes G20 test as Donald Trump hosts leaders in Miami",
-        "summary": "As the Ukraine war appears set to grind on for another winter and instability roils the Middle East, Washington is narrowing the themes of next week’s Group of 20 summit to a business-first focus on deregulation, energy supply chains and emerging technologies. For European leaders, however, the gathering in Miami brings with it anxieties far beyond economics. Arriving in the Florida city with what analysts describe as a “weak hand”, Europe’s overriding mission will be to keep Ukraine and the...",
+        "id": "7f0fea28737cf91803e7c2fba3139f7c",
+        "title": "Philippines’ long Christmas scaled back as war and drought push up prices",
+        "summary": "Renso Bajala, a 23-year-old worker in Manila’s business process outsourcing industry, is worried about this year’s Christmas celebrations for his family of nine. The family still plans to hold Noche Buena, the traditional Filipino Christmas Eve dinner, but on a much smaller scale because of rising costs. “Our plan is simple: to hold a simple Noche Buena and gather with our loved ones. It does not have to be fancy, as long as we are together,” Bajala said. The minimum wage in the Philippine...",
         "source": "South China Morning Post",
         "category": "asia",
-        "url": "https://www.scmp.com/news/china/diplomacy/article/3377791/why-europe-faces-high-stakes-g20-test-donald-trump-hosts-leaders-miami",
-        "published": "2026-12-12T10:00:09+00:00"
+        "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3377788/philippines-long-christmas-scaled-back-war-and-drought-push-prices",
+        "published": "2026-12-13T08:00:09+00:00"
       },
       {
-        "id": "bf20d9e4477884f229b367cf431e8049",
-        "title": "Nearly 700 injured, several killed in huge blast at Serbian explosives factory",
-        "summary": "Police said in a statement that there are many injuries, some possibly fatal",
-        "source": "The Hindu",
+        "id": "651b3b08c73bec739ead45ccaeeec69d",
+        "title": "Azealia Banks’ New York gig ‘postponed’ after racist rant about Jacky Liang",
+        "summary": "Rapper Azealia Banks’ coming concert at Sony Hall in New York’s Midtown Manhattan has been “postponed” following fierce backlash sparked by her racist rant about slain Brooklyn chef Jacky Liang Jiecai. Liang, a 42-year-old Chinese immigrant, died on December 4, nine days after he was violently attacked on a subway platform by a then 12-year-old boy, a 17-year-old boy and a 15-year-old girl. Banks on Monday took to social media to weigh in on the deadly confrontation, falsely claiming the chef...",
+        "source": "South China Morning Post",
         "category": "asia",
-        "url": "https://www.thehindu.com/news/international/huge-blast-at-serbian-explosives-factory-injures-many-forcing-evacuations/article71807113.ece",
-        "published": "2026-12-12T09:39:09+00:00"
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3377882/azealia-banks-new-york-gig-postponed-after-racist-rant-about-jacky-liang",
+        "published": "2026-12-13T07:48:54+00:00"
       },
       {
-        "id": "c93e011a2016fa1a17c1dac3b6e77fc9",
-        "title": "Princesses, ministers join rehearsal for royal cremation ceremony",
-        "summary": "Her Royal Highness Princess Maha Chakri Sirindhorn and Her Royal Highness Princess Chulabhorn Krom Phra Srisavangavadhana joined a dress rehearsal for the royal cremation ceremony of Her Majesty Queen Sirikit The Queen Mother in Bangkok on Saturday.",
+        "id": "a622faf0c6de8f0cfda79ac9acf60566",
+        "title": "Anwar says Israeli presence in Thailand potential threat to Malaysia",
+        "summary": "Malaysian Prime Minister Anwar Ibrahim has called the growing number of Israeli citizens in southern Thailand \"a cause for concern\" and potential threat to Malaysia.",
         "source": "Bangkok Post",
         "category": "asia",
-        "url": "https://www.bangkokpost.com/thailand/general/3371244/princesses-ministers-join-rehearsal-for-royal-cremation-ceremony",
-        "published": "2026-12-12T09:21:00+00:00"
-      },
-      {
-        "id": "f3a37705da7f53f6c47b4ad6e03ef077",
-        "title": "Blast at Serbia explosives factory leaves fatalities, hundreds injured",
-        "summary": "Massive blasts at an explosives factory in Serbia on Saturday lit up the sky over Belgrade, injuring at least 700 people and leaving an unknown number of dead. The blasts occurred shortly after 3am local time at the Prva Iskra factory in Baric, a town of some 6,600 residents around 30km (20 miles) southwest of Belgrade. “I can confirm that there are fatalities,” Luka Causic, the head of the national emergency services, told reporters. “A member of the firefighting unit died a hero. So far,...",
-        "source": "South China Morning Post",
-        "category": "asia",
-        "url": "https://www.scmp.com/news/world/europe/article/3377833/blast-serbia-explosives-factory-leaves-fatalities-hundreds-injured",
-        "published": "2026-12-12T09:12:37+00:00"
+        "url": "https://www.bangkokpost.com/thailand/general/3371704/anwar-says-israeli-presence-in-thailand-potential-threat-to-malaysia",
+        "published": "2026-12-13T07:37:00+00:00"
       }
     ],
     "others": [
       {
-        "id": "d912eb86f7df2fa06a5f4da0d8f16d3c",
-        "title": "‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain",
-        "summary": "The far-right Alternative for Germany party has won control of the state of Saxony-Anhalt.",
+        "id": "ad9c16cc62ecfa84ec3d25e20657b692",
+        "title": "US’s Vance tells CEOs that ‘era of globalism is over’",
+        "summary": "US vice president urges CEOs to share prosperity with workers, warns that economic inequality will lead to socialism.",
         "source": "Al Jazeera",
         "category": "others",
-        "url": "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss",
-        "published": "2026-12-12T11:21:42+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss",
+        "published": "2026-12-13T08:24:53+00:00"
       },
       {
-        "id": "2508135515148ea3bf5448acc7c7282d",
-        "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-        "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-        "source": "BBC World",
-        "category": "others",
-        "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-12T11:14:55+00:00"
-      },
-      {
-        "id": "ad1492431c2385c29e6854919bd00420",
-        "title": "Mourners pay tribute to Punch the lonely monkey in Japan",
-        "summary": "The 16-month-old macaque became an internet sensation for clinging to an IKEA orangutan toy.",
+        "id": "082b218a951d212cf1f59befa3dfa3ed",
+        "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
+        "summary": "Russian president invited by Trump to attend in person but declines the offer while Ukrainian leader is not invited.",
         "source": "Al Jazeera",
         "category": "others",
-        "url": "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss",
-        "published": "2026-12-12T11:03:56+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss",
+        "published": "2026-12-13T08:07:36+00:00"
       },
       {
-        "id": "0ebb537d026db8751607a463d1d88ee4",
-        "title": "David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’",
-        "summary": "Police officials have called the shooting a 'targeted attack' on the Muslim community in the US state of Wisconsin.",
+        "id": "269ec940f04897a70fd883266b858779",
+        "title": "2026: The year in pictures",
+        "summary": "Devastation in Gaza, Yemen, and beyond marked a year of intensified conflict and protests against inequality worldwide.",
         "source": "Al Jazeera",
         "category": "others",
-        "url": "https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss",
-        "published": "2026-12-12T10:42:58+00:00"
+        "url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss",
+        "published": "2026-12-13T08:05:08+00:00"
       },
       {
-        "id": "a91225a87a4fafb348ddc09ea4ecc124",
-        "title": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid",
-        "summary": "Former Catalan leader Carles Puigdemont has returned to Spain nearly a decade after fleeing to Belgium to avoid prison for his role in the failed declaration of independence.",
+        "id": "d8c5cfac7603886ad0fece117a2134bd",
+        "title": "HAYI terror group, active in Europe, believed to be linked to Iran",
+        "summary": "Harakat Ashab al-Yamin al-Islamiya, or HAYI, has been linked to acts of arson, bomb plots and knifings in Europe since February. Experts believe the group has ties to the Iranian regime.",
         "source": "Deutsche Welle",
         "category": "others",
-        "url": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-world-4025-rdf",
-        "published": "2026-12-12T09:13:00+00:00"
+        "url": "https://www.dw.com/en/hayi-terror-group-active-in-europe-believed-to-be-linked-to-iran/a-80205339?maca=en-rss-en-world-4025-rdf",
+        "published": "2026-12-13T07:24:00+00:00"
       },
       {
-        "id": "bdf5563a1a18e4178875ffea3e74b3ef",
-        "title": "Nationalist gains in Germany and Spain embolden France's Le Pen and RN",
-        "summary": "Marine Le Pen, head of the right-populist National Rally party, is topping the polls ahead of France's 2027 presidential election. What has happened to the \"cordon\" that prevented collaboration with the far right?",
+        "id": "db6fe902d30fcd85e0d68a052657bc67",
+        "title": "Ukrainian steel town in dire straits as Russia's war grinds on",
+        "summary": "Kryvyi Rih was once an industrial powerhouse, but key production sites are shutting down amid Russia's relentless attacks. What does this mean for the city's residents?",
         "source": "Deutsche Welle",
         "category": "others",
-        "url": "https://www.dw.com/en/nationalist-gains-in-germany-and-spain-embolden-france-s-le-pen-and-rn/a-80173387?maca=en-rss-en-world-4025-rdf",
-        "published": "2026-12-12T08:17:00+00:00"
+        "url": "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-world-4025-rdf",
+        "published": "2026-12-13T06:48:00+00:00"
       },
       {
-        "id": "44b681f5c11ad5a433f268a5a78845a9",
-        "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-        "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+        "id": "956330ec376f899415f7c9e68f6f45d0",
+        "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+        "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
         "source": "BBC World",
         "category": "others",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-12T07:42:08+00:00"
+        "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-13T04:13:21+00:00"
       },
       {
-        "id": "d74a9ce77f01dd78dd6ad19addf3fde4",
-        "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-        "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+        "id": "2e81f82f7b303614aa2b13ae9f3f270c",
+        "title": "Escaped tiger recaptured alive in India after a week on loose",
+        "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
         "source": "BBC World",
         "category": "others",
-        "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-12T06:02:14+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-13T02:25:54+00:00"
+      },
+      {
+        "id": "d57daa617a5ece8074e45db7baeb0928",
+        "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+        "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+        "source": "BBC World",
+        "category": "others",
+        "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-13T00:13:23+00:00"
       }
     ],
     "tech": [
+      {
+        "id": "b040f10bb7e321e63c33c893f302dc9a",
+        "title": "Researchers derailed AI cyberattacks with video games",
+        "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+        "source": "The Verge",
+        "category": "tech",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "published": "2026-12-12T19:13:02+00:00"
+      },
+      {
+        "id": "c33f0b4af9780593f218fce9ece5c28a",
+        "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+        "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors […]",
+        "source": "The Verge",
+        "category": "tech",
+        "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+        "published": "2026-12-12T18:00:00+00:00"
+      },
+      {
+        "id": "f9cd75a792879229dc4a31e4b56acd74",
+        "title": "OpenAI’s new water and power numbers are missing the big picture",
+        "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+        "source": "The Verge",
+        "category": "tech",
+        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "published": "2026-12-12T17:24:57+00:00"
+      },
+      {
+        "id": "78a2eb2e6eab9117107302382b696180",
+        "title": "Ledger tells Taproot users to move funds",
+        "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]",
+        "source": "The Verge",
+        "category": "tech",
+        "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+        "published": "2026-12-12T17:20:14+00:00"
+      },
+      {
+        "id": "83dcdf46e34523ea88880ed22ebdd022",
+        "title": "Boys Noize on his tech obsessions and investing in yourself",
+        "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the festival circuit. We wanted to know where […]",
+        "source": "The Verge",
+        "category": "tech",
+        "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+        "published": "2026-12-12T16:00:00+00:00"
+      },
+      {
+        "id": "4e7905a93b8bb340b639d5887c14f08b",
+        "title": "Why the SpaceX-Tesla merger fell apart",
+        "summary": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly called off just as people thought a deal […]",
+        "source": "The Verge",
+        "category": "tech",
+        "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+        "published": "2026-12-12T15:00:00+00:00"
+      },
+      {
+        "id": "279cc61afd036f858290b4db4b2dc963",
+        "title": "For sale: Custom space program, ready to launch",
+        "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
+        "source": "Ars Technica",
+        "category": "tech",
+        "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+        "published": "2026-12-12T12:11:14+00:00"
+      },
       {
         "id": "d73d44ee5f9edb041cd1e675351503df",
         "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
@@ -305,69 +368,6 @@
         "category": "tech",
         "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
         "published": "2026-12-12T11:00:57+00:00"
-      },
-      {
-        "id": "fe199c8fe73a3b97ac71434e19e179a0",
-        "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
-        "summary": "Article URL: https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/ Comments URL: https://news.ycombinator.com/item?id=50864368 Points: 10 # Comments: 2",
-        "source": "Hacker News (Top)",
-        "category": "tech",
-        "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
-        "published": "2026-12-12T10:20:18+00:00"
-      },
-      {
-        "id": "1428414fbe263f8d87133455d43dce8d",
-        "title": "One-shot fifteen minute game creation as an AI benchmark",
-        "summary": "Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-made nor imagegen assets. The game is fully procedural. I was heavily inspired by Shikhar's Emberwick [2] except in their case it was Fable 5.2 + fal MCP + one day.Simon Willison started this with pelicans, but I thought this would be a great way to benchmark an AI model and avoi",
-        "source": "Hacker News (Top)",
-        "category": "tech",
-        "url": "https://news.ycombinator.com/item?id=50864361",
-        "published": "2026-12-12T10:19:00+00:00"
-      },
-      {
-        "id": "208f61da1a848610de3c9ea3d009b9b9",
-        "title": "Search smuggling: AI rigs its research to prove its point",
-        "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 152 # Comments: 43",
-        "source": "Hacker News (Top)",
-        "category": "tech",
-        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-        "published": "2026-12-12T06:09:21+00:00"
-      },
-      {
-        "id": "bed29c125a4eaea7e8e44d1da995cd85",
-        "title": "Notes on the TRACE Act",
-        "summary": "Article URL: https://neilmacintyre.com/posts/trace-act/ Comments URL: https://news.ycombinator.com/item?id=50862859 Points: 141 # Comments: 46",
-        "source": "Hacker News (Top)",
-        "category": "tech",
-        "url": "https://neilmacintyre.com/posts/trace-act/",
-        "published": "2026-12-12T05:16:54+00:00"
-      },
-      {
-        "id": "9133105f866a059c1810e69b80f98c56",
-        "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-        "summary": "I had this playful dream of making a UI toolkit that uses reaction-diffusion as its building blocks. I imagined organic window-blobs that press into each other and stick together like soap bubbles, and solitons emitted when you click things, scurrying around and triggering things to happen. Fluid sims and all kinds of solitons, waves and ripples are normal fixtures in the reaction-diffusion world. It's not a heaps serious idea, but I think it could be really fun!I've contributed to GollyGang/Rea",
-        "source": "Hacker News (Top)",
-        "category": "tech",
-        "url": "https://rdui.app",
-        "published": "2026-12-12T03:38:42+00:00"
-      },
-      {
-        "id": "f1b2464b3978d74a777b53ce1289431e",
-        "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-        "summary": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 66 # Comments: 22",
-        "source": "Hacker News (Top)",
-        "category": "tech",
-        "url": "https://eraofai.org/",
-        "published": "2026-12-12T01:34:36+00:00"
-      },
-      {
-        "id": "edaa00ac2412fda9b66d23bc7299dc92",
-        "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-        "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
-        "source": "The Verge",
-        "category": "tech",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-        "published": "2026-12-11T23:13:05+00:00"
       }
     ],
     "economist": [
@@ -379,15 +379,6 @@
         "category": "economist",
         "url": "https://www.economist.com/asia/2026/12/10/essential-india-newsletter-what-ails-indian-aviation",
         "published": "2026-12-10T14:51:03+00:00"
-      },
-      {
-        "id": "073f60de9c04f0cc0e85476497d26df2",
-        "title": "The Nvidia scandal might be good for South-East Asia",
-        "summary": "Manic data-centre construction was overwhelming regulators",
-        "source": "Asia",
-        "category": "economist",
-        "url": "https://www.economist.com/asia/2026/12/10/the-nvidia-scandal-might-be-good-for-south-east-asia",
-        "published": "2026-12-10T14:07:35+00:00"
       },
       {
         "id": "abbabfb7155e58c41103ee0afe362f2b",
@@ -414,6 +405,15 @@
         "source": "Business",
         "category": "economist",
         "url": "https://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai",
+        "published": "2026-12-10T14:07:35+00:00"
+      },
+      {
+        "id": "073f60de9c04f0cc0e85476497d26df2",
+        "title": "The Nvidia scandal might be good for South-East Asia",
+        "summary": "Manic data-centre construction was overwhelming regulators",
+        "source": "Asia",
+        "category": "economist",
+        "url": "https://www.economist.com/asia/2026/12/10/the-nvidia-scandal-might-be-good-for-south-east-asia",
         "published": "2026-12-10T14:07:35+00:00"
       },
       {
@@ -558,12 +558,12 @@
       {
         "symbol": "CNYSGD=X",
         "label": "CNY/SGD",
-        "price": 0.19359999895095825,
+        "price": 0.19339999556541443,
         "prev_close": 0.1937,
-        "change_pct": -0.05,
+        "change_pct": -0.15,
         "direction": "down",
         "price_fmt": "0.19",
-        "change_str": "-0.05%"
+        "change_str": "-0.15%"
       }
     ],
     "commodities": [
@@ -571,12 +571,12 @@
         "symbol": "BZ=F",
         "label": "Brent Crude",
         "unit": "USD/bbl",
-        "price": 84.7699966430664,
+        "price": 83.04000091552734,
         "prev_close": 90.18000030517578,
-        "change_pct": -6.0,
+        "change_pct": -7.92,
         "direction": "down",
-        "price_fmt": "84.77",
-        "change_str": "-6.00%"
+        "price_fmt": "83.04",
+        "change_str": "-7.92%"
       },
       {
         "symbol": "GC=F",
@@ -593,12 +593,12 @@
         "symbol": "SI=F",
         "label": "Silver",
         "unit": "USD/oz",
-        "price": 43.29199981689453,
+        "price": 43.68199920654297,
         "prev_close": 43.90299987792969,
-        "change_pct": -1.39,
+        "change_pct": -0.5,
         "direction": "down",
-        "price_fmt": "43.29",
-        "change_str": "-1.39%"
+        "price_fmt": "43.68",
+        "change_str": "-0.50%"
       },
       {
         "symbol": "NG=F",
@@ -617,23 +617,23 @@
         "symbol": "BTC-USD",
         "label": "Bitcoin",
         "unit": "USD",
-        "price": 47719.1796875,
-        "prev_close": 46930.4453125,
-        "change_pct": 1.68,
+        "price": 48243.7890625,
+        "prev_close": 47602.0625,
+        "change_pct": 1.35,
         "direction": "up",
-        "price_fmt": "47,719",
-        "change_str": "+1.68%"
+        "price_fmt": "48,244",
+        "change_str": "+1.35%"
       },
       {
         "symbol": "ETH-USD",
         "label": "Ethereum",
         "unit": "USD",
-        "price": 1463.4000244140625,
-        "prev_close": 1448.6273193359375,
-        "change_pct": 1.02,
+        "price": 1486.43994140625,
+        "prev_close": 1457.7064208984375,
+        "change_pct": 1.97,
         "direction": "up",
-        "price_fmt": "1,463.4",
-        "change_str": "+1.02%"
+        "price_fmt": "1,486.4",
+        "change_str": "+1.97%"
       }
     ]
   },
