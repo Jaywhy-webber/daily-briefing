@@ -2,375 +2,393 @@
   "news": {
     "singapore": [
       {
-        "id": "378da7b4ed1bd416ea7494a03bfc287e",
-        "title": "Eight new pop-up spaces for migrant workers to be rolled out from December",
-        "summary": "They are part of the Ministry of Manpower's ongoing efforts to provide more space for migrant workers and migrant domestic workers to socialise, learn and pursue their interests outside of work.",
+        "id": "bdd69910b659f825db79920bf039119e",
+        "title": "Man gets 2 weeks’ jail for assaulting girlfriend’s 10-year-old son",
+        "summary": "The man attacked the victim after he saw the boy throwing a ball at his son.",
+        "source": "The Straits Times",
+        "category": "singapore",
+        "url": "https://www.straitstimes.com/singapore/courts-crime/man-gets-2-weeks-jail-for-assaulting-girlfriends-10-year-old-son",
+        "published": "2026-12-14T09:35:40+00:00"
+      },
+      {
+        "id": "94472e2f8827eabafaf34c75a18bb925",
+        "title": "AWS working to add 100MW of new data centre capacity in Singapore",
+        "summary": "The Amazon subsidiary and Singapore Economic Development Board (EDB) have signed a Memorandum of Understanding (MOU) for the proposed allocation.",
         "source": "Channel NewsAsia",
         "category": "singapore",
-        "url": "https://www.channelnewsasia.com/singapore/migrant-workers-pop-up-ministry-manpower-6712741",
-        "published": "2026-12-13T09:00:18+00:00"
+        "url": "https://www.channelnewsasia.com/singapore/aws-expand-data-centre-capacity-ai-adoption-mou-6714666",
+        "published": "2026-12-14T09:08:00+00:00"
       },
       {
-        "id": "b6a8770a4de7e9ff871dd438bc4aee1b",
-        "title": "Navy officer Lye Yu Xuan named Singapore’s first female military Rhodes Scholar",
-        "summary": "Lieutenant Lye, 23, will be heading to the University of Oxford in October 2027.",
+        "id": "67153bbae34250e710d56ca23ad1a695",
+        "title": "Man jailed after attacking girlfriend's 10-year-old son for throwing ball at his own child",
+        "summary": "He grabbed the boy repeatedly by the hair and restrained him.",
         "source": "Channel NewsAsia",
         "category": "singapore",
-        "url": "https://www.channelnewsasia.com/singapore/rhodes-scholarship-lye-yu-xuan-navy-first-female-military-6712866",
-        "published": "2026-12-13T08:54:24+00:00"
+        "url": "https://www.channelnewsasia.com/singapore/man-jail-attack-girlfriend-son-6714681",
+        "published": "2026-12-14T09:08:00+00:00"
       },
       {
-        "id": "7f3f2b6cd362e455ac07d8060b33ee31",
-        "title": "Female cyclist dies after accident with rubbish truck in Woodlands",
-        "summary": "A 52-year-old male garbage truck driver was conscious when taken to the hospital.",
+        "id": "59a3027450440eaf9505e7f60dbd6d97",
+        "title": "New vogue: Young Singaporean creators turn to zines to capture feelings of everyday life",
+        "summary": "Their zines cover topics like memories of a Sengkang mall and material culture.",
         "source": "The Straits Times",
         "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/female-cyclist-dies-after-accident-with-rubbish-truck-in-woodlands",
-        "published": "2026-12-13T08:19:10+00:00"
+        "url": "https://www.straitstimes.com/singapore/community/new-vogue-young-singaporean-creators-turn-to-zines-to-capture-feelings-of-everyday-life",
+        "published": "2026-12-14T09:00:00+00:00"
       },
       {
-        "id": "9db6657ea72abbce36380076814e74de",
-        "title": "Missing: 20-year-old man last seen in Ang Mo Kio",
-        "summary": "Ronald Htun was last spotted near Block 588A Ang Mo Kio Street 52 at about 4pm on Dec 12.",
-        "source": "The Straits Times",
+        "id": "91f10dc2605bbeb1a1ed5ab4a48da390",
+        "title": "Singapore-produced animated series Stuffed Warriors to debut on Cartoonito and Cartoon Network",
+        "summary": "The children's action-comedy, co-produced by Mediacorp and Skydance, will begin its regional rollout across 12 Asia Pacific markets on Dec 19, with plans to reach HBO Max audiences in 2027.",
+        "source": "Channel NewsAsia",
         "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/missing-20-year-old-man-last-seen-in-ang-mo-kio",
-        "published": "2026-12-13T06:33:00+00:00"
+        "url": "https://www.channelnewsasia.com/lifestyle/entertainment/mediacorp-skydance-stuffed-warriors-6714536",
+        "published": "2026-12-14T08:51:31+00:00"
       },
       {
-        "id": "1ecfe66657fb4d271987724772a5738a",
-        "title": "Missing: Man, 56, last seen in Ang Mo Kio on Dec 12",
-        "summary": "Rosli Hakim, 56, was last seen near Block 406 Ang Mo Kio Avenue 10.",
-        "source": "The Straits Times",
+        "id": "506c1b3485ad19a331477c9bed18ad39",
+        "title": "‘It gave me back my life’: How a former PE teacher recovered from burnout through volunteering",
+        "summary": "After leaving a demanding teaching career, Ms Lena Ong - who once dreamt of playing basketball for Singapore - found a renewed sense of purpose by volunteering with Team Nila.",
+        "source": "Channel NewsAsia",
         "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/missing-man-56-last-seen-in-ang-mo-kio-on-dec-12",
-        "published": "2026-12-13T05:57:00+00:00"
+        "url": "https://www.channelnewsasia.com/singapore/volunteer-team-nila-lena-ong-basketball-6714616",
+        "published": "2026-12-14T08:40:20+00:00"
       },
       {
-        "id": "f562ef2e216c93bf13f428bc97bd0ad4",
-        "title": "SIA flight from Amsterdam to Singapore diverted to Istanbul after cabin smoke",
-        "summary": "Singapore Airlines said it is investigating the cause of the smoke on flight SQ323.",
-        "source": "The Straits Times",
+        "id": "490231ffa2f4c1d08a7679f0f116ea40",
+        "title": "Corroded coin removed from stomach of dwarf caiman at Mandai Wildlife Reserve",
+        "summary": "The 10-cent coin was discovered during a health assessment and retrieved via gastroscopy.",
+        "source": "Channel NewsAsia",
         "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/sia-flight-from-amsterdam-to-singapore-diverted-to-istanbul-after-cabin-smoke",
-        "published": "2026-12-13T05:05:00+00:00"
+        "url": "https://www.channelnewsasia.com/singapore/dwarf-caiman-coin-corroded-stomach-mandai-wildlife-reserve-6714481",
+        "published": "2026-12-14T07:14:22+00:00"
       },
       {
-        "id": "ce9d86f46cd2d0abbd74aa4357ab16d5",
-        "title": "‘I didn’t have to stress about social stuff’: What it takes for people with autism to stay in a job",
-        "summary": "As at 2025, only about 1 in 4 employed residents with disabilities worked for the same employer for at least one year.",
-        "source": "The Straits Times",
+        "id": "9084e6e7ed84aadf82b31f5d32a698cb",
+        "title": "South Korea appoints minister despite 'dirtiest races' remark about Singapore",
+        "summary": "South Korea's new interior minister Han Jun-ho previously described Singapore as a \"country where the dirtiest races in the world live together\".",
+        "source": "Channel NewsAsia",
         "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/community/i-didnt-have-to-stress-about-social-stuff-what-it-takes-for-people-with-autism-to-stay-in-a-job",
-        "published": "2026-12-13T04:00:00+00:00"
-      },
-      {
-        "id": "961cb935e442a1501225266169cc82f1",
-        "title": "Why one mum took her four sons worldschooling across 12 countries",
-        "summary": "Families who have tried this out share practical tips for worldschooling on any schedule.",
-        "source": "The Straits Times",
-        "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/parenting-education/why-one-mum-took-her-four-sons-worldschooling-across-12-countries",
-        "published": "2026-12-13T03:44:00+00:00"
+        "url": "https://www.channelnewsasia.com/east-asia/south-korea-appoints-singapore-dirtiest-races-remark-minister-6714546",
+        "published": "2026-12-14T07:13:00+00:00"
       }
     ],
     "us": [
       {
-        "id": "3b0ddc0dc55ee0f6b0bf610fd6f56911",
-        "title": "New law bans Japanese princess from becoming empress, prompting protests",
-        "summary": "Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that.",
+        "id": "7cfce62eba42d4df0039c31cc0791b24",
+        "title": "NEWSBRIEF: TRUMP G20 AT DORAL, CONGRESS' UNFINISHED BUSINESS, TRUMP'S LISA COOK 'HEARING'",
+        "summary": "Trump hosts G20 leaders in Florida, How will Republicans use the last week on the legislative calendar, White House holds an unusual \"hearing\" to weigh charges against a sitting Fed governor.",
         "source": "NPR",
         "category": "us",
-        "url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
-        "published": "2026-12-13T09:07:25+00:00"
+        "url": "https://www.npr.org/2026/12/14/nx-s1-6071913/newsbrief-trump-g20-at-doral-congress-unfinished-business-trumps-lisa-cook-hearing",
+        "published": "2026-12-14T09:02:32+00:00"
       },
       {
-        "id": "7623c2addd4d5b30b95b0c186b92e3d1",
-        "title": "Trump says Putin will join G20 via Zoom",
-        "summary": "President Trump said Saturday evening that Russian President Vladimir Putin would join the upcoming Group of 20 (G20) Leaders’ Summit virtually, after previously indicating the leader would likely skip the annual meeting. “President Putin will be working, will be going through Zoom,” the president told members of the media after landing in West Palm Beach,…",
-        "source": "The Hill",
-        "category": "us",
-        "url": "https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/",
-        "published": "2026-12-13T03:37:17+00:00"
-      },
-      {
-        "id": "01733108888c6c56f3b12937a10a5cf7",
-        "title": "Moskowitz says he’ll ‘take a look’ at 2028 Senate run against Ashley Moody",
-        "summary": "Democratic Rep. Jared Moskowitz (Fla.) indicated this week he was considering launching a challenge to GOP Sen. Ashley Moody (Fla.) in the 2028 Senate election. The Democratic lawmaker, who won reelection to Congress in a competitive House race, told CBS Miami on Sunday his central focus remains on serving his district and addressing issues like…",
-        "source": "The Hill",
-        "category": "us",
-        "url": "https://thehill.com/homenews/campaign/6277077-moskowitz-considers-florida-senate-run/",
-        "published": "2026-12-13T03:06:15+00:00"
-      },
-      {
-        "id": "5b6fc2e922b34d63662806a689b80be8",
-        "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
-        "summary": "In the wake of a Friday \"targeted attack\" by a gunman, leaders of a Milwaukee mosque praised the 21-year-old volunteer security guard who they said saved lives by sacrificing himself.",
+        "id": "31ab9af3f030c1fc01c8e4bfee17c4ab",
+        "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+        "summary": "A strong earthquake struck northwestern China early Monday, killing at least 61 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures.",
         "source": "NPR",
         "category": "us",
-        "url": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
-        "published": "2026-12-13T03:02:46+00:00"
+        "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+        "published": "2026-12-14T06:46:24+00:00"
       },
       {
-        "id": "4f30f92c06bf04c7fe9874f5d1ccf3ac",
-        "title": "Republican wins Louisiana runoff for Letlow seat",
-        "summary": "Republican Gabe Firment is projected to win the Louisiana runoff for Sen.-elect Julia Letlow’s (R) House seat in the 5th District, according to Decision Desk HQ. With 70 percent reporting, Firment leads with about 56 percent to state Rep. Pat Moore’s (D) 44 percent. Firment, a state representative, defeated Moore for a House district that…",
+        "id": "f2a748a4190537ea5e210a228dd365ce",
+        "title": "Ivanka Trump ‘not considering’ UN ambassador role after president’s suggestion",
+        "summary": "Ivanka Trump, the second child of President Trump, turned down the role of the U.S. ambassador to the United Nations on Sunday night after the president said he was considering her for the position. “I’m deeply touched by the President’s kind words and grateful for the confidence he has always placed in me,” she wrote…",
         "source": "The Hill",
         "category": "us",
-        "url": "https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/",
-        "published": "2026-12-13T02:57:57+00:00"
+        "url": "https://thehill.com/homenews/administration/6278012-ivanka-trump-not-considering-un-ambassador/",
+        "published": "2026-12-14T04:02:23+00:00"
       },
       {
-        "id": "70e34515438bee626b9013e15499e169",
-        "title": "Republican wins Fields’s redistricted House seat in Louisiana",
-        "summary": "Republican Blake Miguez is projected to win a House runoff in Louisiana, successfully flipping the 6th District after redistricting made it redder, according to Decision Desk HQ. With 56 percent reporting, Miguez holds about 55 percent of the vote to Democrat Chauna Banks’ nearly 45 percent. Miguez, a state senator, defeated Banks in their Saturday…",
+        "id": "dc117f7d8331f4c5d42f2a02329e9a52",
+        "title": "Trump says he will meet with Saudi defense minister, Italy, France at G20 summit",
+        "summary": "President Trump said Sunday he would be meeting with the Saudi defense minister that night amid continued turmoil in the Middle East. When asked Sunday evening by a reporter about if he was set to have a meeting with Prince Khalid bin Salman, the Saudi defense chief, after landing in Miami, he said he was…",
         "source": "The Hill",
         "category": "us",
-        "url": "https://thehill.com/homenews/house/6272844-miguez-wins-louisiana-house-runoff/",
-        "published": "2026-12-13T02:46:09+00:00"
+        "url": "https://thehill.com/homenews/administration/6278015-trump-saudi-defense-minister-meeting/",
+        "published": "2026-12-14T03:59:11+00:00"
       },
       {
-        "id": "5a22a6f191ece16de190fb3ac7d53d50",
-        "title": "Louisiana’s Fields wins state Senate seat after declining House reelection bid",
-        "summary": "Rep. Cleo Fields (D-La.) has won a seat in the Louisiana state Senate after he forewent a reelection bid for his redistricted U.S. House seat, Decision Desk HQ projects. With 47 percent reporting, Fields holds about 82 percent of the vote to his opponent Joel Porter’s 18 percent. Porter dropped out of the race last…",
+        "id": "e7b123f089f2937dfb19a8ec320db2d8",
+        "title": "Johnson debating if he’d be a ‘bigger influence on things’ outside of Congress",
+        "summary": "House Speaker Mike Johnson on Sunday said he was debating if he could increase his “influence on things” if he left Congress. In an interview on “Fox News Sunday,” host Shannon Bream asked Johnson if he would finish his upcoming House term. “We haven’t made any big decisions about the future. I mean, I’m going…",
         "source": "The Hill",
         "category": "us",
-        "url": "https://thehill.com/homenews/campaign/6275713-fields-wins-louisiana-state-senate-election/",
-        "published": "2026-12-13T02:13:37+00:00"
+        "url": "https://thehill.com/homenews/house/6277995-mike-johnson-house-speaker-future/",
+        "published": "2026-12-14T02:26:54+00:00"
       },
       {
-        "id": "9c524e091535b1418bc0f979de5ad1ac",
-        "title": "Vance compares tablets in classrooms to cigarettes in WSJ interview",
-        "summary": "Vice President JD Vance this week criticized the adoption of Google Chromebooks and tablet devices in classrooms across the country and suggested public school systems should crack down on student screen time as they would smoking. In an interview with The Wall Street Journal published Friday, Vance expressed concern about economic inequities between how public…",
+        "id": "6a460b1043a37c6199a76181a2621198",
+        "title": "Senior US officials believe there is ‘good chance’ of trade deal with India",
+        "summary": "Senior U.S. officials believe there is a “good chance” for a U.S.-India trade deal after the two countries came to an interim agreement earlier this year, according to The Hill’s broadcasting partner NewsNation. New Delhi and Washington in February unveiled a framework for a temporary trade deal, with both nations saying the agreement reaffirmed their…",
         "source": "The Hill",
         "category": "us",
-        "url": "https://thehill.com/homenews/administration/6277037-vance-criticizes-school-tablets/",
-        "published": "2026-12-13T00:41:37+00:00"
+        "url": "https://thehill.com/policy/international/6277958-us-india-trade-deal-likelihood/",
+        "published": "2026-12-14T01:21:17+00:00"
+      },
+      {
+        "id": "039013c0f396bb073331d92c9331e36d",
+        "title": "Philadelphia chosen to host 2028 Democratic National Convention",
+        "summary": "The 2028 Democratic National Convention is set to take place in Philadelphia, the Democratic National Committee (DNC) said Sunday. In a Sunday press release, the committee said that the convention will take place Aug. 7-10, 2028, at Xfinity Mobile Arena in Philadelphia. According to the DNC, the city’s bid for the convention “exceeded many of…",
+        "source": "The Hill",
+        "category": "us",
+        "url": "https://thehill.com/policy/6277857-philadelphia-to-host-2028-dnc/",
+        "published": "2026-12-13T23:11:41+00:00"
+      },
+      {
+        "id": "5a15c5064402b84d42e4da910fe8788d",
+        "title": "Raimondo blasts Lutnick over chip export controls: ‘China’s laughing at us’",
+        "summary": "Former Commerce Secretary Gina Raimondo on Sunday accused her successor, Howard Lutnick, of undermining America’s advantage over China in the artificial intelligence race by loosening export controls and allowing powerful chips to get to Beijing. “China’s laughing at us,” Raimondo told host Jonathan Karl on ABC News’s “This Week.” “[Chinese] President Xi [Jinping] and China,…",
+        "source": "The Hill",
+        "category": "us",
+        "url": "https://thehill.com/homenews/administration/6277837-raimondo-lutnick-nvidia-chips/",
+        "published": "2026-12-13T22:51:40+00:00"
       }
     ],
     "asia": [
       {
-        "id": "3009964ff4c81127eeb168bf63791284",
-        "title": "China warns of ‘lingering poison’ of Japanese militarism on Nanking massacre anniversary",
-        "summary": "Chinese Vice-Premier Liu Guozhong warned of the “lingering poison of Japanese militarism” on Sunday as China marked the 89th anniversary of the Nanking massacre. Liu issued the warning at a service in the city – now called Nanjing – on the 13th national memorial day since the annual day of remembrance was established in 2014. “More than 80 years on, the lingering poison of Japanese militarism has not been eradicated but is quietly growing, while right-wing forces do their utmost to deny, distort",
+        "id": "ed20f1ee99c13059319509d89ef9983f",
+        "title": "Xi meets EU leaders as G20 stand-off underlines global trade tensions",
+        "summary": "Chinese President Xi Jinping met European Union leaders for the first time in more than a year as the nation’s bulging trade surplus strains relations with the bloc and other members of the Group of 20 (G20). “China is not a maker of Europe’s troubles,” Xi told European Council President Antonio Costa and European Commission President Ursula von der Leyen on Sunday in Miami, ahead of the summit of the G20 that comprises the world’s major economies. Rather, it was “a partner that can help Europe.",
         "source": "South China Morning Post",
         "category": "asia",
-        "url": "https://www.scmp.com/news/china/diplomacy/article/3377890/china-warns-lingering-poison-japanese-militarism-nanking-massacre-anniversary",
-        "published": "2026-12-13T09:13:57+00:00"
+        "url": "https://www.scmp.com/plus/economy/global-economy/article/3378013/xi-meets-eu-leaders-g20-stand-underlines-global-trade-tensions",
+        "published": "2026-12-14T09:41:48+00:00"
       },
       {
-        "id": "8fd4673c87d2344467c572c65a417374",
-        "title": "A Hong Kong university degree should not depend on future conduct",
-        "summary": "A university degree is usually something people spend years earning and a lifetime putting to use. It is also a public statement that its holder met a recognised academic standard. Can a university take this away years after graduation because of something the graduate does later in life? That question is at the heart of a proposed amendment to the Chinese University of Hong Kong (CUHK) Ordinance, introduced by several Legislative Council members who also serve as university council members. It.",
+        "id": "07f5538277fa8af19d647d7e4d3e66c6",
+        "title": "Can Sarawak’s election win change how Malaysia shares its gas wealth?",
+        "summary": "Sarawak’s premier Abang Johari Openg used Saturday’s landslide election victory in the oil-rich Malaysian state on Borneo to press the federal government for more control over its gas, much of which goes to buyers across Asia. Before the vote, he set a year-end deadline for a deal on who can buy and sell the fuel within Sarawak. The win strengthens Sarawak’s hand in talks with Prime Minister Anwar Ibrahim, according to analysts. Getting more gas to the state’s factories and power plants depends.",
         "source": "South China Morning Post",
         "category": "asia",
-        "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3377296/hong-kong-university-degree-should-not-depend-future-conduct",
-        "published": "2026-12-13T08:30:08+00:00"
+        "url": "https://www.scmp.com/week-asia/politics/article/3377994/can-sarawaks-election-win-change-how-malaysia-shares-its-gas-wealth",
+        "published": "2026-12-14T09:30:08+00:00"
       },
       {
-        "id": "654677e58dc5506794efa4a501c5badb",
-        "title": "Snow globes, elves and a 22-metre tree: Hong Kong lights up for Christmas",
-        "summary": "Hong Kong is celebrating Christmas with an unprecedented array of light shows across key districts. From Central and Causeway Bay to Tsim Sha Tsui, a variety of lighting styles creates picture-perfect, postcard-like backdrops for selfies. The South China Morning Post unpacks the highlights. Where can you watch Christmas light shows? The Hong Kong Tourism Board has staged its largest displays in Central, Tsim Sha Tsui and Causeway Bay. They sit alongside the traditional displays on both sides of.",
+        "id": "c7a9aed909be85ee17e5ad0cefa28c6c",
+        "title": "Retired property adviser guilty of plotting HK$2.1m bribe to rig renovation bid",
+        "summary": "A retired property adviser has been convicted of conspiring to offer a HK$2.1 million (US$268,178) bribe to the secretary of a Hong Kong residential estate, in order to help an engineering firm win a HK$70 million renovation contract. The District Court on Monday found Ronny Ho Por-tim, 78, guilty of conspiracy to offer an advantage to an agent, an offence punishable by up to seven years in jail. The court heard that between 2021 and 2022, Ho tried to rig the tender for renovation works at Kwan.",
         "source": "South China Morning Post",
         "category": "asia",
-        "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377887/snow-globes-elves-and-22-metre-tree-hong-kong-lights-christmas",
-        "published": "2026-12-13T08:29:56+00:00"
+        "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378007/retired-property-adviser-guilty-plotting-hk21m-bribe-rig-renovation-bid",
+        "published": "2026-12-14T09:14:16+00:00"
       },
       {
-        "id": "7bbd047e0151674cde1dd4738fbf4c27",
-        "title": "Anutin to withdraw defamation suit against iLaw chief",
-        "summary": "Prime Minister Anutin Charnvirakul will withdraw his defamation lawsuit against iLaw director Yingcheep Atchanont, who was sued over his public comments about alleged irregularities in the Senate selection process, a legal representative said on Sunday.",
-        "source": "Bangkok Post",
-        "category": "asia",
-        "url": "https://www.bangkokpost.com/thailand/general/3371710/anutin-to-withdraw-defamation-suit-against-ilaw-chief",
-        "published": "2026-12-13T08:21:00+00:00"
-      },
-      {
-        "id": "d9c6f3f129bf23733f4a82508622baf0",
-        "title": "Hong Kong weighs move to post-quantum cryptography amid AI cyberthreat",
-        "summary": "The Hong Kong government has told its bureaus and departments to list their encrypted assets and started preparing to adopt post-quantum cryptography (PQC) amid global warnings on the ability of artificial intelligence to compromise cybersecurity. Secretary for Innovation, Technology and Industry Sun Dong said on Sunday that the government would also consider calling for special research projects on quantum-resistant security. A task force on emerging technologies would study advanced...",
+        "id": "bfde55e9ccc40dcccd1c0c5c6031dc12",
+        "title": "Hong Kong turns to AI to speed up genetic testing for high-risk prospective parents",
+        "summary": "Hong Kong is turning to AI to screen the genes of people who hope to have children but face a high risk of passing on hidden genetic disorders, in a scheme targeting more than 1,200 couples. The Chinese University of Hong Kong (CUHK) and the Family Planning Association, which jointly run the programme, said on Monday that the technology could cut the time needed to produce a test report to around four to six weeks, down from 10 weeks in the previous phase. The programme is entering its second...",
         "source": "South China Morning Post",
         "category": "asia",
-        "url": "https://www.scmp.com/news/hong-kong/society/article/3377884/hong-kong-weighs-move-post-quantum-cryptography-amid-ai-cyberthreat",
-        "published": "2026-12-13T08:08:49+00:00"
+        "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378005/hong-kong-turns-ai-speed-genetic-testing-high-risk-prospective-parents",
+        "published": "2026-12-14T09:12:33+00:00"
       },
       {
-        "id": "7f0fea28737cf91803e7c2fba3139f7c",
-        "title": "Philippines’ long Christmas scaled back as war and drought push up prices",
-        "summary": "Renso Bajala, a 23-year-old worker in Manila’s business process outsourcing industry, is worried about this year’s Christmas celebrations for his family of nine. The family still plans to hold Noche Buena, the traditional Filipino Christmas Eve dinner, but on a much smaller scale because of rising costs. “Our plan is simple: to hold a simple Noche Buena and gather with our loved ones. It does not have to be fancy, as long as we are together,” Bajala said. The minimum wage in the Philippine...",
+        "id": "e71f98e24891de2bafd1b0c69006f3a9",
+        "title": "3 women taken to hospital after explosion and fire at Hong Kong industrial building",
+        "summary": "Two women were found unconscious on Monday after being rescued from a fire at an industrial building in the city, with an explosion reported before the blaze broke out. The fire at a food company site started at around 3.10pm at Sun Fung Centre on Kwok Shui Road, Kwai Chung. Emergency services received multiple reports of an explosion, while some witnesses reported that an air conditioner had fallen from the building. The women were taken to Princess Margaret Hospital for emergency...",
         "source": "South China Morning Post",
         "category": "asia",
-        "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3377788/philippines-long-christmas-scaled-back-war-and-drought-push-prices",
-        "published": "2026-12-13T08:00:09+00:00"
+        "url": "https://www.scmp.com/news/hong-kong/society/article/3378001/3-women-taken-hospital-after-explosion-and-fire-hong-kong-industrial-building",
+        "published": "2026-12-14T08:46:13+00:00"
       },
       {
-        "id": "651b3b08c73bec739ead45ccaeeec69d",
-        "title": "Azealia Banks’ New York gig ‘postponed’ after racist rant about Jacky Liang",
-        "summary": "Rapper Azealia Banks’ coming concert at Sony Hall in New York’s Midtown Manhattan has been “postponed” following fierce backlash sparked by her racist rant about slain Brooklyn chef Jacky Liang Jiecai. Liang, a 42-year-old Chinese immigrant, died on December 4, nine days after he was violently attacked on a subway platform by a then 12-year-old boy, a 17-year-old boy and a 15-year-old girl. Banks on Monday took to social media to weigh in on the deadly confrontation, falsely claiming the chef...",
+        "id": "33b61bf2c3c3c81da9b6808310c7731d",
+        "title": "Indonesia dangles mystery US$200 billion rare earths find in pitch to Washington",
+        "summary": "Indonesian President Prabowo Subianto is expected to leverage the country’s abundant rare earth reserves during G20 talks this week, even as analysts question whether Jakarta has the technical expertise and capital to cash in on its resource wealth. Prabowo touched down in Miami in the United States on Saturday and is set to join three main summit sessions: Growth and Deregulation, Energy Abundance, and Innovation. According to a statement from the Coordinating Ministry for Economic Affairs,...",
         "source": "South China Morning Post",
         "category": "asia",
-        "url": "https://www.scmp.com/news/world/united-states-canada/article/3377882/azealia-banks-new-york-gig-postponed-after-racist-rant-about-jacky-liang",
-        "published": "2026-12-13T07:48:54+00:00"
+        "url": "https://www.scmp.com/week-asia/politics/article/3377996/indonesia-dangles-mystery-us200-billion-rare-earths-find-pitch-washington",
+        "published": "2026-12-14T08:32:51+00:00"
       },
       {
-        "id": "a622faf0c6de8f0cfda79ac9acf60566",
-        "title": "Anwar says Israeli presence in Thailand potential threat to Malaysia",
-        "summary": "Malaysian Prime Minister Anwar Ibrahim has called the growing number of Israeli citizens in southern Thailand \"a cause for concern\" and potential threat to Malaysia.",
-        "source": "Bangkok Post",
+        "id": "1ca3110f546b651a6260a8934460fef9",
+        "title": "What led to Serbia explosives factory blast, and what are the impacts | Explained",
+        "summary": "While the current interim administration in the country, which recently had a change of regime, has been tight-lipped, officials have said that the investigation is covering all angles and sabotage is not ruled out",
+        "source": "The Hindu",
         "category": "asia",
-        "url": "https://www.bangkokpost.com/thailand/general/3371704/anwar-says-israeli-presence-in-thailand-potential-threat-to-malaysia",
-        "published": "2026-12-13T07:37:00+00:00"
+        "url": "https://www.thehindu.com/news/international/what-led-to-serbia-explosives-factory-blast-and-what-are-the-impacts-explained/article71813205.ece",
+        "published": "2026-12-14T08:25:53+00:00"
+      },
+      {
+        "id": "6cdfefdd2a5a655fc002e7a9d83c7b6a",
+        "title": "Microsoft restores services after Azure outage that grounded over 250 IndiGo flights",
+        "summary": "The Microsoft Azure outage that halted IndiGo’s operations led to passengers being stranded in airports across India",
+        "source": "The Hindu",
+        "category": "asia",
+        "url": "https://www.thehindu.com/sci-tech/technology/microsoft-restores-services-after-azure-outage-that-grounded-over-250-indigo-flights/article71813079.ece",
+        "published": "2026-12-14T08:25:21+00:00"
       }
     ],
     "others": [
       {
-        "id": "ad9c16cc62ecfa84ec3d25e20657b692",
-        "title": "US’s Vance tells CEOs that ‘era of globalism is over’",
-        "summary": "US vice president urges CEOs to share prosperity with workers, warns that economic inequality will lead to socialism.",
-        "source": "Al Jazeera",
-        "category": "others",
-        "url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss",
-        "published": "2026-12-13T08:24:53+00:00"
-      },
-      {
-        "id": "082b218a951d212cf1f59befa3dfa3ed",
-        "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
-        "summary": "Russian president invited by Trump to attend in person but declines the offer while Ukrainian leader is not invited.",
-        "source": "Al Jazeera",
-        "category": "others",
-        "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss",
-        "published": "2026-12-13T08:07:36+00:00"
-      },
-      {
-        "id": "269ec940f04897a70fd883266b858779",
-        "title": "2026: The year in pictures",
-        "summary": "Devastation in Gaza, Yemen, and beyond marked a year of intensified conflict and protests against inequality worldwide.",
-        "source": "Al Jazeera",
-        "category": "others",
-        "url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss",
-        "published": "2026-12-13T08:05:08+00:00"
-      },
-      {
-        "id": "d8c5cfac7603886ad0fece117a2134bd",
-        "title": "HAYI terror group, active in Europe, believed to be linked to Iran",
-        "summary": "Harakat Ashab al-Yamin al-Islamiya, or HAYI, has been linked to acts of arson, bomb plots and knifings in Europe since February. Experts believe the group has ties to the Iranian regime.",
-        "source": "Deutsche Welle",
-        "category": "others",
-        "url": "https://www.dw.com/en/hayi-terror-group-active-in-europe-believed-to-be-linked-to-iran/a-80205339?maca=en-rss-en-world-4025-rdf",
-        "published": "2026-12-13T07:24:00+00:00"
-      },
-      {
-        "id": "db6fe902d30fcd85e0d68a052657bc67",
-        "title": "Ukrainian steel town in dire straits as Russia's war grinds on",
-        "summary": "Kryvyi Rih was once an industrial powerhouse, but key production sites are shutting down amid Russia's relentless attacks. What does this mean for the city's residents?",
-        "source": "Deutsche Welle",
-        "category": "others",
-        "url": "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-world-4025-rdf",
-        "published": "2026-12-13T06:48:00+00:00"
-      },
-      {
-        "id": "956330ec376f899415f7c9e68f6f45d0",
-        "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-        "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
+        "id": "641c88c07de02b279a474434a00b947c",
+        "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+        "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
         "source": "BBC World",
         "category": "others",
-        "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-13T04:13:21+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-14T09:43:56+00:00"
       },
       {
-        "id": "2e81f82f7b303614aa2b13ae9f3f270c",
-        "title": "Escaped tiger recaptured alive in India after a week on loose",
-        "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
-        "source": "BBC World",
+        "id": "d7d043f0faba5206dec83c179c9b7b75",
+        "title": "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
+        "summary": "The Iran-backed group has organised nearly two weeks of rallies to keep up pressure on authorities over a weapons case.",
+        "source": "Al Jazeera",
         "category": "others",
-        "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-13T02:25:54+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+        "published": "2026-12-14T09:20:39+00:00"
       },
       {
-        "id": "d57daa617a5ece8074e45db7baeb0928",
-        "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-        "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+        "id": "27cf5851974e9abca57779b44b14e496",
+        "title": "Burnham will call out Putin if he joins G20 via video",
+        "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
         "source": "BBC World",
         "category": "others",
-        "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-13T00:13:23+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-14T09:15:49+00:00"
+      },
+      {
+        "id": "eb2815f9b62f4b9888ff7d6333386a72",
+        "title": "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel",
+        "summary": "Several Aston Martin staff members reportedly quit in protest after being asked to promote Ondas.",
+        "source": "Al Jazeera",
+        "category": "others",
+        "url": "https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel?traffic_source=rss",
+        "published": "2026-12-14T09:07:40+00:00"
+      },
+      {
+        "id": "ce928e17db217ec3d3fc0a0af3cbeb78",
+        "title": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
+        "summary": "Iran’s IRGC said it launched drones and missiles at a US communications control centre at Kuwait’s Ali al Salem air base",
+        "source": "Al Jazeera",
+        "category": "others",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
+        "published": "2026-12-14T09:06:21+00:00"
+      },
+      {
+        "id": "66c86a16710345cac20180cdd0b0661a",
+        "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+        "summary": "IndiGo said its systems had been restored and operations were returning to normal.",
+        "source": "BBC World",
+        "category": "others",
+        "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-14T07:54:07+00:00"
+      },
+      {
+        "id": "5e39be26874ff858aa9d9b195e0eb75b",
+        "title": "Race to find survivors as dozens feared trapped in India coal mine",
+        "summary": "At least 40 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+        "source": "BBC World",
+        "category": "others",
+        "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-14T06:57:45+00:00"
+      },
+      {
+        "id": "fc3397f4ca7c61573d2211c4502b0e7c",
+        "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+        "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+        "source": "BBC World",
+        "category": "others",
+        "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-14T06:38:01+00:00"
       }
     ],
     "tech": [
       {
-        "id": "b040f10bb7e321e63c33c893f302dc9a",
-        "title": "Researchers derailed AI cyberattacks with video games",
-        "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+        "id": "97dee434b9ff6642af7678acc5f0613a",
+        "title": "Disruptions on Instagram, WhatsApp, Muse – Resolved",
+        "summary": "https://www.reuters.com/technology/metas-instagram-facebook-... Comments URL: https://news.ycombinator.com/item?id=50885734 Points: 51 # Comments: 35",
+        "source": "Hacker News (Top)",
+        "category": "tech",
+        "url": "https://metastatus.com/",
+        "published": "2026-12-14T05:34:22+00:00"
+      },
+      {
+        "id": "05450344fbed3e1f772c9dc0c540e15b",
+        "title": "Show HN: Just Dashboard – a self-hosted control panel for a single Linux server",
+        "summary": "Article URL: https://github.com/JustDashboard/Just-Dashboard Comments URL: https://news.ycombinator.com/item?id=50885345 Points: 14 # Comments: 4",
+        "source": "Hacker News (Top)",
+        "category": "tech",
+        "url": "https://github.com/JustDashboard/Just-Dashboard",
+        "published": "2026-12-14T04:45:40+00:00"
+      },
+      {
+        "id": "c17526c8bc6b7d4061a10867c0163e9f",
+        "title": "Young viewers are losing interest in AI-made content",
+        "summary": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com/item?id=50883914 Points: 500 # Comments: 599",
+        "source": "Hacker News (Top)",
+        "category": "tech",
+        "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+        "published": "2026-12-14T01:37:28+00:00"
+      },
+      {
+        "id": "0c7c7d477fa4213fff92c6b4dc9f3ce4",
+        "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+        "summary": "Article URL: https://colo.to/vtv.html Comments URL: https://news.ycombinator.com/item?id=50883499 Points: 82 # Comments: 13",
+        "source": "Hacker News (Top)",
+        "category": "tech",
+        "url": "https://colo.to/vtv.html",
+        "published": "2026-12-14T00:45:48+00:00"
+      },
+      {
+        "id": "6195f6ba2bbcd2a366910f4376be4b45",
+        "title": "Be sure to clean up your SPF records when moving hosts",
+        "summary": "Article URL: https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/ Comments URL: https://news.ycombinator.com/item?id=50883376 Points: 74 # Comments: 23",
+        "source": "Hacker News (Top)",
+        "category": "tech",
+        "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+        "published": "2026-12-14T00:33:06+00:00"
+      },
+      {
+        "id": "996e8f65d2bc1bab51eb867e833fc206",
+        "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+        "summary": "Article URL: https://nvd.nist.gov/vuln/detail/cve-2026-146431 Comments URL: https://news.ycombinator.com/item?id=50883369 Points: 290 # Comments: 100",
+        "source": "Hacker News (Top)",
+        "category": "tech",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+        "published": "2026-12-14T00:31:21+00:00"
+      },
+      {
+        "id": "59321641c00f891c8f1db650f8c54dd7",
+        "title": "Justice made more music for GTA VI than the rest of their albums combined",
+        "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about […]",
         "source": "The Verge",
         "category": "tech",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-        "published": "2026-12-12T19:13:02+00:00"
+        "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+        "published": "2026-12-13T19:43:13+00:00"
       },
       {
-        "id": "c33f0b4af9780593f218fce9ece5c28a",
-        "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-        "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors […]",
-        "source": "The Verge",
+        "id": "7fdc65305a4ad6e75e2fb96a4ef49d6d",
+        "title": "When will AI start improving itself recursively?",
+        "summary": "Researchers at the field’s biggest conference are divided",
+        "source": "The Economist (Tech)",
         "category": "tech",
-        "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-        "published": "2026-12-12T18:00:00+00:00"
-      },
-      {
-        "id": "f9cd75a792879229dc4a31e4b56acd74",
-        "title": "OpenAI’s new water and power numbers are missing the big picture",
-        "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
-        "source": "The Verge",
-        "category": "tech",
-        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-        "published": "2026-12-12T17:24:57+00:00"
-      },
-      {
-        "id": "78a2eb2e6eab9117107302382b696180",
-        "title": "Ledger tells Taproot users to move funds",
-        "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]",
-        "source": "The Verge",
-        "category": "tech",
-        "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
-        "published": "2026-12-12T17:20:14+00:00"
-      },
-      {
-        "id": "83dcdf46e34523ea88880ed22ebdd022",
-        "title": "Boys Noize on his tech obsessions and investing in yourself",
-        "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the festival circuit. We wanted to know where […]",
-        "source": "The Verge",
-        "category": "tech",
-        "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
-        "published": "2026-12-12T16:00:00+00:00"
-      },
-      {
-        "id": "4e7905a93b8bb340b639d5887c14f08b",
-        "title": "Why the SpaceX-Tesla merger fell apart",
-        "summary": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly called off just as people thought a deal […]",
-        "source": "The Verge",
-        "category": "tech",
-        "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
-        "published": "2026-12-12T15:00:00+00:00"
-      },
-      {
-        "id": "279cc61afd036f858290b4db4b2dc963",
-        "title": "For sale: Custom space program, ready to launch",
-        "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
-        "source": "Ars Technica",
-        "category": "tech",
-        "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-        "published": "2026-12-12T12:11:14+00:00"
-      },
-      {
-        "id": "d73d44ee5f9edb041cd1e675351503df",
-        "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
-        "summary": "95,000 pages: A transcription odyssey.",
-        "source": "Ars Technica",
-        "category": "tech",
-        "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
-        "published": "2026-12-12T11:00:57+00:00"
+        "url": "https://www.economist.com/science-and-technology/2026/12/13/when-will-ai-start-improving-itself-recursively",
+        "published": "2026-12-13T15:50:43+00:00"
       }
     ],
     "economist": [
+      {
+        "id": "9e8fc5cb629954cfc54e373b0df6f95c",
+        "title": "India is embarrassing itself with its approach to Pakistan",
+        "summary": "The bigger, more powerful country comes off as small-minded",
+        "source": "Asia",
+        "category": "economist",
+        "url": "https://www.economist.com/asia/2026/12/13/india-is-embarrassing-itself-with-its-approach-to-pakistan",
+        "published": "2026-12-13T12:32:05+00:00"
+      },
+      {
+        "id": "54f9200d88bcb07257f47dfa8b0edc67",
+        "title": "European banks lack continental scale. Can they bulk up?",
+        "summary": "Consolidation is happening, but only country by country",
+        "source": "Finance",
+        "category": "economist",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
+        "published": "2026-12-13T11:27:47+00:00"
+      },
       {
         "id": "4d0f4cdbe5d0c8952f5a82534b38619e",
         "title": "Essential India newsletter: What ails Indian aviation?",
@@ -424,24 +442,6 @@
         "category": "economist",
         "url": "https://www.economist.com/international/2026/12/10/space-the-final-frontier-of-war",
         "published": "2026-12-10T14:07:35+00:00"
-      },
-      {
-        "id": "48c55a7d97a12a3215147e70feb98226",
-        "title": "What to do about the increasing risk of war in space",
-        "summary": "The laws of war apply in orbit, too",
-        "source": "Leaders",
-        "category": "economist",
-        "url": "https://www.economist.com/leaders/2026/12/10/what-to-do-about-the-increasing-risk-of-war-in-space",
-        "published": "2026-12-10T14:07:34+00:00"
-      },
-      {
-        "id": "87b36bc7711f1c38de9eb41e0a60836f",
-        "title": "How to stave off a cryptographic crisis",
-        "summary": "The world must prepare to replace its encryption methods again and again",
-        "source": "Leaders",
-        "category": "economist",
-        "url": "https://www.economist.com/leaders/2026/12/10/how-to-stave-off-a-cryptographic-crisis",
-        "published": "2026-12-10T14:07:34+00:00"
       }
     ]
   },
@@ -451,12 +451,12 @@
         "symbol": "^STI",
         "label": "STI",
         "currency": "SGD",
-        "price": 4777.2900390625,
-        "prev_close": 4909.14013671875,
-        "change_pct": -2.69,
-        "direction": "down",
-        "price_fmt": "4,777.3",
-        "change_str": "-2.69%"
+        "price": 4821.83984375,
+        "prev_close": 4777.2900390625,
+        "change_pct": 0.93,
+        "direction": "up",
+        "price_fmt": "4,821.8",
+        "change_str": "+0.93%"
       },
       {
         "symbol": "^GSPC",
@@ -473,77 +473,77 @@
         "symbol": "^HSI",
         "label": "Hang Seng",
         "currency": "HKD",
-        "price": 22227.41015625,
-        "prev_close": 22424.4296875,
-        "change_pct": -0.88,
-        "direction": "down",
-        "price_fmt": "22,227",
-        "change_str": "-0.88%"
+        "price": 22332.369140625,
+        "prev_close": 22227.41015625,
+        "change_pct": 0.47,
+        "direction": "up",
+        "price_fmt": "22,332",
+        "change_str": "+0.47%"
       },
       {
         "symbol": "^N225",
         "label": "Nikkei 225",
         "currency": "JPY",
-        "price": 57564.609375,
-        "prev_close": 59814.0390625,
-        "change_pct": -3.76,
-        "direction": "down",
-        "price_fmt": "57,565",
-        "change_str": "-3.76%"
+        "price": 58683.55859375,
+        "prev_close": 57564.609375,
+        "change_pct": 1.94,
+        "direction": "up",
+        "price_fmt": "58,684",
+        "change_str": "+1.94%"
       },
       {
         "symbol": "^FTSE",
         "label": "FTSE 100",
         "currency": "GBP",
-        "price": 10790.900390625,
-        "prev_close": 10877.2998046875,
-        "change_pct": -0.79,
-        "direction": "down",
-        "price_fmt": "10,791",
-        "change_str": "-0.79%"
+        "price": 10804.8798828125,
+        "prev_close": 10790.900390625,
+        "change_pct": 0.13,
+        "direction": "up",
+        "price_fmt": "10,805",
+        "change_str": "+0.13%"
       },
       {
         "symbol": "^AXJO",
         "label": "ASX 200",
         "currency": "AUD",
-        "price": 8874.7998046875,
+        "price": 8865.7001953125,
         "prev_close": 8874.7998046875,
-        "change_pct": 0.0,
-        "direction": "flat",
-        "price_fmt": "8,874.8",
-        "change_str": "0.00%"
+        "change_pct": -0.1,
+        "direction": "down",
+        "price_fmt": "8,865.7",
+        "change_str": "-0.10%"
       }
     ],
     "fx": [
       {
         "symbol": "USDSGD=X",
         "label": "USD/SGD",
-        "price": 1.2967000007629395,
+        "price": 1.2989000082015991,
         "prev_close": 1.2976000308990479,
-        "change_pct": -0.07,
-        "direction": "down",
+        "change_pct": 0.1,
+        "direction": "up",
         "price_fmt": "1.30",
-        "change_str": "-0.07%"
+        "change_str": "+0.10%"
       },
       {
         "symbol": "EURSGD=X",
         "label": "EUR/SGD",
-        "price": 1.3981000185012817,
+        "price": 1.3978500366210938,
         "prev_close": 1.3962600231170654,
-        "change_pct": 0.13,
+        "change_pct": 0.11,
         "direction": "up",
         "price_fmt": "1.40",
-        "change_str": "+0.13%"
+        "change_str": "+0.11%"
       },
       {
         "symbol": "GBPSGD=X",
         "label": "GBP/SGD",
-        "price": 1.6742000579833984,
+        "price": 1.6734399795532227,
         "prev_close": 1.674149990081787,
-        "change_pct": 0.0,
-        "direction": "up",
+        "change_pct": -0.04,
+        "direction": "down",
         "price_fmt": "1.67",
-        "change_str": "0.00%"
+        "change_str": "-0.04%"
       },
       {
         "symbol": "JPYSGD=X",
@@ -558,12 +558,12 @@
       {
         "symbol": "CNYSGD=X",
         "label": "CNY/SGD",
-        "price": 0.19339999556541443,
-        "prev_close": 0.1937,
-        "change_pct": -0.15,
+        "price": 0.19349999725818634,
+        "prev_close": 0.1936,
+        "change_pct": -0.05,
         "direction": "down",
         "price_fmt": "0.19",
-        "change_str": "-0.15%"
+        "change_str": "-0.05%"
       }
     ],
     "commodities": [
@@ -571,45 +571,45 @@
         "symbol": "BZ=F",
         "label": "Brent Crude",
         "unit": "USD/bbl",
-        "price": 83.04000091552734,
-        "prev_close": 90.18000030517578,
-        "change_pct": -7.92,
+        "price": 83.7300033569336,
+        "prev_close": 84.7699966430664,
+        "change_pct": -1.23,
         "direction": "down",
-        "price_fmt": "83.04",
-        "change_str": "-7.92%"
+        "price_fmt": "83.73",
+        "change_str": "-1.23%"
       },
       {
         "symbol": "GC=F",
         "label": "Gold",
         "unit": "USD/oz",
-        "price": 3743.699951171875,
-        "prev_close": 3745.800048828125,
-        "change_pct": -0.06,
+        "price": 3717.60009765625,
+        "prev_close": 3743.699951171875,
+        "change_pct": -0.7,
         "direction": "down",
-        "price_fmt": "3,743.7",
-        "change_str": "-0.06%"
+        "price_fmt": "3,717.6",
+        "change_str": "-0.70%"
       },
       {
         "symbol": "SI=F",
         "label": "Silver",
         "unit": "USD/oz",
-        "price": 43.68199920654297,
-        "prev_close": 43.90299987792969,
-        "change_pct": -0.5,
+        "price": 42.959999084472656,
+        "prev_close": 43.29199981689453,
+        "change_pct": -0.77,
         "direction": "down",
-        "price_fmt": "43.68",
-        "change_str": "-0.50%"
+        "price_fmt": "42.96",
+        "change_str": "-0.77%"
       },
       {
         "symbol": "NG=F",
         "label": "Nat. Gas",
         "unit": "USD/MMBtu",
-        "price": 3.9709999561309814,
-        "prev_close": 3.9739999771118164,
-        "change_pct": -0.08,
+        "price": 3.921999931335449,
+        "prev_close": 3.9709999561309814,
+        "change_pct": -1.23,
         "direction": "down",
-        "price_fmt": "3.97",
-        "change_str": "-0.08%"
+        "price_fmt": "3.92",
+        "change_str": "-1.23%"
       }
     ],
     "crypto": [
@@ -617,23 +617,23 @@
         "symbol": "BTC-USD",
         "label": "Bitcoin",
         "unit": "USD",
-        "price": 48243.7890625,
-        "prev_close": 47602.0625,
-        "change_pct": 1.35,
-        "direction": "up",
-        "price_fmt": "48,244",
-        "change_str": "+1.35%"
+        "price": 46795.171875,
+        "prev_close": 47585.7734375,
+        "change_pct": -1.66,
+        "direction": "down",
+        "price_fmt": "46,795",
+        "change_str": "-1.66%"
       },
       {
         "symbol": "ETH-USD",
         "label": "Ethereum",
         "unit": "USD",
-        "price": 1486.43994140625,
-        "prev_close": 1457.7064208984375,
-        "change_pct": 1.97,
-        "direction": "up",
-        "price_fmt": "1,486.4",
-        "change_str": "+1.97%"
+        "price": 1461.1700439453125,
+        "prev_close": 1469.527587890625,
+        "change_pct": -0.57,
+        "direction": "down",
+        "price_fmt": "1,461.2",
+        "change_str": "-0.57%"
       }
     ]
   },
