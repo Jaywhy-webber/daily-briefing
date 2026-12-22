@@ -2,375 +2,402 @@
   "news": {
     "singapore": [
       {
-        "id": "2be91edfef81970e953e5e37f2fb7bb8",
-        "title": "Singapore’s Aspial Lifestyle says app user data exposed in cyber incident",
-        "summary": "Certain data, including app-related information and app user information, was extracted.",
-        "source": "The Straits Times",
-        "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/singapores-aspial-lifestyle-says-app-user-data-exposed-in-cyber-incident",
-        "published": "2026-12-21T00:20:00+00:00"
-      },
-      {
-        "id": "90d47541e4ccef3d649ed53a4ff5a4b9",
-        "title": "ST Live: News as it happens",
-        "summary": "Follow the latest updates on ST.",
-        "source": "The Straits Times",
-        "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/st-live-news-as-it-happens14",
-        "published": "2026-12-20T23:47:46+00:00"
-      },
-      {
-        "id": "1b192c6f853d7a8bcd2211a862e7cd84",
-        "title": "From hospitals to kindergartens, these Japanese women perform live music for free to spread joy and comfort",
-        "summary": "Music helped Michiko Yamaguchi, Rie Misawa and Kyoko Mizuguchi through the pandemic and inspired them to share its joy with others. What began as a wish to let their children experience live music grew into Ensemble Kanon, a trio that performs for audiences who might not otherwise get to enjoy a concert.",
+        "id": "b355d5be89f31362ecc1e71a7005790d",
+        "title": "Commentary: Forget the cyber apocalypse, prepare for the cyber pandemic",
+        "summary": "We don’t need to feel helpless while cyberattacks are reported every day. There is a helpful and familiar playbook, say Gaurav Keerthi and Benjamin Ang from the S Rajaratnam School of International Studies.",
         "source": "Channel NewsAsia",
         "category": "singapore",
-        "url": "https://www.channelnewsasia.com/lifestyle/women/japanese-women-free-live-music-singapore-6604521",
-        "published": "2026-12-20T23:16:37+00:00"
+        "url": "https://www.channelnewsasia.com/commentary/singapore-cyberattack-ai-data-breach-measures-pandemic-6730431",
+        "published": "2026-12-22T02:32:00+00:00"
       },
       {
-        "id": "add0f6deb9aa10dfb4e453d4649b6284",
-        "title": "More than 460 drug parcels intercepted in 2025; online drug orders ‘not anonymous’, warns CNB",
-        "summary": "In 2025, a United Nations office noted that high parcel volumes make thorough checks difficult.",
+        "id": "2106dcdf802805a055f0df270cf9b7cd",
+        "title": "Re-gifting Christmas presents - yes or no?",
+        "summary": "Is giving cash during Christmas a no-no, or can it be one way to reduce waste from unwanted gifts?",
         "source": "The Straits Times",
         "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/courts-crime/more-than-460-drug-parcels-intercepted-in-2025-ica-cnb-warn-against-online-orders",
-        "published": "2026-12-20T21:00:00+00:00"
+        "url": "https://www.straitstimes.com/singapore/environment/re-gifting-christmas-presents-yes-or-no",
+        "published": "2026-12-22T02:00:00+00:00"
       },
       {
-        "id": "0c4977be8835453838633712ef868a68",
-        "title": "Resale prices of older condos in S’pore still rising, but at much slower pace than newer ones",
-        "summary": "Leasehold resale condos aged 20 to under 25 years saw the strongest growth of 49.6% in median unit prices.",
+        "id": "c0e7f8c83200018d2e325dd52c5b67e8",
+        "title": "Taxi collides with HDB block in Tampines; driver taken to hospital",
+        "summary": "This is at least the third reported accident of a vehicle crashing into a building in December.",
         "source": "The Straits Times",
         "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/housing/resale-price-gains-lag-among-leasehold-condos-aged-40-and-older",
-        "published": "2026-12-20T21:00:00+00:00"
+        "url": "https://www.straitstimes.com/singapore/taxi-collides-with-hdb-block-in-tampines-driver-taken-to-hospital",
+        "published": "2026-12-22T01:12:00+00:00"
       },
       {
-        "id": "2c63455d1900a958dac1e7922042fe67",
-        "title": "askST Jobs: Can I decline an exit interview with HR?",
-        "summary": "Exit interviews are generally voluntary but can help employees tie up loose ends before leaving.",
-        "source": "The Straits Times",
-        "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/jobs/askst-jobs-can-i-decline-an-exit-interview-with-hr",
-        "published": "2026-12-20T21:00:00+00:00"
-      },
-      {
-        "id": "1e7ae29404cc31bd395b4f88598e82d7",
-        "title": "'Where did they go?’: Fewer macaque sightings ease some residents’ concerns, but wildlife groups query culling",
-        "summary": "Some residents in macaque hotspots in Punggol and Clementi remain wary of home intrusions, while others favour coexistence and are concerned about the loss of the animals' natural habitats.",
+        "id": "f11b78346e60c10922c896e43d16d4d1",
+        "title": "CNA Now: Malaysia's unity government faces turmoil, plus other news as it happens",
+        "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
         "source": "Channel NewsAsia",
         "category": "singapore",
-        "url": "https://www.channelnewsasia.com/singapore/macaques-hotspots-residents-monkeys-culling-sterilisation-6727931",
-        "published": "2026-12-20T13:48:00+00:00"
+        "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-22-live-blog-6729386",
+        "published": "2026-12-22T01:00:23+00:00"
       },
       {
-        "id": "381ae51286c5e0ca339ec02eff1f9072",
-        "title": "Six people taken to hospital after two PIE crashes hours apart near Eunos Link",
-        "summary": "A 25-year-old van driver is assisting with police investigations into the second accident.",
+        "id": "90050650b375c842be264c2f754a9b97",
+        "title": "30 years of snowfall at Tanglin Mall: The business behind Christmas attractions",
+        "summary": "As Tanglin Mall marks 30 years of its signature snowfall attraction, CNA looks at the business of bringing festive cheer to shoppers - and why the returns may not always be measured in dollars and cents.",
+        "source": "Channel NewsAsia",
+        "category": "singapore",
+        "url": "https://www.channelnewsasia.com/singapore/christmas-attractions-shopping-mall-business-tanglin-6724806",
+        "published": "2026-12-21T22:03:00+00:00"
+      },
+      {
+        "id": "97ff9c4a913467240374a729be247a11",
+        "title": "Rewriting the script: Young Singaporeans leverage technology to create new opportunities",
+        "summary": "Singapore trailblazers take to AI to overcome challenges, hoping to benefit many.",
         "source": "The Straits Times",
         "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/six-people-taken-to-hospital-after-two-pie-crashes-hours-apart-near-eunos-link",
-        "published": "2026-12-20T12:00:05+00:00"
+        "url": "https://www.straitstimes.com/singapore/rewriting-the-script-young-singaporeans-leverage-technology-to-create-new-opportunities",
+        "published": "2026-12-21T21:30:00+00:00"
+      },
+      {
+        "id": "c6bc393ea77eeb7c5035ac1438516d87",
+        "title": "New TCM advisory clarifies which acupuncture and moxibustion treatments are allowed",
+        "summary": "Practitioners who breach the Act over higher-risk treatments face suspension, cancellation of registration or a fine.",
+        "source": "The Straits Times",
+        "category": "singapore",
+        "url": "https://www.straitstimes.com/singapore/health/new-advisory-clarifies-which-acupuncture-and-moxibustion-treatments-are-allowed",
+        "published": "2026-12-21T21:00:00+00:00"
+      },
+      {
+        "id": "68d14ac7ac39d3ff113909b4b0b7b6cf",
+        "title": "Singapore emissions to continue climbing past 2028 target due to global headwinds for climate action",
+        "summary": "In a report to the UN, the country forecasts its carbon emissions to rise until 2035.",
+        "source": "The Straits Times",
+        "category": "singapore",
+        "url": "https://www.straitstimes.com/singapore/environment/spore-emissions-to-continue-climbing-past-2028-target-due-to-global-headwinds-for-climate-action",
+        "published": "2026-12-21T15:15:32+00:00"
       }
     ],
     "us": [
       {
-        "id": "7b62318ec99133fbe9f86bbb4362c638",
-        "title": "Klobuchar: Resistance to Operation Metro Surge among ‘top civil rights movements of our century’",
-        "summary": "Minnesota Gov.-elect Amy Klobuchar (D) stated she believed that the local resistance to the Trump administration’s Operation Metro Surge would be “one of the top civil rights moments of our century.” “They looked at each other. They brought food to strangers. They brought kids to school, and so what I’ve said at home is that…",
+        "id": "b98107baa741c968e1124c18c1678776",
+        "title": "US revokes the visas of 9 individuals over alleged Chinese influence",
+        "summary": "Secretary of State Marco Rubio on Monday announced that the U.S. revoked the visas of nine individuals from the Caribbean and Central America over alleged Chinese influence. In a Monday statement, Rubio said that the “the Trump Administration has taken steps to impose visa restrictions on individuals acting on behalf of the Chinese Communist Party…",
         "source": "The Hill",
         "category": "us",
-        "url": "https://thehill.com/homenews/state-watch/6293860-amy-klobuchar-operation-metro-surge-resistance-civil-rights-movements/",
-        "published": "2026-12-21T00:23:57+00:00"
+        "url": "https://thehill.com/policy/international/6296054-rubio-revokes-chinese-influence-visas/",
+        "published": "2026-12-22T00:16:02+00:00"
       },
       {
-        "id": "50f292bbe94f67177c73a472fff7c556",
-        "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
-        "summary": "The actor pleaded for AI guardrails on Saturday Night Live. On Sunday, a Washington Post-Ipsos poll found that 70% of Americans believe AI could lead to a doomsday event.",
+        "id": "6cbc6fc3e6faec527a273d8bea92816b",
+        "title": "GOP worried Trump will keep Hegseth in place with Dem Senate",
+        "summary": "{beacon} Defense &National Security Defense &National Security The Big Story GOP worried Trump will keep Hegseth in place with Dem Senate Republicans are worried President Trump’s Cabinet will be locked in place because of the difficulty of confirming replacements once Democrats control the Senate in January. © AP Photo/Jae C. Hong Presidents usually make…",
+        "source": "The Hill",
+        "category": "us",
+        "url": "https://thehill.com/homenews/6296076-gop-worried-trump-keeps-hegseth/",
+        "published": "2026-12-22T00:13:22+00:00"
+      },
+      {
+        "id": "b9370014b6a6b0ce4271864a737b0d83",
+        "title": "Millions of men to be automatically added to draft registry: 5 questions",
+        "summary": "Questions are lingering over how automatic registration for the draft will take place, even after some 4 million young men were set to be automatically registered into the pool. Overseen by the Selective Services System (SSS), the registry serves as a database from which individuals aged 18 through 25 could be called up to fight…",
+        "source": "The Hill",
+        "category": "us",
+        "url": "https://thehill.com/policy/defense/6295971-automatic-sss-draft-registration/",
+        "published": "2026-12-21T23:17:39+00:00"
+      },
+      {
+        "id": "3d5d109d2de5cbe27778ea433745b266",
+        "title": "Mamdani compliments 2028 contenders, avoids endorsements",
+        "summary": "New York City Mayor Zohran Mamdani (D), one of his party’s fastest-rising stars, has offered his commentary on possible 2028 presidential contenders. New York City-based news outlet Hell Gate asked the mayor his thoughts on numerous Democrats seen as likely to enter the next race for the White House. When asked about California Gov. Gavin…",
+        "source": "The Hill",
+        "category": "us",
+        "url": "https://thehill.com/homenews/campaign/6295856-mamdani-comments-2028-presidential-contenders/",
+        "published": "2026-12-21T22:56:28+00:00"
+      },
+      {
+        "id": "63d84ff92b6ebcb3c43ee37c5a361100",
+        "title": "Boebert resigns immediately from Congress",
+        "summary": "Rep. Lauren Boebert (R-Colo.), who lost her reelection bid last month, announced on Monday that she’s resigning immediately from Congress so she could pivot to the private sector. “The purpose of my resignation is to prove what I’ve always said. I’m not here to siphon money from the taxpayers, and I’m going to return…",
+        "source": "The Hill",
+        "category": "us",
+        "url": "https://thehill.com/homenews/house/6295891-boebert-resigns-congress/",
+        "published": "2026-12-21T22:52:04+00:00"
+      },
+      {
+        "id": "b7a7e221d4d09d862b78c1c701d4059a",
+        "title": "Trump reorganizes Park Service and Fish and Wildlife, moves coal mine regulator HQ out of DC",
+        "summary": "The Interior Department is reorganizing several agencies, including the National Park Service (NPS). In addition to NPS, it is also restructuring the Fish and Wildlife Service (FWS), Bureau of Land Management (BLM) and Office of Surface Mining Reclamation and Enforcement (OSMRE), according to a pair of secretarial orders from Interior Secretary Doug Burgum on Monday.…",
+        "source": "The Hill",
+        "category": "us",
+        "url": "https://thehill.com/policy/energy-environment/6295849-trump-burgum-interior-park-service-fish-and-wildlife-osmre/",
+        "published": "2026-12-21T22:45:14+00:00"
+      },
+      {
+        "id": "9d3271d4853e76931d047154d6a2779d",
+        "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+        "summary": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
         "source": "NPR",
         "category": "us",
-        "url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
-        "published": "2026-12-21T00:08:55+00:00"
+        "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+        "published": "2026-12-21T22:29:58+00:00"
       },
       {
-        "id": "8baddf24b7cc0d7b8a7b92568d12740f",
-        "title": "Trump celebrates political defeats of GOP critics: ‘THE TRUMP GRAVEYARD’",
-        "summary": "President Trump celebrated the ouster of the majority of Republican lawmakers who voted to impeach and convict him over allegations that he incited the Jan. 6, 2021, attack on the Capitol, calling the group “THE TRUMP GRAVEYARD.” “I am pleased to announce that, as of this moment, every Senator and Congressman/woman, who voted to IMPEACH…",
-        "source": "The Hill",
-        "category": "us",
-        "url": "https://thehill.com/homenews/administration/6293790-trump-celebrates-impeachment-vote-ouster/",
-        "published": "2026-12-20T23:13:31+00:00"
-      },
-      {
-        "id": "b611e98d3735bd55f1f92a620d88d4d9",
-        "title": "Vance hecklers at Turning Point were coordinated by Nick Fuentes: Report",
-        "summary": "White nationalist figure Nick Fuentes was behind some hecklers who went after Vice President Vance during a Turning Point USA event in Phoenix, Ariz., over the weekend, according to a new report. Vance confronted the hecklers while giving remarks about the midterms, the future of the Republican Party and the late conservative activist Charlie Kirk’s…",
-        "source": "The Hill",
-        "category": "us",
-        "url": "https://thehill.com/homenews/administration/6293781-fuentes-backed-vance-hecklers/",
-        "published": "2026-12-20T22:52:55+00:00"
-      },
-      {
-        "id": "cd8a8eab704cc8bcc07639e349e2aed1",
-        "title": "Dingell criticizes Newsom over understanding of politics",
-        "summary": "Rep. Debbie Dingell (D-Mich.) declined to back a potential 2028 presidential run from California Gov. Gavin Newsom (D), saying she didn’t believe he understood politics. “I’m not the biggest Gov. Newsom fan because I don’t think he understands politics, and I would encourage him, like, if you’re going to campaign in the state of Michigan,…",
-        "source": "The Hill",
-        "category": "us",
-        "url": "https://thehill.com/homenews/house/6293756-debbie-dingell-criticizes-gavin-newsom-presidential-run/",
-        "published": "2026-12-20T22:26:11+00:00"
-      },
-      {
-        "id": "57365a646cb0ffec076a1ec79bd3e37b",
-        "title": "Democrats, after huge midterm victories, worry about over-promising to voters",
-        "summary": "Democrats have big legislative plans in the next Congress, when they’ll control both the House and Senate. But some are also worried about overpromising to voters in ways that could backfire in the next elections. The Democrats’ midterms message centered around vows to lower consumer costs and rein in political corruption, and party leaders say…",
-        "source": "The Hill",
-        "category": "us",
-        "url": "https://thehill.com/the-120/6292210-democrats-house-senate-plans/",
-        "published": "2026-12-20T22:00:00+00:00"
-      },
-      {
-        "id": "b91523283d76f4b41df104db47562c3b",
-        "title": "Senate confirms Trump’s pick as surgeon general after nearly two-year vacancy",
-        "summary": "The Senate confirmed President Trump’s pick for surgeon general, Nicole Saphier, on Sunday in a 50-47 vote, ending a nearly two-year vacancy after the upper chamber rejected previous nominees. Saphier, director of breast imaging at Memorial Sloan Kettering Cancer Center-Monmouth and a former Fox News contributor, is a strong advocate for Health and Human Services…",
-        "source": "The Hill",
-        "category": "us",
-        "url": "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/",
-        "published": "2026-12-20T21:35:59+00:00"
-      },
-      {
-        "id": "12c370b6a812562905bcbbdd6574d3a6",
-        "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
-        "summary": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
+        "id": "e114888ef28bf1a041530122fec5791f",
+        "title": "2026: The images that stayed with us",
+        "summary": "From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them.",
         "source": "NPR",
         "category": "us",
-        "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
-        "published": "2026-12-20T17:02:00+00:00"
+        "url": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
+        "published": "2026-12-21T20:36:21+00:00"
       }
     ],
     "asia": [
       {
-        "id": "95aac35371b842e25581c221a33c10b7",
-        "title": "Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources",
-        "summary": "WeDoctor, a digital healthcare platform backed by Tencent Holdings Ltd, is considering reviving its plans for a Hong Kong initial public offering (IPO) that may take place in the second half of next year, according to sources with knowledge of the matter. The Hangzhou-based company could raise as much as US$1 billion in the share sale, the sources said, asking not to be identified due to the sensitivity of the topic. WeDoctor has brought on a new line-up of advisers – including newly appointed..",
+        "id": "440e217cb3a1561ed6d3593f66594c63",
+        "title": "Greenland had prepared for US to seize prime minister like Maduro",
+        "summary": "Greenland’s prime minister has said he feared the United States would capture him earlier this year in a way similar to Venezuela’s Nicolas Maduro. Prime Minister Jens-Frederik Nielsen’s comments to Danish broadcaster DR published Monday followed months of tensions between US President Donald Trump, Denmark and the Arctic island. Greenlandic and Danish leaders worried that the US would take military action to take control of the Arctic island, which is a semi-autonomous territory of Denmark, and",
         "source": "South China Morning Post",
         "category": "asia",
-        "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources",
-        "published": "2026-12-21T00:31:22+00:00"
+        "url": "https://www.scmp.com/news/world/europe/article/3378928/greenland-had-prepared-us-seize-prime-minister-maduro",
+        "published": "2026-12-22T02:54:18+00:00"
       },
       {
-        "id": "76b185e342352f4a38197a061d12400f",
-        "title": "Hong Kong must keep distinct edge while pitching bay area ambitions: AmCham head",
-        "summary": "Hong Kong should be “conscious” about how it promotes emerging opportunities in the Greater Bay Area and Northern Metropolis as the city navigates international perceptions and “cloudy” US-China relations, the outgoing president of the American Chamber of Commerce in the financial hub has said. As he prepared to step down from the post at the end of the year, Eden Woon said Hong Kong had always managed to weather the ups and downs of US-China relations but the city should do more to “bolster”...",
+        "id": "a648f229adca16b36a5b632489bdac92",
+        "title": "Driver killed after car flips over and bursts into flames in Hong Kong’s Mid-Levels",
+        "summary": "A driver has died after he lost control of his car, which flipped over and burst into flames in Hong Kong’s Mid-Levels. Police said the driver of the car lost control of his vehicle on Robinson Road in Central near Old Peak Road at around 7.46am on Tuesday. The vehicle flipped over and caught fire, with the driver trapped inside. A video circulating online showed the vehicle engulfed in flames and emitting heavy smoke. The driver was later pulled out by emergency responders but was certified...",
         "source": "South China Morning Post",
         "category": "asia",
-        "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378765/hong-kong-must-keep-distinct-edge-while-pitching-bay-area-ambitions-amcham-head",
-        "published": "2026-12-21T00:30:10+00:00"
+        "url": "https://www.scmp.com/news/hong-kong/society/article/3378923/driver-killed-after-car-flips-over-and-bursts-flames-hong-kongs-mid-levels",
+        "published": "2026-12-22T02:23:16+00:00"
       },
       {
-        "id": "855306b2c271f8e98763e84f5d561346",
-        "title": "Retail sales contract across tech hubs in China as economy diverges, lay-off fears mount",
-        "summary": "China’s leading tech hubs, with clusters of major tech firms and growing AI industries, are seeing weakening retail sales as wealth gains from the hi-tech sector remain concentrated among well-paid workers, while fears of AI-driven lay-offs weigh on ordinary employees, analysts and consumers say. Consumer spending in eight of China’s most technologically advanced cities remains weak, according to investment bank Nomura. The bank said wealth gains in these so-called smart cities had largely gone.",
+        "id": "f68703796e055b0398be39d634913975",
+        "title": "North Korea's Kim vows to bolster nuclear forces at year-end party meeting",
+        "summary": "Kim Jong Un said North Korea has taken “additional decisive measures” to intensify its nuclear posture.",
+        "source": "CNA Asia",
+        "category": "asia",
+        "url": "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-nuclear-forces-party-meeting-6730921",
+        "published": "2026-12-22T02:22:00+00:00"
+      },
+      {
+        "id": "4cf1c943861ac3f7a9beccfb47ec12fe",
+        "title": "Malaysian man jailed for repeatedly filming women at Singapore mall toilet",
+        "summary": "A 34-year-old Malaysian was sentenced to eight weeks’ jail on Monday after he pleaded guilty to two charges of voyeurism in Singapore. Four other related charges were taken into consideration during sentencing. Soh Guan Wei was a waiter at a hotpot restaurant at a shopping centre in Bugis when he filmed four women using the toilet between midnight and about 5.15am on March 1, 2025. Due to a gag order, the victims cannot be named. Soh said he used the female toilet because the male toilet was...",
         "source": "South China Morning Post",
         "category": "asia",
-        "url": "https://www.scmp.com/economy/china-economy/article/3378767/retail-sales-contract-across-tech-hubs-china-economy-diverges-lay-fears-mount",
-        "published": "2026-12-21T00:00:18+00:00"
+        "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378918/malaysian-man-jailed-repeatedly-filming-women-singapore-mall-toilet",
+        "published": "2026-12-22T02:00:27+00:00"
       },
       {
-        "id": "b7a86cb65c778a2f9ae03eb36b80f426",
-        "title": "Time to act: can Singapore get Asean trading with itself?",
-        "summary": "Southeast Asia’s economies closed the year by signing a digital pact and concluding talks on a Canadian trade deal, proving the bloc can still strike agreements even as global commerce fractures. Yet as Singapore takes the Asean helm from the Philippines on January 1 – the start of the bloc’s 60th anniversary year – US tariffs, energy shocks from the Iran war and Washington’s curbs on AI chips threaten to expose the limits of regional unity. To avoid being squeezed between superpowers and...",
+        "id": "4cfdd87f98dc49c13309cf6c33744c92",
+        "title": "‘Teasing lover’, ‘water-pulling’: everyday foods these poetic ancient Chinese names describe",
+        "summary": "The history of Chinese cuisine stretches back thousands of years. Over time, some foods commonly seen today have gone by different names, many of them rather poetic. A modern Chinese person might be confused to find the terms “water-pulling” and “jade pillar” on a menu, but they refer to two of China’s most common staple foods: noodles and steamed buns. The earliest written record of noodles may date back to the Eastern Han dynasty (25–220), when they were called “flatbread in soup.” Later, as..",
         "source": "South China Morning Post",
         "category": "asia",
-        "url": "https://www.scmp.com/week-asia/politics/article/3378630/time-act-can-singapore-get-asean-trading-itself",
-        "published": "2026-12-21T00:00:14+00:00"
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378914/teasing-lover-water-pulling-everyday-foods-these-poetic-ancient-chinese-names-describe",
+        "published": "2026-12-22T02:00:14+00:00"
       },
       {
-        "id": "d68ea12166f6734d073caff89197966f",
-        "title": "2 ‘Saudi diplomats’ fled UK after police received rape allegations: reports",
-        "summary": "Two Saudi diplomats have reportedly fled the UK after police received allegations of rape from two women in London. The Sun on Sunday said both suspects were diplomats from Saudi Arabia who returned home after the allegations were made. The Metropolitan Police said officers were called in the early hours of October 17 to reports of the rape of a woman in her 20s at an address in Hammersmith, west London. The force said a 34-year-old man was arrested at the scene and taken into police custody. He",
+        "id": "eeff7f84be1911e41ad410eac964dc7c",
+        "title": "China appears to test giant naval supply ship as Liaoning carrier ends record run",
+        "summary": "China’s newest naval replenishment ship – potentially the world’s largest – appears to have begun sea trials as Beijing seeks to keep its growing aircraft carrier fleet deployed for longer. The apparent trials coincided with the Liaoning carrier strike group’s return on Monday from a record-breaking deployment of more than two months without a single port call. The new replenishment ship is expected to supply the forthcoming Type 004 aircraft carrier with fuel, weapons, spare parts and personnel",
         "source": "South China Morning Post",
         "category": "asia",
-        "url": "https://www.scmp.com/news/world/europe/article/3378783/two-saudi-diplomats-fled-uk-after-police-received-rape-allegations-reports",
-        "published": "2026-12-20T23:57:28+00:00"
+        "url": "https://www.scmp.com/news/china/military/article/3378877/china-appears-test-giant-naval-supply-ship-liaoning-carrier-ends-record-run",
+        "published": "2026-12-22T02:00:12+00:00"
       },
       {
-        "id": "0198a381ae52f6ca6ea83f6f763fae72",
-        "title": "Hazardous waste imports face scrutiny",
-        "summary": "The Customs Department is stepping up inspections of imported hazardous waste, electronic waste, plastic scrap and municipal waste, with stricter checks beginning in the countries of origin.",
-        "source": "Bangkok Post",
+        "id": "0d3395c9a06b1102f940ea1be716e758",
+        "title": "Japan has a term for losing your job to AI – and it’s the new word of the year",
+        "summary": "Japan has a new word specifically for losing your job to artificial intelligence, and one of the country’s leading dictionary publishers has named it its word of the year. The term, gyurareru, reflects unease over the future of white-collar work in a country where labour shortages are so severe that hundreds of businesses go bankrupt each year because they cannot find enough staff. Dictionary publisher Sanseido announced on December 1 that its editors had chosen gyurareru to top its annual list.",
+        "source": "South China Morning Post",
         "category": "asia",
-        "url": "https://www.bangkokpost.com/business/general/3376095/hazardous-waste-imports-face-scrutiny",
-        "published": "2026-12-20T23:34:00+00:00"
+        "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378871/japan-has-term-losing-your-job-ai-and-its-new-word-year",
+        "published": "2026-12-22T02:00:10+00:00"
       },
       {
-        "id": "2415da12e966947c72407d4569e235e8",
-        "title": "Medical AI emerges as new growth engine",
-        "summary": "Thailand has the potential to transform itself from a medical tourism destination into a regional healthcare innovation hub, leveraging its established healthcare and wellness infrastructure to make medical artificial intelligence (AI) technology a new engine of economic growth.",
-        "source": "Bangkok Post",
+        "id": "486580cbbdb8819a337d401e00400ecb",
+        "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+        "summary": "Mr. Kim said North Korea's military capabilities had “almost reached our ultimate goal” but argued that the current geopolitical situation underscored the need to further strengthen its nuclear forces",
+        "source": "The Hindu",
         "category": "asia",
-        "url": "https://www.bangkokpost.com/business/general/3376100/medical-ai-emerges-as-new-growth-engine",
-        "published": "2026-12-20T23:14:00+00:00"
-      },
-      {
-        "id": "28dd81161f8c96c115d0eade114d13ce",
-        "title": "Clean air pushback",
-        "summary": "As 2026 draws to a close, Thailand again faces the seasonal return of PM2.5 ultra-fine dust.",
-        "source": "Bangkok Post",
-        "category": "asia",
-        "url": "https://www.bangkokpost.com/business/general/3376090/clean-air-pushback",
-        "published": "2026-12-20T23:09:00+00:00"
+        "url": "https://www.thehindu.com/news/international/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027/article71843639.ece",
+        "published": "2026-12-22T01:54:34+00:00"
       }
     ],
     "others": [
       {
-        "id": "be96fc3a01b2f910a2db3640cbc01b6b",
-        "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
-        "summary": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
+        "id": "23edc5872d58848071022ad338c14307",
+        "title": "SpaceX catches Starship booster, part one of double catch",
+        "summary": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight.",
         "source": "Al Jazeera",
         "category": "others",
-        "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
-        "published": "2026-12-21T00:10:26+00:00"
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+        "published": "2026-12-22T02:33:04+00:00"
       },
       {
-        "id": "577d6b4587350a57518637cbcd447a8b",
-        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-        "summary": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
+        "id": "c61dcb984cca797c42b9139897ab3b22",
+        "title": "Eisenkot leaves for first meeting with President Trump",
+        "summary": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
         "source": "Al Jazeera",
         "category": "others",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-        "published": "2026-12-21T00:00:00+00:00"
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
+        "published": "2026-12-22T02:26:20+00:00"
       },
       {
-        "id": "5c4e4b435718dde944befc2de05ca30a",
-        "title": "Students narrowly escape university fire in Hama, Syria",
-        "summary": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
+        "id": "acdf14144bcb501d8005fabf36099577",
+        "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+        "summary": "South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.",
         "source": "Al Jazeera",
         "category": "others",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
-        "published": "2026-12-20T23:46:22+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
+        "published": "2026-12-22T02:17:27+00:00"
       },
       {
-        "id": "d82bdb466359fd0240a157e4f6237aaf",
-        "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-        "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived nameTwo local governments in upstate New York are challenging what they call the Trump administration’s “petty and unlawful” renaming of Lake Ontario to Lake America.Amid an escalating trade war with Canada that he started, Donald Trump signed an executive order in August directing the interior department to change the name of the smallest of the five Great Lakes on the US-Canadian border “with",
-        "source": "The Guardian",
-        "category": "others",
-        "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-        "published": "2026-12-20T23:07:02+00:00"
-      },
-      {
-        "id": "a54cc1fc8135404d8a59524ac4c96507",
-        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-        "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+        "id": "219673b44fef71d00919eacb77bd1bfa",
+        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
         "source": "BBC World",
         "category": "others",
-        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-20T22:19:15+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-22T01:35:15+00:00"
       },
       {
-        "id": "ebb1ef75fa879c281db10939d3b68fcf",
-        "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-        "summary": "It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.",
-        "source": "Deutsche Welle",
-        "category": "others",
-        "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf",
-        "published": "2026-12-20T19:05:00+00:00"
-      },
-      {
-        "id": "3d7463bbf3079f1b3c75fc38d5c0d443",
-        "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-        "summary": "Ukraine says its latest attacks have helped fully cut transport links between Russia and Russian-occupied Crimea.",
-        "source": "Deutsche Welle",
-        "category": "others",
-        "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf",
-        "published": "2026-12-20T19:04:00+00:00"
-      },
-      {
-        "id": "bf55b12d548e4395043d115ca9458cde",
-        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-        "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+        "id": "dcd55e38505d80b428a90571c08d77bd",
+        "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+        "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
         "source": "BBC World",
         "category": "others",
-        "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-20T17:57:08+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-21T22:44:35+00:00"
+      },
+      {
+        "id": "e3a5678c00954d665d4e8c3932a165f0",
+        "title": "Two polar bears killed in Iceland after rare sighting in country",
+        "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+        "source": "BBC World",
+        "category": "others",
+        "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-21T18:58:37+00:00"
+      },
+      {
+        "id": "78f2388741d077831238e2a0c8c26fce",
+        "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+        "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+        "source": "BBC World",
+        "category": "others",
+        "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-21T18:35:49+00:00"
+      },
+      {
+        "id": "2dabd2bd31769938423c484137f876bc",
+        "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+        "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+        "source": "BBC World",
+        "category": "others",
+        "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-21T17:59:27+00:00"
       }
     ],
     "tech": [
       {
-        "id": "08f653fab7b85b63848d5b41dc3f3fd5",
-        "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
-        "summary": "Article URL: https://www.petervijeh.com/projects/hacks-and-outages Comments URL: https://news.ycombinator.com/item?id=50982994 Points: 50 # Comments: 44",
+        "id": "4e311fdf6eae1710b6d59ab37593d5df",
+        "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+        "summary": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 27 # Comments: 5",
         "source": "Hacker News (Top)",
         "category": "tech",
-        "url": "https://www.petervijeh.com/projects/hacks-and-outages",
-        "published": "2026-12-20T23:18:37+00:00"
+        "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+        "published": "2026-12-22T02:18:16+00:00"
       },
       {
-        "id": "ee17ef4c30d992cad29b159f69378d68",
-        "title": "Unexpected goal drift during use of an internal model",
-        "summary": "Article URL: https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/ Comments URL: https://news.ycombinator.com/item?id=50982847 Points: 78 # Comments: 63",
+        "id": "e796182a6231b3a7b70d19d5d276e2ca",
+        "title": "Kimi K3.2 Flash",
+        "summary": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 112 # Comments: 24",
         "source": "Hacker News (Top)",
         "category": "tech",
-        "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-        "published": "2026-12-20T23:00:07+00:00"
+        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        "published": "2026-12-22T02:10:43+00:00"
       },
       {
-        "id": "2e200796d0f2183155ea2b262f3bd345",
-        "title": "Mixture-of-Loops Transformer",
-        "summary": "Article URL: https://arxiv.org/abs/2611.34923 Comments URL: https://news.ycombinator.com/item?id=50982646 Points: 7 # Comments: 1",
+        "id": "ed0deddac5c32558ef66cfb102b19c4d",
+        "title": "Bike Around NYC",
+        "summary": "Article URL: https://bikenyc.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51000559 Points: 6 # Comments: 3",
         "source": "Hacker News (Top)",
         "category": "tech",
-        "url": "https://arxiv.org/abs/2611.34923",
-        "published": "2026-12-20T22:37:03+00:00"
+        "url": "https://bikenyc.netlify.app/",
+        "published": "2026-12-22T01:48:30+00:00"
       },
       {
-        "id": "171ba5fbb029e6a7e3fce845672a4dfc",
-        "title": "An Unneccessary Number of Alphas",
-        "summary": "Article URL: https://thejpster.org.uk/blog/blog-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50981693 Points: 17 # Comments: 1",
+        "id": "316dbed01a94352b834c544b0ee8d007",
+        "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+        "summary": "Article URL: https://mesmer.tools/free-tools/tts-generator Comments URL: https://news.ycombinator.com/item?id=51000025 Points: 22 # Comments: 10",
         "source": "Hacker News (Top)",
         "category": "tech",
-        "url": "https://thejpster.org.uk/blog/blog-2026-12-16/",
-        "published": "2026-12-20T21:04:16+00:00"
+        "url": "https://mesmer.tools/free-tools/tts-generator",
+        "published": "2026-12-22T00:48:53+00:00"
       },
       {
-        "id": "1cd0383453356ce13ddfe58016593487",
-        "title": "Iskierka – programming language for synthetic data generation",
-        "summary": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 46 # Comments: 3",
+        "id": "ea45e5056706a1f1d3ff30f7da6b9f33",
+        "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+        "summary": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 122 # Comments: 27",
         "source": "Hacker News (Top)",
         "category": "tech",
-        "url": "https://github.com/wojfil/iskierka",
-        "published": "2026-12-20T20:53:11+00:00"
+        "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+        "published": "2026-12-22T00:09:39+00:00"
       },
       {
-        "id": "4285d6cc80d54287740dac5b567a4a93",
-        "title": "I got a live feed of everyone's Gemini chat titles",
-        "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 396 # Comments: 123",
+        "id": "717971c954d75994acd8dc181a191d1e",
+        "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+        "summary": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 145 # Comments: 32",
         "source": "Hacker News (Top)",
         "category": "tech",
-        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-        "published": "2026-12-20T19:52:05+00:00"
+        "url": "https://twitter.com/littmath/status/2135122318204526837",
+        "published": "2026-12-21T23:59:00+00:00"
       },
       {
-        "id": "7b73460f2fe0c50c250e261a1d6c8f5b",
-        "title": "The Verge’s 2026 holiday gift guide",
-        "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]",
+        "id": "80b91cf11b33b31863f2ec3bf3bb6ffb",
+        "title": "Nvidia scandal propels Congress to crack down on chip exports",
+        "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
         "source": "The Verge",
         "category": "tech",
-        "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-        "published": "2026-12-20T18:00:00+00:00"
+        "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+        "published": "2026-12-21T23:05:26+00:00"
       },
       {
-        "id": "878ab3793c699c7a684d80209bb663d8",
-        "title": "Sonos’ original Ace headphones are a great buy at $120 off",
-        "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source […]",
+        "id": "32a57dfda8229b9a5baa1a572baac6e0",
+        "title": "Congress approves warrantless surveillance — but swears change is coming",
+        "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to […]",
         "source": "The Verge",
         "category": "tech",
-        "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
-        "published": "2026-12-20T14:00:00+00:00"
+        "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+        "published": "2026-12-21T22:37:01+00:00"
       }
     ],
     "economist": [
+      {
+        "id": "a9643e69fa35ddccbc1efe62d15d7bd1",
+        "title": "The War Room newsletter: Your questions answered",
+        "summary": "Alex Turner, our defence editor, responds to readers in the final edition of 2026",
+        "source": "International",
+        "category": "economist",
+        "url": "https://www.economist.com/international/2026/12/21/the-war-room-newsletter-your-questions-answered",
+        "published": "2026-12-21T19:31:40+00:00"
+      },
+      {
+        "id": "3e96fecd25a046b3504ee721ef131d50",
+        "title": "Bartleby newsletter: My books of the year",
+        "summary": "Andrew Palmer, our Bartleby columnist, picks his favourites and names the most disappointing",
+        "source": "Business",
+        "category": "economist",
+        "url": "https://www.economist.com/business/2026/12/21/bartleby-newsletter-my-books-of-the-year",
+        "published": "2026-12-21T16:16:23+00:00"
+      },
+      {
+        "id": "bb56dfe13cee1a0fc259ab155c7f1747",
+        "title": "How private credit toughed out its annus horribilis",
+        "summary": "Rising defaults threaten a sequel",
+        "source": "Finance",
+        "category": "economist",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+        "published": "2026-12-21T13:45:56+00:00"
+      },
       {
         "id": "ea8d89c58ebdea67183a841b39283763",
         "title": "Which economy did best in 2026?",
@@ -379,33 +406,6 @@
         "category": "economist",
         "url": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
         "published": "2026-12-20T15:56:00+00:00"
-      },
-      {
-        "id": "15521ea90709d70647033a9478773ce8",
-        "title": "Dog owners want to ban fireworks. Maybe it’s time to ban dogs?",
-        "summary": "Animal-lovers demand a crackdown on things that cause noise, mess and injury. Very well",
-        "source": "Leaders",
-        "category": "economist",
-        "url": "https://www.economist.com/leaders/2026/12/17/dog-owners-want-to-ban-fireworks-maybe-its-time-to-ban-dogs",
-        "published": "2026-12-17T15:02:40+00:00"
-      },
-      {
-        "id": "45ec704b2992525d5e82c755859e96d8",
-        "title": "Donald Trump’s schools scheme involves lots of cash, little thought",
-        "summary": "Better-designed school choice might actually work",
-        "source": "Leaders",
-        "category": "economist",
-        "url": "https://www.economist.com/leaders/2026/12/17/donald-trumps-schools-scheme-involves-lots-of-cash-little-thought",
-        "published": "2026-12-17T15:02:40+00:00"
-      },
-      {
-        "id": "977b37ee38a11a66a67deadc288c9429",
-        "title": "A rare chance to rescue Haiti from rule by gangsters",
-        "summary": "The country—and its backers—must seize it",
-        "source": "Leaders",
-        "category": "economist",
-        "url": "https://www.economist.com/leaders/2026/12/17/a-rare-chance-to-rescue-haiti-from-rule-by-gangsters",
-        "published": "2026-12-17T15:02:40+00:00"
       },
       {
         "id": "5c51facdba30afbe16e5a21e24b1c6f6",
@@ -426,21 +426,21 @@
         "published": "2026-12-17T15:02:40+00:00"
       },
       {
-        "id": "e0f80f51e644361b26f99b6d30cf31bb",
-        "title": "Will Sheikh Hasina return to Bangladesh?",
-        "summary": "The exiled dictator is part of a high-wire three-way negotiation",
-        "source": "Asia",
+        "id": "15521ea90709d70647033a9478773ce8",
+        "title": "Dog owners want to ban fireworks. Maybe it’s time to ban dogs?",
+        "summary": "Animal-lovers demand a crackdown on things that cause noise, mess and injury. Very well",
+        "source": "Leaders",
         "category": "economist",
-        "url": "https://www.economist.com/asia/2026/12/17/will-sheikh-hasina-return-to-bangladesh",
+        "url": "https://www.economist.com/leaders/2026/12/17/dog-owners-want-to-ban-fireworks-maybe-its-time-to-ban-dogs",
         "published": "2026-12-17T15:02:40+00:00"
       },
       {
-        "id": "869de96c4490cb44fe618e3f4c53f85e",
-        "title": "Japan’s prime minister produces a feeble defence budget",
-        "summary": "Donald Trump will not be impressed",
-        "source": "Asia",
+        "id": "45ec704b2992525d5e82c755859e96d8",
+        "title": "Donald Trump’s schools scheme involves lots of cash, little thought",
+        "summary": "Better-designed school choice might actually work",
+        "source": "Leaders",
         "category": "economist",
-        "url": "https://www.economist.com/asia/2026/12/17/japans-prime-minister-produces-a-feeble-defence-budget",
+        "url": "https://www.economist.com/leaders/2026/12/17/donald-trumps-schools-scheme-involves-lots-of-cash-little-thought",
         "published": "2026-12-17T15:02:40+00:00"
       }
     ]
@@ -451,119 +451,119 @@
         "symbol": "^STI",
         "label": "STI",
         "currency": "SGD",
-        "price": 4705.43017578125,
-        "prev_close": 4687.85009765625,
-        "change_pct": 0.38,
+        "price": 4787.009765625,
+        "prev_close": 4774.39013671875,
+        "change_pct": 0.26,
         "direction": "up",
-        "price_fmt": "4,705.4",
-        "change_str": "+0.38%"
+        "price_fmt": "4,787.0",
+        "change_str": "+0.26%"
       },
       {
         "symbol": "^GSPC",
         "label": "S&P 500",
         "currency": "USD",
-        "price": 7301.330078125,
-        "prev_close": 7196.60009765625,
-        "change_pct": 1.46,
+        "price": 7349.16015625,
+        "prev_close": 7301.330078125,
+        "change_pct": 0.66,
         "direction": "up",
-        "price_fmt": "7,301.3",
-        "change_str": "+1.46%"
+        "price_fmt": "7,349.2",
+        "change_str": "+0.66%"
       },
       {
         "symbol": "^HSI",
         "label": "Hang Seng",
         "currency": "HKD",
-        "price": 22006.640625,
-        "prev_close": 21872.669921875,
-        "change_pct": 0.61,
+        "price": 22327.080078125,
+        "prev_close": 22214.80078125,
+        "change_pct": 0.51,
         "direction": "up",
-        "price_fmt": "22,007",
-        "change_str": "+0.61%"
+        "price_fmt": "22,327",
+        "change_str": "+0.51%"
       },
       {
         "symbol": "^N225",
         "label": "Nikkei 225",
         "currency": "JPY",
-        "price": 60980.26953125,
-        "prev_close": 60482.3515625,
-        "change_pct": 0.82,
+        "price": 61489.3203125,
+        "prev_close": 61438.76171875,
+        "change_pct": 0.08,
         "direction": "up",
-        "price_fmt": "60,980",
-        "change_str": "+0.82%"
+        "price_fmt": "61,489",
+        "change_str": "+0.08%"
       },
       {
         "symbol": "^FTSE",
         "label": "FTSE 100",
         "currency": "GBP",
-        "price": 10684.7998046875,
-        "prev_close": 10596.2998046875,
-        "change_pct": 0.84,
+        "price": 10753.5,
+        "prev_close": 10684.7998046875,
+        "change_pct": 0.64,
         "direction": "up",
-        "price_fmt": "10,685",
-        "change_str": "+0.84%"
+        "price_fmt": "10,754",
+        "change_str": "+0.64%"
       },
       {
         "symbol": "^AXJO",
         "label": "ASX 200",
         "currency": "AUD",
-        "price": 8848.2001953125,
-        "prev_close": 8788.2998046875,
-        "change_pct": 0.68,
+        "price": 8884.2998046875,
+        "prev_close": 8875.2998046875,
+        "change_pct": 0.1,
         "direction": "up",
-        "price_fmt": "8,848.2",
-        "change_str": "+0.68%"
+        "price_fmt": "8,884.3",
+        "change_str": "+0.10%"
       }
     ],
     "fx": [
       {
         "symbol": "USDSGD=X",
         "label": "USD/SGD",
-        "price": 1.3018100261688232,
-        "prev_close": 1.3007999658584595,
-        "change_pct": 0.08,
-        "direction": "up",
+        "price": 1.301759958267212,
+        "prev_close": 1.3020600080490112,
+        "change_pct": -0.02,
+        "direction": "down",
         "price_fmt": "1.30",
-        "change_str": "+0.08%"
+        "change_str": "-0.02%"
       },
       {
         "symbol": "EURSGD=X",
         "label": "EUR/SGD",
-        "price": 1.3909900188446045,
-        "prev_close": 1.3962600231170654,
-        "change_pct": -0.38,
-        "direction": "down",
+        "price": 1.390779972076416,
+        "prev_close": 1.3906500339508057,
+        "change_pct": 0.01,
+        "direction": "up",
         "price_fmt": "1.39",
-        "change_str": "-0.38%"
+        "change_str": "+0.01%"
       },
       {
         "symbol": "GBPSGD=X",
         "label": "GBP/SGD",
-        "price": 1.6641099452972412,
-        "prev_close": 1.6636300086975098,
-        "change_pct": 0.03,
-        "direction": "up",
+        "price": 1.6597299575805664,
+        "prev_close": 1.6637200117111206,
+        "change_pct": -0.24,
+        "direction": "down",
         "price_fmt": "1.66",
-        "change_str": "+0.03%"
+        "change_str": "-0.24%"
       },
       {
         "symbol": "JPYSGD=X",
         "label": "JPY/SGD",
-        "price": 0.008009999990463257,
+        "price": 0.00800000037997961,
         "prev_close": 0.008,
-        "change_pct": 0.12,
+        "change_pct": 0.0,
         "direction": "up",
         "price_fmt": "0.01",
-        "change_str": "+0.12%"
+        "change_str": "0.00%"
       },
       {
         "symbol": "CNYSGD=X",
         "label": "CNY/SGD",
-        "price": 0.19370000064373016,
-        "prev_close": 0.1937,
-        "change_pct": 0.0,
+        "price": 0.19359999895095825,
+        "prev_close": 0.1934,
+        "change_pct": 0.1,
         "direction": "up",
         "price_fmt": "0.19",
-        "change_str": "0.00%"
+        "change_str": "+0.10%"
       }
     ],
     "commodities": [
@@ -571,45 +571,45 @@
         "symbol": "BZ=F",
         "label": "Brent Crude",
         "unit": "USD/bbl",
-        "price": 88.36000061035156,
+        "price": 88.52999877929688,
         "prev_close": 90.0199966430664,
-        "change_pct": -1.84,
+        "change_pct": -1.66,
         "direction": "down",
-        "price_fmt": "88.36",
-        "change_str": "-1.84%"
+        "price_fmt": "88.53",
+        "change_str": "-1.66%"
       },
       {
         "symbol": "GC=F",
         "label": "Gold",
         "unit": "USD/oz",
-        "price": 3704.800048828125,
+        "price": 3632.60009765625,
         "prev_close": 3677.89990234375,
-        "change_pct": 0.73,
-        "direction": "up",
-        "price_fmt": "3,704.8",
-        "change_str": "+0.73%"
+        "change_pct": -1.23,
+        "direction": "down",
+        "price_fmt": "3,632.6",
+        "change_str": "-1.23%"
       },
       {
         "symbol": "SI=F",
         "label": "Silver",
         "unit": "USD/oz",
-        "price": 43.709999084472656,
+        "price": 42.28499984741211,
         "prev_close": 42.74599838256836,
-        "change_pct": 2.26,
-        "direction": "up",
-        "price_fmt": "43.71",
-        "change_str": "+2.26%"
+        "change_pct": -1.08,
+        "direction": "down",
+        "price_fmt": "42.28",
+        "change_str": "-1.08%"
       },
       {
         "symbol": "NG=F",
         "label": "Nat. Gas",
         "unit": "USD/MMBtu",
-        "price": 3.5260000228881836,
+        "price": 3.51200008392334,
         "prev_close": 3.571000099182129,
-        "change_pct": -1.26,
+        "change_pct": -1.65,
         "direction": "down",
-        "price_fmt": "3.53",
-        "change_str": "-1.26%"
+        "price_fmt": "3.51",
+        "change_str": "-1.65%"
       }
     ],
     "crypto": [
@@ -617,23 +617,23 @@
         "symbol": "BTC-USD",
         "label": "Bitcoin",
         "unit": "USD",
-        "price": 46067.0703125,
-        "prev_close": 47046.83984375,
-        "change_pct": -2.08,
+        "price": 45376.73046875,
+        "prev_close": 46406.328125,
+        "change_pct": -2.22,
         "direction": "down",
-        "price_fmt": "46,067",
-        "change_str": "-2.08%"
+        "price_fmt": "45,377",
+        "change_str": "-2.22%"
       },
       {
         "symbol": "ETH-USD",
         "label": "Ethereum",
         "unit": "USD",
-        "price": 1527.4599609375,
-        "prev_close": 1563.358154296875,
-        "change_pct": -2.3,
+        "price": 1500.300048828125,
+        "prev_close": 1540.157470703125,
+        "change_pct": -2.59,
         "direction": "down",
-        "price_fmt": "1,527.5",
-        "change_str": "-2.30%"
+        "price_fmt": "1,500.3",
+        "change_str": "-2.59%"
       }
     ]
   },
