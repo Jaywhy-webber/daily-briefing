@@ -2,375 +2,384 @@
   "news": {
     "singapore": [
       {
-        "id": "058d6b2d56eb191464b079fb841d0945",
-        "title": "CNA Now: US tech stocks down as Bill on chip export restrictions passes, plus other news as it happens",
+        "id": "48a6b9baadc43cbd54e183ac253dff2a",
+        "title": "Police shot at rogue bus driver to prevent him from causing more harm: Shanmugam",
+        "summary": "The police did what was necessary to bring the incident to an end swiftly, said Shanmugam.",
+        "source": "The Straits Times",
+        "category": "singapore",
+        "url": "https://www.straitstimes.com/singapore/police-shot-at-rogue-bus-driver-to-prevent-him-from-causing-more-harm-shanmugam",
+        "published": "2026-12-24T01:44:10+00:00"
+      },
+      {
+        "id": "bad89141739f628804952f7280406a0a",
+        "title": "CNA Now: Police 'did what was necessary' to stop bus driver, says Shanmugam, plus other news as it happens",
         "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
         "source": "Channel NewsAsia",
         "category": "singapore",
-        "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-23-live-blog-6731266",
-        "published": "2026-12-23T01:05:00+00:00"
+        "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-24-live-blog-6733876",
+        "published": "2026-12-24T01:43:59+00:00"
       },
       {
-        "id": "305c5a3ad55597f3e69f6a0e3ca8a20e",
-        "title": "Received an e-mail about a revised tax bill? It could be a scam",
-        "summary": "IRAS said that all its tax notices and letters are deposited in the myTax portal.",
-        "source": "The Straits Times",
-        "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/received-an-e-mail-about-a-revised-tax-bill-it-could-be-a-scam",
-        "published": "2026-12-23T00:55:00+00:00"
-      },
-      {
-        "id": "5ba40ed7d29f9a0a942d0f53a04ede66",
-        "title": "GE2025 candidate loses defamation suit over Facebook post saying he ‘looks like under drugs’",
-        "summary": "Prabu Ramachandran, who contested Tanjong Pagar GRC, was ordered to pay over $25,000 in legal costs.",
-        "source": "The Straits Times",
-        "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/courts-crime/ge2025-candidate-loses-defamation-suit-over-facebook-comment-he-looks-like-under-drugs",
-        "published": "2026-12-22T23:00:00+00:00"
-      },
-      {
-        "id": "e68853b195c0832bd37076728718a4af",
-        "title": "How charities are adapting to a tougher giving landscape this festive season",
-        "summary": "Amid cost pressures, growing competition for donations and shifting donor preferences, charities are finding ways to keep the spirit of giving alive in an “increasingly complex” fundraising environment.",
+        "id": "dcecd99f5cbd9539a76719ad607b2a4f",
+        "title": "‘It’s love’: Meet the German actor who has played Santa Claus in Singapore for 20 years",
+        "summary": "Peer Metze has helped families create Christmas memories since 2007. But behind the red suit and white beard is a man who holds on to memories of his own, of family and a country that no longer exists.",
         "source": "Channel NewsAsia",
         "category": "singapore",
-        "url": "https://www.channelnewsasia.com/singapore/charities-fundraising-festive-season-donations-volunteers-6731546",
-        "published": "2026-12-22T22:00:00+00:00"
+        "url": "https://www.channelnewsasia.com/singapore/peer-metze-santa-claus-german-christmas-6732056",
+        "published": "2026-12-24T01:43:04+00:00"
       },
       {
-        "id": "f051f2c75d556083c3369a721acc484e",
-        "title": "After changes to haze law, S’pore’s probe into firms will be keenly watched",
-        "summary": "The real test on accountability to the public and the extent of the haze law’s bite comes in 2027.",
+        "id": "ce64ef4ed421a03313bd3dd5cf67dbf6",
+        "title": "Film producer Daniel Yun charged with causing hurt to elderly pedestrian by dangerous driving",
+        "summary": "Daniel Yun Hui Xiang is accused of committing the offences on Feb 12.",
         "source": "The Straits Times",
         "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/environment/after-changes-to-haze-law-spores-probe-into-firms-will-be-keenly-watched",
-        "published": "2026-12-22T21:00:00+00:00"
+        "url": "https://www.straitstimes.com/singapore/courts-crime/film-producer-daniel-yun-charged-with-causing-hurt-to-elderly-pedestrian-by-dangerous-driving",
+        "published": "2026-12-24T01:08:15+00:00"
       },
       {
-        "id": "d19715a7bf8c364b5a8a8de7224f6470",
-        "title": "S’pore’s performance in 2027 UN nuclear review could shape its ability as regional thought leader",
-        "summary": "An assessment will help gauge whether the country has what it takes to deploy nuclear energy.",
-        "source": "The Straits Times",
+        "id": "f33a8d51f9f9fcb51a22ac0bfc40e110",
+        "title": "The Christmas shop owner in Geylang keeping a century-old family business going",
+        "summary": "Every September, Mr Derrick Tan transforms his bicycle shop along Geylang Road into a Christmas wonderland.",
+        "source": "Channel NewsAsia",
         "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/environment/spores-performance-in-2027-un-nuclear-review-could-shape-its-ability-as-regional-thought-leader",
-        "published": "2026-12-22T21:00:00+00:00"
+        "url": "https://www.channelnewsasia.com/singapore/henry-christmas-wholesaler-decoration-family-business-6728926",
+        "published": "2026-12-23T22:00:00+00:00"
       },
       {
-        "id": "9da610de10d8122c0d7c91a08aa4a26f",
-        "title": "S’pore’s 2026 number of measles cases fourth-highest in a decade; dengue and Zika infections fall",
-        "summary": "Dengue and Zika cases remain low, while vaccination helps curb the spread of measles.",
-        "source": "The Straits Times",
+        "id": "c66b5b83ebc6ff32907e12a0a996c8a6",
+        "title": "No new cyber defence laws needed for now, but authorities should make fuller use of existing powers: Experts",
+        "summary": "Cybersecurity experts and business groups cautioned, however, that excessive penalties could backfire if organisations lack the resources to comply rather than the willingness to do so.",
+        "source": "Channel NewsAsia",
         "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/health/measles-cases-in-singapore-fourth-highest-in-past-10-years-dengue-and-zika-infections-fall",
-        "published": "2026-12-22T21:00:00+00:00"
+        "url": "https://www.channelnewsasia.com/singapore/pdpc-csa-cybersecurity-data-breach-experts-businesses-6734016",
+        "published": "2026-12-23T22:00:00+00:00"
       },
       {
-        "id": "3ccfb34aead68c6ffae03305d09d0af7",
-        "title": "Faces of the music: Singapore Chinese Orchestra at 30",
-        "summary": "Meet the musicians of the Singapore Chinese Orchestra, which celebrates its 30th anniversary in 2026.",
+        "id": "bb850666d2aed6a28e706784fcda0c4d",
+        "title": "Wider engagement, clearer trade-offs on land use after Maju Forest, Gillman Barracks debate",
+        "summary": "A more extensive engagement process for complex sites and more deliberate explanations of decision making will be likely.",
         "source": "The Straits Times",
         "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/faces-of-the-music-singapore-chinese-orchestra-at-30",
-        "published": "2026-12-22T21:00:00+00:00"
+        "url": "https://www.straitstimes.com/singapore/housing/whats-next-in-2027-land-use-debates-and-housing-trade-offs-beyond-maju-forest-and-gillman-barracks",
+        "published": "2026-12-23T21:00:00+00:00"
+      },
+      {
+        "id": "0241c1aa8816d711850dff37bae28aec",
+        "title": "Hopes of going en bloc are high with changes to the law, but will developers bite?",
+        "summary": "Ample supply of state land could dampen developers’ appetite for collective sale sites in 2027.",
+        "source": "The Straits Times",
+        "category": "singapore",
+        "url": "https://www.straitstimes.com/singapore/housing/whats-next-in-2027-en-bloc-hopes-rise-but-will-there-be-buyers",
+        "published": "2026-12-23T21:00:00+00:00"
       }
     ],
     "us": [
       {
-        "id": "daedadbe7a120985d8dcd5a7aa58a524",
-        "title": "Alongside Israel’s Eisenkot, Trump says ‘no immediate plans’ to renew strikes on Iran",
-        "summary": "President Trump warned Iran against escalating military attacks in the Gulf while alongside Israel’s new prime minister on Tuesday — the pair sitting for a meeting during which the prospect of renewed military operations against Tehran was a priority topic of discussion. Trump suggested there were “no immediate plans” to resume strikes on Iran and…",
+        "id": "5bc020bb96b7f722bbfe5b7ae5974662",
+        "title": "DOJ to request Texas voter rolls, citing state’s ‘severely expedited’ registrations",
+        "summary": "The Department of Justice (DOJ) is going to request an unredacted copy of Texas’s voter rolls from the November midterm elections before New Year’s Eve over alleged concerns about registrations being “improperly processed.” The department said the request is “based on recent reports of a statewide backlog of voter registration applications that were processed on…",
         "source": "The Hill",
         "category": "us",
-        "url": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/",
-        "published": "2026-12-23T01:22:47+00:00"
+        "url": "https://thehill.com/homenews/administration/6300750-doj-requests-texas-voter-rolls/",
+        "published": "2026-12-24T00:39:11+00:00"
       },
       {
-        "id": "c6432fab357c4e72d52afbbcf48ea356",
-        "title": "SantaCon organizer pleads guilty to tax charge after he’s accused of taking $1.4M",
-        "summary": "Stefan Pildes, the former organizer of the annual SantaCon bar crawl, on Tuesday pleaded guilty to filing a false tax return after he was accused of taking more than $1.4 million raised for charity between 2019 and 2024. Pildes made a plea agreement to file new returns for tax years 2020 to 2024, as well…",
+        "id": "ff1196cc51c35f9ba83fb934ee37fd98",
+        "title": "Moskowitz says Trump ‘trying to draw’ Democrats into early impeachment to unite GOP",
+        "summary": "Democratic Rep. Jared Moskowitz (Fla.) said President Trump is trying to draw Congress into impeaching him, which the Florida lawmaker said is an attempt to unite the Republican Party. “I think he’s going to try to do everything he can to invite an impeachment,” Moskowitz said in an interview with MeidasTouch. The Florida Democrat said…",
         "source": "The Hill",
         "category": "us",
-        "url": "https://thehill.com/regulation/court-battles/6298547-santacon-organizer-pleads-guilty/",
-        "published": "2026-12-23T01:08:24+00:00"
+        "url": "https://thehill.com/homenews/administration/6300696-moskowitz-trump-impeachment-strategy/",
+        "published": "2026-12-23T23:35:18+00:00"
       },
       {
-        "id": "b45a4d4e60e50e4882127124384606db",
-        "title": "Refugee, immigrant rights groups sue Trump administration for targeting Somalis",
-        "summary": "Several refugee and immigrant rights organizations filed a lawsuit Tuesday accusing the Trump administration of unlawfully targeting Somali refugees en masse based on their nationality. The legal challenge seeks to block federal immigration authorities from acting on the administration’s recent push to deport Somali refugees who have not become permanent U.S. residents. African Communities Together,…",
+        "id": "0ee40064e4c2cb1d50b509782de6171c",
+        "title": "Pentagon deliberates Cuba military options as signs of action multiply",
+        "summary": "The Pentagon is deliberating several military options against Cuba as the Trump administration ramps up its pressure campaign against the communist regime on the island. The Joint Staff is working with U.S. Southern Command (Southcom), which oversees U.S. forces in Central and South America, to plan for different Cuba military options, according to two sources…",
         "source": "The Hill",
         "category": "us",
-        "url": "https://thehill.com/regulation/court-battles/6298473-groups-sue-trump-somali-refugees/",
-        "published": "2026-12-23T00:40:02+00:00"
+        "url": "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/",
+        "published": "2026-12-23T23:21:05+00:00"
       },
       {
-        "id": "f10ea6ac2ef70bd27d93eab1cbc12ce0",
-        "title": "MAGA radio host digs into Trump Jr., Vance for wanting to take GOP ‘back’",
-        "summary": "Conservative radio host Sid Rosenberg on Monday dug into Donald Trump Jr. and Vice President Vance over the pair saying at the Turning Point USA (TPUSA) conference over the weekend that they want to take the Republican Party “back.” “Vance again this weekend: ‘We’re going to reclaim the Republican Party,’” Rosenberg said on his show,…",
+        "id": "b0b38232c14becadcf2ad9f2d9011406",
+        "title": "Democrats ask CMS: Who’s signed up for ACA coverage?",
+        "summary": "{beacon} Healthcare Healthcare The Big Story Democrats ask CMS: Who’s signed up for ACA coverage? A group of Democratic senators are calling on the Trump administration to release ObamaCare open enrollment data, citing concerns with cuts to the law last year under the GOP’s “One Big Beautiful Bill Act.” © Joe Raedle, Getty Images…",
         "source": "The Hill",
         "category": "us",
-        "url": "https://thehill.com/homenews/administration/6298379-rosenberg-vance-trump-jr-gop-reclaiming/",
-        "published": "2026-12-23T00:02:52+00:00"
+        "url": "https://thehill.com/newsletters/healthcare/6300634-lawmakers-demand-aca-coverage-data/",
+        "published": "2026-12-23T22:55:33+00:00"
       },
       {
-        "id": "0eba7bac7bbd55f40e09d849be93142d",
-        "title": "Incoming DC delegate blasts Trump ‘self-dealing’ with Red Cross building",
-        "summary": "Incoming Washington, D.C., Del. Robert White (D) criticized President Trump for his administration’s decision to sell the American Red Cross headquarters to the president’s library foundation. “The deal between the Trump administration and the president’s library foundation is textbook corruption,” White said in a statement posted on social platform X. “The administration argues that an…",
+        "id": "11df99654deea9caac7d37ed3cbfe89e",
+        "title": "SpaceX responsible for Ukraine Starlink restrictions",
+        "summary": "{beacon} Defense &National Security Defense &National Security The Big Story SpaceX admits it limited Ukraine’s Starlink Elon Musk’s company SpaceX has made a stunning admission that it was behind restrictions on Ukraine’s access to the satellite-based Starlink network in mid-October, hindering the country’s military operations against Russia. © Matt Rourke, Associated Press file In a statement…",
         "source": "The Hill",
         "category": "us",
-        "url": "https://thehill.com/homenews/administration/6298505-white-criticizes-red-cross-sale/",
-        "published": "2026-12-23T00:00:51+00:00"
+        "url": "https://thehill.com/newsletters/defense-national-security/6300629-spacex-responsible-for-ukraine-starlink-restrictions/",
+        "published": "2026-12-23T22:49:15+00:00"
       },
       {
-        "id": "4e46f443472bad654dc143f2f2b7b24b",
-        "title": "Trump admin redirects millions for water infrastructure from blue states toward Florida, Democrats say",
-        "summary": "A group of Democratic senators said Tuesday that the Trump administration is redirecting millions of dollars that would have supported water infrastructure in their states and instead putting them toward a single project in Florida. The Army Corps of Engineers is taking $762 million that would have paid for water infrastructure around the country and…",
+        "id": "fb80a7ca5cea931acb5e478eead6ca2c",
+        "title": "American detained by Taliban in Afghanistan declared dead",
+        "summary": "The State Department confirmed the death of Mahmood Habibi, an American who was detained by the Taliban in Afghanistan for more than four years. “The Taliban detained Mahmood over four years ago and earlier this week we confirmed he is deceased,” State Department spokesperson Tommy Pigott said in a statement Wednesday. “Our hearts go out…",
         "source": "The Hill",
         "category": "us",
-        "url": "https://thehill.com/policy/energy-environment/6298409-trump-redirects-water-funds/",
-        "published": "2026-12-22T23:15:02+00:00"
+        "url": "https://thehill.com/policy/international/6300599-mahmood-habibi-detained-taliban-afghanistan-declared-dead/",
+        "published": "2026-12-23T22:46:04+00:00"
       },
       {
-        "id": "4fcae0a599e08758331db2e208dcfe46",
-        "title": "CDC releases a measles-response plan, but it's short on specifics",
-        "summary": "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles transmission.",
+        "id": "0b0047568001faabe47159b377f2791a",
+        "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+        "summary": "More than 7,000 flights had been delayed nationwide by late afternoon Wednesday, with severe weather threatening holiday travel on what's expected to be the busiest travel day of the season.",
         "source": "NPR",
         "category": "us",
-        "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
-        "published": "2026-12-22T17:51:18+00:00"
+        "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+        "published": "2026-12-23T17:19:49+00:00"
       },
       {
-        "id": "fd582f161ebe3564cf9a624ba5aaee0c",
-        "title": "OpenAI agents wrote poetry and organized a 'wedding'",
-        "summary": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
+        "id": "c123d7091d667b3ca453705d6b8f9981",
+        "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+        "summary": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.",
         "source": "NPR",
         "category": "us",
-        "url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
-        "published": "2026-12-22T16:12:09+00:00"
+        "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
+        "published": "2026-12-23T15:15:40+00:00"
       }
     ],
     "asia": [
       {
-        "id": "19cd0e158aaa301cef848e788089fcb3",
-        "title": "Will 2027 bring US-China mutually assured construction?",
-        "summary": "When Richard Nixon visited China in 1972, neither Chinese leader Mao Zedong nor the US president entertained any illusions about the prospects of converting the other to his political convictions. The Shanghai Communique instead explicitly acknowledged the “essential differences” between the two countries’ social systems and foreign policies, before proceeding to establish peaceful coexistence as one of the guiding principles of their relationship. Yet when China joined the World Trade...",
+        "id": "705e8a9519e805be42bb34d9767f2a23",
+        "title": "Christmas spirit endures as historic Hong Kong hillside chapel enters new chapter",
+        "summary": "A modest hillside chapel that has stood as a beacon of comfort at Haven of Hope Hospital in Hong Kong’s Tseung Kwan O for more than six decades is preparing to open for public guided tours, months after earning historic status. The Haven of Hope Chapel had humble beginnings, born out of a vision of the late Norwegian missionary nurse Annie Skau Berntsen, who climbed a hillock on Haven of Hope Road in 1955 to pray with fellow believers. In those early years, Tseung Kwan O was still largely...",
         "source": "South China Morning Post",
         "category": "asia",
-        "url": "https://www.scmp.com/opinion/china-opinion/article/3378768/will-2027-bring-us-china-mutually-assured-construction",
-        "published": "2026-12-23T01:30:06+00:00"
+        "url": "https://www.scmp.com/news/hong-kong/society/article/3379166/christmas-spirit-endures-historic-hong-kong-hillside-chapel-enters-new-chapter",
+        "published": "2026-12-24T02:00:12+00:00"
       },
       {
-        "id": "83ddfc9ee23da004994da6e2466dc81b",
-        "title": "Trump meets Israel’s PM Eisenkot, says they have ‘no immediate plan' for new military action against Iran",
-        "summary": "The U.S. leader had endorsed Mr. Netanyahu in Israel's October election but has said he's on the “same wavelength” with Mr. Eisenkot when it comes to their approach to Iran",
+        "id": "1db6d7e3125811f66d81b46de7a50488",
+        "title": "Man in France allegedly throws twin babies from third-floor window",
+        "summary": "A man allegedly threw his former partner’s three-month-old twin girls out of the third-floor window of a flat in a Paris suburb on Wednesday, prosecutors and sources said, leaving the infants fighting for their lives. The incident took place in midafternoon in Pantin, northeast of central Paris, when the 48-year-old man arrived at his former partner’s home after many months away, according to a police source. On finding the twins, who were not his children, he threw them out of the window,...",
+        "source": "South China Morning Post",
+        "category": "asia",
+        "url": "https://www.scmp.com/news/world/europe/article/3379184/man-france-allegedly-throws-twin-babies-third-floor-window",
+        "published": "2026-12-24T01:54:31+00:00"
+      },
+      {
+        "id": "d174ae2d97413145436f700ce5410fed",
+        "title": "Social activist Gun Jompalang arrested",
+        "summary": "Police and special investigation officials reportedly arrested well-known social activist Guntouch Pongpaiboonwet, better known as Gun Jompalang, in Bangkok early on Thursday morning for several charges.",
+        "source": "Bangkok Post",
+        "category": "asia",
+        "url": "https://www.bangkokpost.com/thailand/general/3378169/social-activist-gun-jompalang-arrested",
+        "published": "2026-12-24T01:43:00+00:00"
+      },
+      {
+        "id": "4f32d07f7c498ec816299e06d1ed96b9",
+        "title": "Singapore store lowers shutters for Jungkook’s shopping spree as fans jostle",
+        "summary": "BTS member Jungkook has sent social media buzzing with his luxury shopping spree in Singapore, where a store even lowered its shutters as crowds of fans gathered outside. Videos of the K-pop superstar shopping in Singapore began circulating across social media platforms on Monday, drawing attention to both his purchasing power and immense global popularity. Dressed casually in a charcoal-coloured top, Bermuda shorts and a black face mask, Jungkook caught fans’ attention with his striking...",
+        "source": "South China Morning Post",
+        "category": "asia",
+        "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379182/singapore-store-lowers-shutters-jungkooks-shopping-spree-fans-jostle",
+        "published": "2026-12-24T01:39:42+00:00"
+      },
+      {
+        "id": "87f39cc68dfd919728b39629667545f5",
+        "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+        "summary": "The Trump administration says the U.S. and China will extend their trade truce by six months until July 10, 2027",
         "source": "The Hindu",
         "category": "asia",
-        "url": "https://www.thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece",
-        "published": "2026-12-23T01:29:49+00:00"
+        "url": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece",
+        "published": "2026-12-24T01:39:37+00:00"
       },
       {
-        "id": "76f91851820c43a65e15f6885e68fa7b",
-        "title": "‘No immediate plan’ for new Iran action, Trump says after talks with Eisenkot",
-        "summary": "US President Donald Trump on Tuesday played down the chances of a new American-Israeli offensive against Iran after holding his first meeting with new Israeli prime minister Gadi Eisenkot. The two leaders stressed their warm relations after the talks, which saw Eisenkot seeking to earn Trump’s respect and reverse dwindling US support for Israel amid the Iran and Gaza wars. But Trump said there was “no immediate plan” on Iran following the talks at his Mar-a-Lago resort, suggesting he had...",
-        "source": "South China Morning Post",
-        "category": "asia",
-        "url": "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot",
-        "published": "2026-12-23T01:23:00+00:00"
-      },
-      {
-        "id": "7b203d38723dc4d3d66400cf3b6da3e0",
-        "title": "China shows off helmeted humanoid robot soldier, but real combat is years away",
-        "summary": "A helmeted, armour-clad humanoid robot built for frontline military support offered a striking glimpse of futuristic warfare at China’s largest air show, yet it remains years away from being battlefield-ready, state media said. Developed by the country’s leading defence contractor, China North Industries Group Corporation (Norinco), and displayed at the Zhuhai air show in early December, the life-size prototype was seen ducking down and belly-crawling on the ground in a programme aired by state.",
-        "source": "South China Morning Post",
-        "category": "asia",
-        "url": "https://www.scmp.com/news/china/military/article/3379009/china-shows-helmeted-humanoid-robot-soldier-real-combat-years-away",
-        "published": "2026-12-23T01:00:06+00:00"
-      },
-      {
-        "id": "f07b05e070be210430d8aa7abacad4c5",
-        "title": "Japan’s ‘reckless’ military build-up draws attack warning from North Korea",
-        "summary": "North Korea slammed Tokyo’s new security strategy as a “reckless” military build-up and warned that it could make Japan a target, the country’s state news agency reported on Wednesday. “As regards Japan’s reckless military moves, the DPRK has already warned that it cannot but inevitably set the areas, where long-range attack weapons … are deployed, as important targets of the strategic weapon systems of the DPRK,” a foreign ministry spokesperson was quoted as saying by the KCNA news agency. The.",
-        "source": "South China Morning Post",
-        "category": "asia",
-        "url": "https://www.scmp.com/news/asia/east-asia/article/3379048/japans-reckless-military-build-draws-attack-warning-north-korea",
-        "published": "2026-12-23T00:40:50+00:00"
-      },
-      {
-        "id": "4bc81af46d68556d1a55f200f3789b1a",
-        "title": "Selfies and festive tours top mainland Chinese visitors’ Hong Kong Christmas wish lists",
-        "summary": "Selfies at Christmas installations and tours of the city’s festive displays have become the most popular activities for mainland Chinese visitors to Hong Kong this holiday season, as the city braces for a surge in cross-border arrivals. On Rednote, the mainland social media platform regarded as the travel bible for Hong Kong, users have been sharing Christmas-themed itineraries across the city. The routes run from the Winter Wonderland in Central to West Kowloon and take in some of the most...",
-        "source": "South China Morning Post",
-        "category": "asia",
-        "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379030/selfies-and-festive-tours-top-chinese-visitors-hong-kong-christmas-wish-lists",
-        "published": "2026-12-23T00:30:08+00:00"
-      },
-      {
-        "id": "871f30c9dbaa65497dee5c27f0348607",
-        "title": "Treasure hunters flock to Chinese riverbed after historic coins are dug out of the mud",
-        "summary": "A river dredging project in southwest China turned into a treasure hunt after it uncovered a trove of ancient coins. The works around the Erjiangsi Arch Bridge in Chengdu, designed to reduce the risk of flooding on the Jin River, drained large areas of the riverbed. Videos circulating on Chinese social media showed dozens of people gathering beneath the early 19th century stone bridge, crouching in the mud and using their bare hands or shovels to search for coins and other objects on the...",
-        "source": "South China Morning Post",
-        "category": "asia",
-        "url": "https://www.scmp.com/news/china/article/3379024/treasure-hunters-flock-chinese-riverbed-after-historic-coins-are-dug-out-mud",
-        "published": "2026-12-23T00:00:16+00:00"
-      },
-      {
-        "id": "4a03c6fdd214d0f2f3b477edcd0c7fa0",
-        "title": "Bolivia says 35 miners trapped after deadly El Nino floods",
-        "summary": "El Nino, a naturally recurring weather pattern that warms the waters of the tropical Pacific, has been causing havoc across Latin America, intensifying droughts in some places and bringing deadly flooding to others",
+        "id": "c04909b2ecc3540a0de3a6ebdd2a10b5",
+        "title": "Ukraine truce starts after day of massive Russian attacks",
+        "summary": "Hours before it started, both Kyiv and Moscow vowed to retaliate immediately if the other side violated the agreement",
         "source": "The Hindu",
         "category": "asia",
-        "url": "https://www.thehindu.com/news/international/bolivia-says-miners-trapped-after-deadly-el-nino-floods/article71846852.ece",
-        "published": "2026-12-22T23:35:45+00:00"
+        "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
+        "published": "2026-12-24T01:38:07+00:00"
+      },
+      {
+        "id": "3fa31301728c340b145c94b5b57c29a4",
+        "title": "Has Hong Kong forgotten how to enjoy its prosperity?",
+        "summary": "For many Hong Kong schoolchildren, the Christmas holiday will come with a familiar companion – a stack of revision notes for the examinations awaiting them in January. Their parents may well find themselves in a similar predicament, keeping an eye on work emails between family gatherings and festive celebrations. It is curious that, from childhood to adulthood, so many of us have become accustomed to spending our time off preparing for what comes next. As another year draws to a close, perhaps..",
+        "source": "South China Morning Post",
+        "category": "asia",
+        "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378833/has-hong-kong-forgotten-how-enjoy-its-prosperity",
+        "published": "2026-12-24T01:30:05+00:00"
+      },
+      {
+        "id": "5b87dae24b793062af3b2aa58a1f5350",
+        "title": "Bangladesh ex-PM Hasina to return on Dec 26 after two years in exile",
+        "summary": "Sheikh Hasina's planned return from exile in India comes despite a death sentence hanging over her and warnings from Bangladesh's government that she cannot enter without valid travel documents.",
+        "source": "CNA Asia",
+        "category": "asia",
+        "url": "https://www.channelnewsasia.com/asia/bangladesh-ex-pm-hasina-return-dec-26-after-two-years-exile-6734631",
+        "published": "2026-12-24T01:00:00+00:00"
       }
     ],
     "others": [
       {
-        "id": "00aaf6c239233aea200b8d039960aaae",
-        "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
-        "summary": "Israel's new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump's support.",
-        "source": "Al Jazeera",
-        "category": "others",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
-        "published": "2026-12-23T01:20:45+00:00"
-      },
-      {
-        "id": "098c2569df5508f9d98c1eac9514140d",
-        "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
-        "summary": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.",
-        "source": "Al Jazeera",
-        "category": "others",
-        "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
-        "published": "2026-12-23T01:08:42+00:00"
-      },
-      {
-        "id": "f872cf2f0b2bca41c40a91dd393d0bd0",
-        "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-        "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+        "id": "a944eaf5e8531553d8f051ae42cc4eb7",
+        "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+        "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
         "source": "BBC World",
         "category": "others",
-        "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-23T01:08:35+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T01:46:12+00:00"
       },
       {
-        "id": "20ab95a0822289a2dd2b7661e80cef84",
-        "title": "US homeland security orders Somali refugees to leave country or be deported",
-        "summary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leaveThe Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation.Markwayne Mullin, homeland security secretary, said in a social media post on Tuesday: “Somali nationals ​with refugee status have until February 15th to self-deport, collect $3,000 and a free flight home, or face immediate deportation and ​removal.” Continue reading...",
-        "source": "The Guardian",
-        "category": "others",
-        "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-        "published": "2026-12-23T00:55:17+00:00"
-      },
-      {
-        "id": "d28deb492a8855e3fde091bafda09bef",
-        "title": "SpaceX completes historic double-catch of orbital rocket",
-        "summary": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.",
+        "id": "e3d03b841c0c0b49a5851dfa63370745",
+        "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+        "summary": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'.",
         "source": "Al Jazeera",
         "category": "others",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
-        "published": "2026-12-23T00:47:26+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+        "published": "2026-12-24T01:12:41+00:00"
       },
       {
-        "id": "636c2d7c1b12a50a9679dd2cd5ee24ac",
-        "title": "Chile charges Anglo American executives over copper mine river spill",
-        "summary": "Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thawChile has filed criminal charges against two executives of Anglo American’s local subsidiary and summoned the British mining company’s CEO over a copper mine spill that has threatened the capital’s drinking water, authorities said.The State Defense Council (CDE) “launched a comprehensive legal offensive against Anglo American Sur” and its executives for alleged “environmental crimes",
-        "source": "The Guardian",
+        "id": "c22ce7a17335c766588665f80364f487",
+        "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+        "summary": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
+        "source": "Al Jazeera",
         "category": "others",
-        "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-        "published": "2026-12-23T00:44:34+00:00"
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+        "published": "2026-12-24T00:40:39+00:00"
       },
       {
-        "id": "bd5f7dd634f34f7a6354fb1535c8eeeb",
-        "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-        "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+        "id": "2f4bd8f24e6561fc5dcf7590c51bb518",
+        "title": "US and China agree to extend trade truce by six months",
+        "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
         "source": "BBC World",
         "category": "others",
-        "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-22T21:32:03+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T00:39:29+00:00"
       },
       {
-        "id": "9770f52e236882885c4304d2ff66c2a3",
-        "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
-        "summary": "Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles.",
-        "source": "Deutsche Welle",
+        "id": "59032234a69d8b9a8d35514f869a80d9",
+        "title": "US and China extend trade truce by 6 months, Trump administration says",
+        "summary": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
+        "source": "Al Jazeera",
         "category": "others",
-        "url": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-rdf",
-        "published": "2026-12-22T20:41:00+00:00"
+        "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+        "published": "2026-12-24T00:30:20+00:00"
+      },
+      {
+        "id": "0df7d618284bf1573f99080a75f9dd72",
+        "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+        "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+        "source": "BBC World",
+        "category": "others",
+        "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-23T23:54:02+00:00"
+      },
+      {
+        "id": "206b69d5438c3e994818d39a0865b0bb",
+        "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+        "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of an unusually powerful El Niño.In Bolivia, 36 workers are believed to have been trapped and two of them are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the countr",
+        "source": "The Guardian",
+        "category": "others",
+        "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+        "published": "2026-12-23T22:46:32+00:00"
+      },
+      {
+        "id": "461dc4056faff65238b6eb6e610bd677",
+        "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+        "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groupsA US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation.In an order issued on Wednesday, US district Judge Myong Joun in Boston halted the move until 8 January while he considers a legal challenge. Continue reading...",
+        "source": "The Guardian",
+        "category": "others",
+        "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+        "published": "2026-12-23T20:55:41+00:00"
       }
     ],
     "tech": [
       {
-        "id": "15197e89a4dcfb1ff0925c4c5d662847",
-        "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-        "summary": "On December 8, the page said:> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.https://web.archive.org/web/20261208220914/https://www.cloud...By December 15 (the next archive.org snapshot), that sentence had been removed.https://web.archive.org/web/20261215162727/https://www.cloud...Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com/item",
+        "id": "e660695c80e539b2e8506c1ea18dbedd",
+        "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+        "summary": "Article URL: https://nissestyrelsen.dk/en/index.html Comments URL: https://news.ycombinator.com/item?id=51031398 Points: 5 # Comments: 2",
         "source": "Hacker News (Top)",
         "category": "tech",
-        "url": "https://news.ycombinator.com/item?id=51016411",
-        "published": "2026-12-23T00:28:03+00:00"
+        "url": "https://nissestyrelsen.dk/en/index.html",
+        "published": "2026-12-24T00:50:46+00:00"
       },
       {
-        "id": "1020c30f96f2c7bd7501b7ec7e0be3ad",
-        "title": "letting go of an identity",
-        "summary": "Article URL: https://jaronpate.com/writing/2026/letting-go Comments URL: https://news.ycombinator.com/item?id=51016339 Points: 53 # Comments: 36",
+        "id": "2f11e6f7c16ba3192992535531a4a037",
+        "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+        "summary": "Article URL: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF Comments URL: https://news.ycombinator.com/item?id=51031390 Points: 54 # Comments: 18",
         "source": "Hacker News (Top)",
         "category": "tech",
-        "url": "https://jaronpate.com/writing/2026/letting-go",
-        "published": "2026-12-23T00:22:09+00:00"
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+        "published": "2026-12-24T00:49:37+00:00"
       },
       {
-        "id": "2bd0d451a3c7fa0207df0139d537c44f",
-        "title": "What made Bell Labs special? (2012) [pdf]",
-        "summary": "Article URL: https://sites.stat.columbia.edu/gelman/research/published/bell.pdf Comments URL: https://news.ycombinator.com/item?id=51016262 Points: 16 # Comments: 11",
+        "id": "fdf3b8e86b01092da315b4d3fcae5cf3",
+        "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+        "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 196 # Comments: 111",
         "source": "Hacker News (Top)",
         "category": "tech",
-        "url": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
-        "published": "2026-12-23T00:16:32+00:00"
+        "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+        "published": "2026-12-23T23:53:32+00:00"
       },
       {
-        "id": "c84ce522f2262fb8664d6f628f1e073e",
-        "title": "A woman who mapped the moon",
-        "summary": "Article URL: https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/ Comments URL: https://news.ycombinator.com/item?id=51016173 Points: 46 # Comments: 2",
+        "id": "c6b4dd36470467ab764d73a741beffb3",
+        "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+        "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 88 # Comments: 32",
         "source": "Hacker News (Top)",
         "category": "tech",
-        "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
-        "published": "2026-12-23T00:08:06+00:00"
+        "url": "https://devin.ai/blog/neon-vs-opus",
+        "published": "2026-12-23T23:51:07+00:00"
       },
       {
-        "id": "b6528338a0a59dfbd726f8873691b509",
-        "title": "I love you, William Morris",
-        "summary": "Article URL: https://www.deadlanguagesociety.com/p/i-love-you-william-morris Comments URL: https://news.ycombinator.com/item?id=51016158 Points: 23 # Comments: 2",
-        "source": "Hacker News (Top)",
-        "category": "tech",
-        "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
-        "published": "2026-12-23T00:06:52+00:00"
-      },
-      {
-        "id": "18e2584dcd0502dc9cae8ea430f839f5",
-        "title": "Insectothopter, a tiny robot from the 70s by the CIA",
-        "summary": "Article URL: https://www.cia.gov/legacy/museum/artifact/insectothopter/ Comments URL: https://news.ycombinator.com/item?id=51015578 Points: 31 # Comments: 10",
-        "source": "Hacker News (Top)",
-        "category": "tech",
-        "url": "https://www.cia.gov/legacy/museum/artifact/insectothopter/",
-        "published": "2026-12-22T23:19:13+00:00"
-      },
-      {
-        "id": "29ff82d5aeda2083cc71bec1445a8f6c",
-        "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-        "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
+        "id": "05e6b296b99e5ed47c90c2716c8e18e4",
+        "title": "In Memoriam: Clint Eastwood",
+        "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
         "source": "Ars Technica",
         "category": "tech",
-        "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-        "published": "2026-12-22T23:14:44+00:00"
+        "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+        "published": "2026-12-23T23:10:59+00:00"
       },
       {
-        "id": "0bb63a444047a41bd5fc5fd43f92b1cb",
-        "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-        "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]",
+        "id": "75092e3446bd34256168a57d69d0e070",
+        "title": "I Stand with ASML",
+        "summary": "Article URL: https://lithowar.com/stand-with-asml/ Comments URL: https://news.ycombinator.com/item?id=51030446 Points: 78 # Comments: 38",
+        "source": "Hacker News (Top)",
+        "category": "tech",
+        "url": "https://lithowar.com/stand-with-asml/",
+        "published": "2026-12-23T23:10:10+00:00"
+      },
+      {
+        "id": "9c812d302684f437a0af0bde167527ba",
+        "title": "Ono-Sendai Model 7",
+        "summary": "Article URL: https://runbeyondreality.com/ Comments URL: https://news.ycombinator.com/item?id=51030392 Points: 26 # Comments: 12",
+        "source": "Hacker News (Top)",
+        "category": "tech",
+        "url": "https://runbeyondreality.com/",
+        "published": "2026-12-23T23:06:06+00:00"
+      },
+      {
+        "id": "b7a6aa087f9785b78ade9194e7852422",
+        "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+        "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial […]",
         "source": "The Verge",
         "category": "tech",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-        "published": "2026-12-22T22:54:35+00:00"
+        "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+        "published": "2026-12-23T21:40:44+00:00"
       }
     ],
     "economist": [
+      {
+        "id": "eed4bb731247b6238febf03dc977b00f",
+        "title": "Who was the best CEO of 2026?",
+        "summary": "We assess the world’s top-performing chief executives",
+        "source": "Business",
+        "category": "economist",
+        "url": "https://www.economist.com/business/2026/12/23/who-was-the-best-ceo-of-2026",
+        "published": "2026-12-23T15:32:48+00:00"
+      },
       {
         "id": "a9643e69fa35ddccbc1efe62d15d7bd1",
         "title": "The War Room newsletter: Your questions answered",
@@ -433,15 +442,6 @@
         "category": "economist",
         "url": "https://www.economist.com/leaders/2026/12/17/a-rare-chance-to-rescue-haiti-from-rule-by-gangsters",
         "published": "2026-12-17T15:02:40+00:00"
-      },
-      {
-        "id": "5c51facdba30afbe16e5a21e24b1c6f6",
-        "title": "The ultimate team-bonding disaster",
-        "summary": "An independent report into a series of unfortunate incidents",
-        "source": "Business",
-        "category": "economist",
-        "url": "https://www.economist.com/business/2026/12/17/the-ultimate-team-bonding-disaster",
-        "published": "2026-12-17T15:02:40+00:00"
       }
     ]
   },
@@ -451,119 +451,119 @@
         "symbol": "^STI",
         "label": "STI",
         "currency": "SGD",
-        "price": 4800.41015625,
-        "prev_close": 4774.39013671875,
-        "change_pct": 0.54,
+        "price": 4811.7900390625,
+        "prev_close": 4784.02001953125,
+        "change_pct": 0.58,
         "direction": "up",
-        "price_fmt": "4,800.4",
-        "change_str": "+0.54%"
+        "price_fmt": "4,811.8",
+        "change_str": "+0.58%"
       },
       {
         "symbol": "^GSPC",
         "label": "S&P 500",
         "currency": "USD",
-        "price": 7318.06982421875,
-        "prev_close": 7349.16015625,
-        "change_pct": -0.42,
-        "direction": "down",
-        "price_fmt": "7,318.1",
-        "change_str": "-0.42%"
+        "price": 7378.43994140625,
+        "prev_close": 7318.06982421875,
+        "change_pct": 0.82,
+        "direction": "up",
+        "price_fmt": "7,378.4",
+        "change_str": "+0.82%"
       },
       {
         "symbol": "^HSI",
         "label": "Hang Seng",
         "currency": "HKD",
-        "price": 22581.7890625,
-        "prev_close": 22214.80078125,
-        "change_pct": 1.65,
+        "price": 22577.609375,
+        "prev_close": 22230.6796875,
+        "change_pct": 1.56,
         "direction": "up",
-        "price_fmt": "22,582",
-        "change_str": "+1.65%"
+        "price_fmt": "22,578",
+        "change_str": "+1.56%"
       },
       {
         "symbol": "^N225",
         "label": "Nikkei 225",
         "currency": "JPY",
-        "price": 60440.75,
-        "prev_close": 61438.76171875,
-        "change_pct": -1.62,
+        "price": 60593.01171875,
+        "prev_close": 61013.6015625,
+        "change_pct": -0.69,
         "direction": "down",
-        "price_fmt": "60,441",
-        "change_str": "-1.62%"
+        "price_fmt": "60,593",
+        "change_str": "-0.69%"
       },
       {
         "symbol": "^FTSE",
         "label": "FTSE 100",
         "currency": "GBP",
-        "price": 10753.5,
-        "prev_close": 10684.7998046875,
-        "change_pct": 0.64,
+        "price": 10802.2998046875,
+        "prev_close": 10753.5,
+        "change_pct": 0.45,
         "direction": "up",
-        "price_fmt": "10,754",
-        "change_str": "+0.64%"
+        "price_fmt": "10,802",
+        "change_str": "+0.45%"
       },
       {
         "symbol": "^AXJO",
         "label": "ASX 200",
         "currency": "AUD",
-        "price": 8961.2998046875,
-        "prev_close": 8875.2998046875,
-        "change_pct": 0.97,
+        "price": 9022.2001953125,
+        "prev_close": 8890.599609375,
+        "change_pct": 1.48,
         "direction": "up",
-        "price_fmt": "8,961.3",
-        "change_str": "+0.97%"
+        "price_fmt": "9,022.2",
+        "change_str": "+1.48%"
       }
     ],
     "fx": [
       {
         "symbol": "USDSGD=X",
         "label": "USD/SGD",
-        "price": 1.301010012626648,
-        "prev_close": 1.3006199598312378,
-        "change_pct": 0.03,
-        "direction": "up",
+        "price": 1.2995200157165527,
+        "prev_close": 1.3005199432373047,
+        "change_pct": -0.08,
+        "direction": "down",
         "price_fmt": "1.30",
-        "change_str": "+0.03%"
+        "change_str": "-0.08%"
       },
       {
         "symbol": "EURSGD=X",
         "label": "EUR/SGD",
-        "price": 1.391469955444336,
-        "prev_close": 1.3919999599456787,
-        "change_pct": -0.04,
+        "price": 1.3889399766921997,
+        "prev_close": 1.3917100429534912,
+        "change_pct": -0.2,
         "direction": "down",
         "price_fmt": "1.39",
-        "change_str": "-0.04%"
+        "change_str": "-0.20%"
       },
       {
         "symbol": "GBPSGD=X",
         "label": "GBP/SGD",
-        "price": 1.6634999513626099,
-        "prev_close": 1.6614500284194946,
-        "change_pct": 0.12,
-        "direction": "up",
+        "price": 1.659980058670044,
+        "prev_close": 1.6641199588775635,
+        "change_pct": -0.25,
+        "direction": "down",
         "price_fmt": "1.66",
-        "change_str": "+0.12%"
+        "change_str": "-0.25%"
       },
       {
         "symbol": "JPYSGD=X",
         "label": "JPY/SGD",
-        "price": 0.00800000037997961,
+        "price": 0.007980000227689743,
         "prev_close": 0.008,
-        "change_pct": 0.0,
-        "direction": "up",
+        "change_pct": -0.25,
+        "direction": "down",
         "price_fmt": "0.01",
-        "change_str": "0.00%"
+        "change_str": "-0.25%"
       },
       {
         "symbol": "CNYSGD=X",
         "label": "CNY/SGD",
-        "price": 0.19339999556541443,
+        "price": 0.19370000064373016,
         "prev_close": 0.1934,
-        "change_pct": -0.0,
-        "direction": "down",
+        "change_pct": 0.16,
+        "direction": "up",
         "price_fmt": "0.19",
-        "change_str": "-0.00%"
+        "change_str": "+0.16%"
       }
     ],
     "commodities": [
@@ -571,45 +571,45 @@
         "symbol": "BZ=F",
         "label": "Brent Crude",
         "unit": "USD/bbl",
-        "price": 91.05000305175781,
-        "prev_close": 90.61000061035156,
-        "change_pct": 0.49,
-        "direction": "up",
-        "price_fmt": "91.05",
-        "change_str": "+0.49%"
+        "price": 88.3499984741211,
+        "prev_close": 90.6500015258789,
+        "change_pct": -2.54,
+        "direction": "down",
+        "price_fmt": "88.35",
+        "change_str": "-2.54%"
       },
       {
         "symbol": "GC=F",
         "label": "Gold",
         "unit": "USD/oz",
-        "price": 3608.5,
-        "prev_close": 3607.300048828125,
-        "change_pct": 0.03,
+        "price": 3636.300048828125,
+        "prev_close": 3618.60009765625,
+        "change_pct": 0.49,
         "direction": "up",
-        "price_fmt": "3,608.5",
-        "change_str": "+0.03%"
+        "price_fmt": "3,636.3",
+        "change_str": "+0.49%"
       },
       {
         "symbol": "SI=F",
         "label": "Silver",
         "unit": "USD/oz",
-        "price": 41.52000045776367,
-        "prev_close": 41.92499923706055,
-        "change_pct": -0.97,
-        "direction": "down",
-        "price_fmt": "41.52",
-        "change_str": "-0.97%"
+        "price": 42.19499969482422,
+        "prev_close": 41.46099853515625,
+        "change_pct": 1.77,
+        "direction": "up",
+        "price_fmt": "42.19",
+        "change_str": "+1.77%"
       },
       {
         "symbol": "NG=F",
         "label": "Nat. Gas",
         "unit": "USD/MMBtu",
-        "price": 3.5230000019073486,
-        "prev_close": 3.499000072479248,
-        "change_pct": 0.69,
-        "direction": "up",
-        "price_fmt": "3.52",
-        "change_str": "+0.69%"
+        "price": 3.1630001068115234,
+        "prev_close": 3.5429999828338623,
+        "change_pct": -10.73,
+        "direction": "down",
+        "price_fmt": "3.16",
+        "change_str": "-10.73%"
       }
     ],
     "crypto": [
@@ -617,23 +617,23 @@
         "symbol": "BTC-USD",
         "label": "Bitcoin",
         "unit": "USD",
-        "price": 47081.94140625,
-        "prev_close": 44984.3203125,
-        "change_pct": 4.66,
-        "direction": "up",
-        "price_fmt": "47,082",
-        "change_str": "+4.66%"
+        "price": 47098.55078125,
+        "prev_close": 47983.51953125,
+        "change_pct": -1.84,
+        "direction": "down",
+        "price_fmt": "47,099",
+        "change_str": "-1.84%"
       },
       {
         "symbol": "ETH-USD",
         "label": "Ethereum",
         "unit": "USD",
-        "price": 1518.27001953125,
-        "prev_close": 1485.6739501953125,
-        "change_pct": 2.19,
-        "direction": "up",
-        "price_fmt": "1,518.3",
-        "change_str": "+2.19%"
+        "price": 1530.2900390625,
+        "prev_close": 1545.01025390625,
+        "change_pct": -0.95,
+        "direction": "down",
+        "price_fmt": "1,530.3",
+        "change_str": "-0.95%"
       }
     ]
   },
