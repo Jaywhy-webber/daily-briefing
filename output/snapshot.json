@@ -2,375 +2,384 @@
   "news": {
     "singapore": [
       {
-        "id": "032ed7baada18aeba584314a2e1b3c6d",
-        "title": "Man arrested, motorcyclist taken to hospital after accident on BKE",
-        "summary": "The car driver was arrested for driving without reasonable consideration causing hurt.",
+        "id": "e4cc8261855a16675efc40b10df72a42",
+        "title": "Missing: Man, 75, last seen in Pasir Ris on Dec 28",
+        "summary": "The 75-year-old was last seen wearing a dark blue polo shirt with red and grey stripes and black pants.",
         "source": "The Straits Times",
         "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/man-arrested-motorcyclist-taken-to-hospital-after-accident-on-bke",
-        "published": "2026-12-28T01:27:00+00:00"
+        "url": "https://www.straitstimes.com/singapore/missing-man-75-last-seen-in-pasir-ris-on-dec-28",
+        "published": "2026-12-29T03:53:36+00:00"
       },
       {
-        "id": "90d47541e4ccef3d649ed53a4ff5a4b9",
-        "title": "ST Live: News as it happens",
-        "summary": "Follow the latest updates on ST.",
+        "id": "afdedd640cd123b8369b56b4b19b15df",
+        "title": "Endowus hit by data breach after security incident involving third-party vendor",
+        "summary": "There were no signs of unauthorised access to customer accounts, investments or cash, the company said.",
         "source": "The Straits Times",
         "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/st-live-news-as-it-happens15",
-        "published": "2026-12-28T01:10:56+00:00"
+        "url": "https://www.straitstimes.com/singapore/endowus-hit-by-data-breach-after-security-incident-involving-third-party-vendor",
+        "published": "2026-12-29T03:34:33+00:00"
       },
       {
-        "id": "cf23f5c31beb1631e89ab0cda9289e5b",
-        "title": "CNA Now: MAS alerts financial institutions after Maybank cyber breach, plus other news as it happens",
+        "id": "8ec7a29a7bf5f35ea2dd51fc967ef318",
+        "title": "Endowus customer data downloaded without authorisation in third-party security breach",
+        "summary": "In emails to affected customers, Endowus said information such as email addresses, names and broker account numbers was accessed without authorisation.",
+        "source": "Channel NewsAsia",
+        "category": "singapore",
+        "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586",
+        "published": "2026-12-29T03:05:00+00:00"
+      },
+      {
+        "id": "7d2df76a143f28548e986b9f7e0fd680",
+        "title": "Second Minister for Finance Jeffrey Siow to deliver Budget 2027 on Feb 12",
+        "summary": "Budget 2027 will be broadcast live on television and radio. It will also be streamed live on the Singapore Budget website.",
+        "source": "Channel NewsAsia",
+        "category": "singapore",
+        "url": "https://www.channelnewsasia.com/singapore/budget-2027-feb-12-mof-jeffrey-siow-6740496",
+        "published": "2026-12-29T02:00:00+00:00"
+      },
+      {
+        "id": "ec29c2cea520e967bd2bcfca7e1dce95",
+        "title": "Second Finance Minister Jeffrey Siow to deliver Budget 2027 speech on Feb 12",
+        "summary": "This will be the first time in 20 years the speech is delivered by the second finance minister and not the minister.",
+        "source": "The Straits Times",
+        "category": "singapore",
+        "url": "https://www.straitstimes.com/singapore/second-finance-minister-jeffrey-siow-to-deliver-budget-2027-speech-on-feb-12",
+        "published": "2026-12-29T02:00:00+00:00"
+      },
+      {
+        "id": "363b86b5ea860704061c0d02ef483a60",
+        "title": "CNA Now: Endowus reports data breach amid spate of cyber incidents in Singapore, plus other news as it happens",
         "summary": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
         "source": "Channel NewsAsia",
         "category": "singapore",
-        "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-28-live-blog-6736331",
-        "published": "2026-12-28T01:02:50+00:00"
+        "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-29-live-blog-cuba-6739686",
+        "published": "2026-12-29T01:04:00+00:00"
       },
       {
-        "id": "5012c111658078a9c67c1fa2f9992efd",
-        "title": "Maybank Singapore cyberattack: What customers need to know",
-        "summary": "About 1,160 web banking users were affected, of whom 138 incurred unauthorised fund transfers.",
-        "source": "The Straits Times",
-        "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/maybank-singapore-cyberattack-what-customers-need-to-know",
-        "published": "2026-12-28T00:11:00+00:00"
-      },
-      {
-        "id": "190d254697aec44ca228a31e68158434",
-        "title": "New initiatives or sustained cooperation? What success could look like for Singapore as ADMM chair",
-        "summary": "When Singapore last chaired the ASEAN Defence Ministers' Meeting (ADMM) in 2018, it helped achieve several \"firsts\". But it will take over the chairmanship next year under a markedly different geopolitical landscape, say analysts.",
+        "id": "2bc51a91c1721ba688a9c27bee31fb4b",
+        "title": "3 taken to hospital after part of false ceiling falls at Golden Village Suntec City",
+        "summary": "Golden Village attributed the incident to a rooftop water leak and said all three injured patrons were discharged without being admitted to hospital.",
         "source": "Channel NewsAsia",
         "category": "singapore",
-        "url": "https://www.channelnewsasia.com/singapore/chairmanship-2027-asean-admm-defence-success-united-states-china-6717271",
-        "published": "2026-12-27T22:00:00+00:00"
+        "url": "https://www.channelnewsasia.com/singapore/golden-village-suntec-city-false-ceiling-collapsed-hospital-6740381",
+        "published": "2026-12-29T00:10:00+00:00"
       },
       {
-        "id": "255fa9a19592872d7c1bb82114263728",
-        "title": "Commentary: My father spends hours watching AI dramas. Should I be worried?",
-        "summary": "More research involving older Singaporeans on why they watch AI micro-dramas and whether their viewing affects their sleep and relationships would be useful, says Dr Jared Ng.",
-        "source": "Channel NewsAsia",
-        "category": "singapore",
-        "url": "https://www.channelnewsasia.com/commentary/seniors-ai-dramas-social-media-addiction-scams-6731081",
-        "published": "2026-12-27T22:00:00+00:00"
-      },
-      {
-        "id": "4851e6948fc7f827b0a343d6cdf873fa",
-        "title": "Primary 1 registration changes: Who stands to benefit from wider access to popular schools?",
-        "summary": "Widening geographical access is not necessarily the same as widening socio-economic access.",
+        "id": "405c41c7d73ce1a08119491014ba1bcd",
+        "title": "Mala chain A Hot Hideout to close flagship NTU store on Jan 22, 2027",
+        "summary": "A Hot Hideout currently has 12 outlets across Singapore.",
         "source": "The Straits Times",
         "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/parenting-education/primary-1-registration-changes-who-stands-to-benefit-from-wider-access-to-popular-schools",
-        "published": "2026-12-27T21:00:00+00:00"
-      },
-      {
-        "id": "17b1b36d3e16a2af18e9b21088d49068",
-        "title": "Mistaken identity: The cross-museum hunt for a squirrel specimen now extinct in Singapore",
-        "summary": "Researchers’ effort follows discovery of mislabelled specimen in London museum.",
-        "source": "The Straits Times",
-        "category": "singapore",
-        "url": "https://www.straitstimes.com/singapore/environment/mistaken-identity-the-cross-museum-hunt-for-a-squirrel-specimen-now-extinct-in-spore",
-        "published": "2026-12-27T21:00:00+00:00"
+        "url": "https://www.straitstimes.com/singapore/mala-chain-a-hot-hideout-to-close-flagship-ntu-store-on-jan-22-2027",
+        "published": "2026-12-28T23:00:00+00:00"
       }
     ],
     "us": [
       {
-        "id": "1e021c1a653755e49f139219430a94b7",
-        "title": "Cuban President Díaz-Canel says a US attack would be ‘unjustifiable’",
-        "summary": "Cuban President Miguel Díaz-Canel stated on Sunday that he believes a possible attack from the U.S. military against his island nation would be “unjustifiable.” “A U.S. military attack on Cuba would be unjustifiable and would lack legitimacy and legality. Cuba is not a threat to the U.S. and never will be, just as it has…",
+        "id": "e19c39dc6e587e5ca24dd7d3aac364fe",
+        "title": "Coons calls on Rubio to publicly testify before Senate Foreign Relations Committee",
+        "summary": "Sen. Chris Coons (D-Del.) on Monday pressed Secretary of State Marco Rubio to testify before the Senate Foreign Relations Committee late next month following U.S. strikes against Cuba. In a Monday letter addressed to Rubio, Coons said he was writing “to request your testimony before the Senate Committee on Foreign Relations on Wednesday, January 27,…",
         "source": "The Hill",
         "category": "us",
-        "url": "https://thehill.com/policy/international/6303307-cuban-president-miguel-diaz-canel-us-attack-unjustifiable/",
-        "published": "2026-12-28T00:26:05+00:00"
+        "url": "https://thehill.com/homenews/senate/6305235-chris-coons-marco-rubio-publicly-testify/",
+        "published": "2026-12-29T03:14:39+00:00"
       },
       {
-        "id": "0c7abaebd3f01b2bf52d640d69a90d60",
-        "title": "Pompeo: Overthrowing Cuban regime would ‘benefit’ US and Cuba",
-        "summary": "Former Secretary of State Mike Pompeo said Sunday that he believes overthrowing Cuba’s communist government would be an “enormous benefit” to Americans and Cubans alike amid reports that the U.S. military is planning an attack against the island nation. “Overthrowing the regime in Cuba is something that would be an enormous benefit to the American…",
+        "id": "b7f061e4ef84b9c37a68d91d05caf338",
+        "title": "US military strikes Iranian sea drone possibly trying ‘to lay mines’ in Strait of Hormuz",
+        "summary": "The U.S. military said that it carried out a strike on an Iranian sea drone Monday that was possibly trying “to lay mines in the Strait of Hormuz.” In a Monday night post on the social platform X, U.S. Central Command (Centcom) said that its “forces destroyed an Iranian sea drone suspected of attempting to…",
         "source": "The Hill",
         "category": "us",
-        "url": "https://thehill.com/policy/international/6303287-mike-pompeo-overthrowing-cuban-regime-enormous-benefit/",
-        "published": "2026-12-28T00:03:11+00:00"
+        "url": "https://thehill.com/policy/defense/6305194-us-military-destroys-iranian-sea-drone/",
+        "published": "2026-12-29T00:45:52+00:00"
       },
       {
-        "id": "9da60134940ef8f2bc10aa0590d3b627",
-        "title": "Trump says he will not sign chip export bill because it’s ‘not necessary’",
-        "summary": "President Trump announced he would not be signing an export control package that was passed by Congress to combat computer chip smuggling, but he would let it become law, arguing that “it is not necessary.” “I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does…",
+        "id": "480269d898f93093390d048573e605c9",
+        "title": "Experts divided on Trump claims about Cuban drones",
+        "summary": "Weapons experts who spoke to The Hill were divided over President Trump’s claims that Cuban drones targeted by the U.S. military early Monday morning were an immediate threat to U.S. national security. Two drone experts told The Hill on Monday that they doubt the drones in Cuba, as shown by the Trump administration, could reach…",
         "source": "The Hill",
         "category": "us",
-        "url": "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/",
-        "published": "2026-12-27T22:55:46+00:00"
+        "url": "https://thehill.com/policy/defense/6305152-trump-claims-cuban-drones-threaten-us/",
+        "published": "2026-12-28T23:54:42+00:00"
       },
       {
-        "id": "266136cafbd1e25b59f1a952c34e7c3f",
-        "title": "Democrats lay groundwork for investigating Trump from every angle",
-        "summary": "Democrats are gearing up for a series of investigations into President Trump’s second term in office, probing everything from his business dealings to his plans for monuments — including those to himself — and pledging to forge ahead on the Epstein files. In the minority, Democrats have fired off request after request that have largely…",
+        "id": "a0f25fea5d959468c49fb7359cf2b6ca",
+        "title": "Haley Stevens calls on Cuba to ‘disarm and stand down,’ takes aim at socialism in America",
+        "summary": "Rep. Haley Stevens (D-Mich.) said Monday that Cuba should “disarm and stand down” in the wake of U.S. strikes against the country. “The U.S cannot tolerate our detractors building, storing, and multiplying military related equipment including drones meant to threaten our shores 90 miles away,” Stevens said in a post on the social platform X…",
         "source": "The Hill",
         "category": "us",
-        "url": "https://thehill.com/homenews/house/6301480-democrats-investigate-trump-second-term/",
-        "published": "2026-12-27T22:00:00+00:00"
+        "url": "https://thehill.com/homenews/house/6305141-stevens-demands-cuba-disarm/",
+        "published": "2026-12-28T23:54:35+00:00"
       },
       {
-        "id": "d174c15734bcaf4782c0594a320e81c9",
-        "title": "Ocasio-Cortez warns military intervention in Cuba would result in ‘more suffering’",
-        "summary": "Rep. Alexandria Ocasio-Cortez (D-N.Y.) issued a warning opposing U.S. military intervention against Cuba’s communist government, arguing that a conflict with the island nation would achieve “nothing but more suffering.” “I am alarmed by President Trump’s escalating military threats against Cuba. War with Cuba—like the one in Iran—would be illegal and unwarranted. And it would achieve…",
-        "source": "The Hill",
-        "category": "us",
-        "url": "https://thehill.com/homenews/house/6303207-alexandria-ocasio-cortez-military-intervention-cuba-suffering/",
-        "published": "2026-12-27T21:59:15+00:00"
-      },
-      {
-        "id": "078890074d433588acb4004fd4adf7c9",
-        "title": "Schmitt says US likely to stick with economic sanctions on Cuba",
-        "summary": "Sen. Eric Schmitt (R-Mo.) said Sunday that the U.S. was likely to stick with its strict economic sanctions against Cuba amid worry that the military’s increased presence in the island nation is teeing up potential conflict. “I think we have a keen interest in what happens in the Western Hemisphere, but I think the economic…",
-        "source": "The Hill",
-        "category": "us",
-        "url": "https://thehill.com/homenews/senate/6303159-eric-schmitt-us-economic-sanctions-cuba/",
-        "published": "2026-12-27T21:21:32+00:00"
-      },
-      {
-        "id": "e42862d2f4ee6334d8e8c297f9ac3693",
-        "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-        "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
+        "id": "cc1ee2092cde92dbccf586850b973808",
+        "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+        "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
         "source": "NPR",
         "category": "us",
-        "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
-        "published": "2026-12-27T21:12:10+00:00"
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+        "published": "2026-12-28T23:12:47+00:00"
       },
       {
-        "id": "d5a8aa4f4218a36aea32199083c1a6d6",
-        "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-        "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+        "id": "849ed13dd888113242aa9a35478a8455",
+        "title": "Cuban president says US attacks constitute attempted ‘genocide’",
+        "summary": "Cuban President Miguel Díaz-Canel said Monday that the recent U.S. strikes against his country constitute attempted “genocide.” “We have been enduring all these years the coercive measures, the tightening of the blockade, the current energy siege and intense media intoxication constantly lacerating all prospects of social justice, the will for sovereignty, our people’s self-determination and…",
+        "source": "The Hill",
+        "category": "us",
+        "url": "https://thehill.com/policy/international/6305077-cuban-president-us-attacks-attempted-genocide/",
+        "published": "2026-12-28T22:44:01+00:00"
+      },
+      {
+        "id": "8a6d39a7de1e79ca3f3afc136b6a235e",
+        "title": "Cuba vows defiance after U.S. military strikes",
+        "summary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
         "source": "NPR",
         "category": "us",
-        "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-        "published": "2026-12-27T19:07:38+00:00"
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+        "published": "2026-12-28T21:59:07+00:00"
+      },
+      {
+        "id": "0f109b917801f4ecceac50d07f14049e",
+        "title": "Military analyst calls U.S. strikes on Cuba 'reckless'",
+        "summary": "NPR's Elissa Nadworny talks with Jennifer Kavanagh, senior fellow & director of military analysis at Defense Priorities, about the U.S. strikes on Cuba.",
+        "source": "NPR",
+        "category": "us",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless",
+        "published": "2026-12-28T21:56:21+00:00"
       }
     ],
     "asia": [
       {
-        "id": "46eb719e1dc12bdb9b2cdad256116fbf",
-        "title": "Radomir Saicic, from chemistry professor to Serbia's president",
-        "summary": "His victory came three months after nationalist leader Aleksandar Vucic, who dominated Serbian politics for 14 years, cut short his second presidential term to run for prime minister, only to suffer a crushing electoral defeat",
-        "source": "The Hindu",
-        "category": "asia",
-        "url": "https://www.thehindu.com/news/international/radomir-saicic-from-chemistry-professor-to-serbias-president/article71863789.ece",
-        "published": "2026-12-28T01:35:42+00:00"
-      },
-      {
-        "id": "0d3fed5ca62f8aa0cd98f8943663dc9e",
-        "title": "Hong Kong must fix its culture of complacency, cheating and cutting corners",
-        "summary": "Hong Kong Chief Executive John Lee Ka-chiu has concluded the final duty visit of his first term in office. Chinese President Xi Jinping has “fully affirmed” his administration’s work. For the people of Hong Kong, it is comforting that the president and chief executive specifically addressed the follow-up work on the Tai Po fire tragedy. The “various types of risks and hidden hazards” that Lee admitted his administration had uncovered will not be resolved overnight, and fixing them will require..",
+        "id": "2c25f9c0a20e4d842ebede0c0fcf104c",
+        "title": "Couple arrested for alleged theft of woman’s Cartier bracelet at Hong Kong games arcade",
+        "summary": "Hong Kong police have arrested a couple for allegedly stealing a HK$210,000 (US$26,800) Cartier bracelet from a mainland Chinese woman who took it off while playing games at a video arcade. The force arrested the pair – a man surnamed Suen and a woman surnamed So, both 40 – in the early hours of Tuesday at their Tsuen Wan flat, where officers recovered the stolen item. The couple remained in custody for further investigation. According to a source, a 43-year-old mainland woman, surnamed Wang,...",
         "source": "South China Morning Post",
         "category": "asia",
-        "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3379159/hong-kong-must-fix-its-culture-complacency-cheating-and-cutting-corners",
-        "published": "2026-12-28T01:30:07+00:00"
+        "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379623/couple-arrested-alleged-theft-womans-cartier-bracelet-hong-kong-games-arcade",
+        "published": "2026-12-29T03:53:42+00:00"
       },
       {
-        "id": "3bf8b1529d8c211e619ccc7b2f079d23",
-        "title": "Donald Trump won’t sign China AI chip Bill but will let it become law",
-        "summary": "The U.S. President called the export-control legislation an unnecessary measure that would harm ties with China and reduce Chinese dependence on U.S. technology",
+        "id": "e18e14e2d30d1428338c86145323ad75",
+        "title": "U.S. attack on Cuba LIVE updates: Cuban leaders vow no surrender after U.S. airstrikes, thousands protest in Havana",
+        "summary": "UN Security Council to hold emergency meeting on Cuba even as it denies Trump's assertion of posing a direct military threat to U.S.",
         "source": "The Hindu",
         "category": "asia",
-        "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
-        "published": "2026-12-28T01:28:32+00:00"
+        "url": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece",
+        "published": "2026-12-29T03:45:53+00:00"
       },
       {
-        "id": "52b8485661ebff0bc2e44a74451cef3c",
-        "title": "Midnight crackdown in Jashore as Hasina pushes ahead with homecoming plan | LIVE",
-        "summary": "Notwithstanding a death sentence she faces in her country, Hasina vowed to cross into Bangladesh via the Petrapole-Benapole frontier from West Bengal",
+        "id": "20d51f912c3c91652c678bb6e62d26bf",
+        "title": "U.S. hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats",
+        "summary": "U.S. President Donald Trump now says the plant was also secretly building and testing drones to attack the ‌United States. U.S. authorities have not provided evidence to support his assertion",
         "source": "The Hindu",
         "category": "asia",
-        "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece",
-        "published": "2026-12-28T01:09:58+00:00"
+        "url": "https://www.thehindu.com/news/international/us-hits-cuban-military-plant-that-officials-said-in-april-made-fuel-saving-stoves-repaired-fishing-boats/article71867367.ece",
+        "published": "2026-12-29T03:43:55+00:00"
       },
       {
-        "id": "fe9082bdb23edb27f27739e4c7d486d1",
-        "title": "What to know about rising tensions between the U.S. and Cuba",
-        "summary": "The U.S. Military is conducting maritime and amphibious training exercises in the Caribbean Sea and has announced plans to send additional personnel and resources to the U.S. naval base at Guantanamo Bay",
-        "source": "The Hindu",
-        "category": "asia",
-        "url": "https://www.thehindu.com/news/international/what-to-know-about-rising-tensions-between-the-us-and-cuba/article71863785.ece",
-        "published": "2026-12-28T01:06:48+00:00"
-      },
-      {
-        "id": "d3790bee114924343c618e31f241ecfe",
-        "title": "Hong Kong offices with certified digital connectivity command 4.9% rental premium: Colliers",
-        "summary": "Hong Kong commercial buildings that are certified to have reliable and efficient digital connectivity are likely to see better rental premiums than assets that have not obtained the rating, according to a study by Colliers. Commercial property assets that secured a digital connectivity certification typically enjoyed a 4.9 per cent rental premium, according to a joint study conducted by the property consultancy and WiredScore, the global certification body for digital connectivity and smart...",
+        "id": "2529c6498ec367774078fe2332a2ce93",
+        "title": "China says it supports Cuba in ‘defending its national sovereignty and dignity’",
+        "summary": "Chinese Foreign Minister Wang Yi on Tuesday said Beijing opposed Washington’s arbitrary use of force against Cuba, condemning what he described as blatant violations of international law. Speaking in Beijing at an annual symposium on global affairs and Chinese diplomacy, Wang voiced firm support for Havana in safeguarding its national sovereignty and dignity. “We oppose the United States arbitrarily using force against Cuba, condemn all acts that blatantly violate international law, and support.",
         "source": "South China Morning Post",
         "category": "asia",
-        "url": "https://www.scmp.com/business/article/3379455/hong-kong-offices-certified-digital-connectivity-command-49-rental-premium-colliers",
-        "published": "2026-12-28T01:00:12+00:00"
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3379618/china-says-it-supports-cuba-defending-its-national-sovereignty-and-dignity",
+        "published": "2026-12-29T03:34:46+00:00"
       },
       {
-        "id": "a3e797063ceb111f14d1072126694772",
-        "title": "Japan’s education minister quits in second cabinet exit under Takaichi",
-        "summary": "⁠Japan’s education ⁠minister, Yoshihiro Seki, said on Monday he submitted his ‌resignation to Prime Minister Sanae Takaichi. Seki had come under mounting criticism and ⁠pressure to step down over ‌his political fundraising. He is ‌the second minister to leave ⁠Takaichi’s ⁠cabinet, after farm ‌minister Kazuo Yana stepped down in ‌October ‌over remarks about ‌cutting road ⁠funding for municipalities that did not ⁠support him. Seki made the announcement ‌to reporters ‌at the prime minister’s...",
+        "id": "d16c403408c60898376c46c3ec48a817",
+        "title": "Duterte trials, impeachments, Yoon’s life sentence: Asia’s year in political scandals",
+        "summary": "Catch up on some of SCMP’s biggest stories about Asian politics this year. If you would like to see more of our reporting, please consider subscribing. 1. Philippines’ Sara Duterte ousted as 2 surprise votes help seal her fate The Philippine Senate voted to remove Vice-President Sara Duterte-Carpio from office over unexplained wealth, barring the front runner in the 2028 presidential race from succeeding her former ally, President Ferdinand Marcos Jnr. 2. South Korea’s ex-president Yoon...",
         "source": "South China Morning Post",
         "category": "asia",
-        "url": "https://www.scmp.com/news/asia/east-asia/article/3379476/japans-education-minister-quits-second-cabinet-exit-under-takaichi",
-        "published": "2026-12-28T00:53:50+00:00"
+        "url": "https://www.scmp.com/news/asia/article/3378566/duterte-trials-impeachments-yoons-life-sentence-asias-year-political-scandals",
+        "published": "2026-12-29T03:20:06+00:00"
       },
       {
-        "id": "cae4134cae6982507c902d607ecd2a8e",
-        "title": "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
-        "summary": "The Fed hiked rates twice in 2026, with the most recent increase occurring earlier this month to 4.25%, citing persistent inflation",
+        "id": "baad223f0c2554a2191fda0cb8b7131a",
+        "title": "Jeju Air crash: South Korean families ‘trapped in pain’ without justice, 2 years on",
+        "summary": "Two years after losing her parents and brother in South Korea’s Jeju Air disaster, Kim Yoo-jin is still waiting for answers about what happened aboard flight 7C2216. “My life has remained frozen since the day of the disaster. Every moment of living is like a nightmare,” Kim, 46, told This Week in Asia. “We all remain trapped in the pain of that day, with no meaningful recovery or return to normal life,” she said. Kim represents the families of the victims who, frustrated by the pace of the...",
+        "source": "South China Morning Post",
+        "category": "asia",
+        "url": "https://www.scmp.com/week-asia/people/article/3379615/jeju-air-crash-south-korean-families-trapped-pain-without-justice-2-years",
+        "published": "2026-12-29T03:19:20+00:00"
+      },
+      {
+        "id": "a63f6c3e7c51a57445aedd6213749ed3",
+        "title": "UMNO president Zahid not returning as DPM, offered role as minister in Prime Minister’s Department: Anwar",
+        "summary": "UMNO president Ahmad Zahid Hamidi will have to take a fresh oath of office if he accepts the offer, as his previous resignation was accepted more than a week ago, says Prime Minister Anwar Ibrahim.",
+        "source": "CNA Asia",
+        "category": "asia",
+        "url": "https://www.channelnewsasia.com/asia/malaysia-anwar-zahid-dpm-umno-6740501",
+        "published": "2026-12-29T03:17:00+00:00"
+      },
+      {
+        "id": "26857e8c922059bdbf9e5a9b6600fbd0",
+        "title": "Several dead as powerful storm hits U.S. East Coast with rain and snow",
+        "summary": "Two people were killed by a falling tree in rural Virginia early Monday, while a man was killed in a New York City suburb later in the day when a tree fell on his car",
         "source": "The Hindu",
         "category": "asia",
-        "url": "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece",
-        "published": "2026-12-28T00:50:46+00:00"
+        "url": "https://www.thehindu.com/news/international/several-dead-as-powerful-storm-hits-east-coast-with-rain-and-snow/article71867329.ece",
+        "published": "2026-12-29T03:13:37+00:00"
       }
     ],
     "others": [
       {
-        "id": "a2722eeab9467c02bacac5c4f59baaa0",
-        "title": "Third Christmas stampede in Nigeria kills 12",
-        "summary": "Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period.",
+        "id": "eeb92e2f3d5f2d3f028db4e1af1cbcf3",
+        "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
+        "summary": "The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.",
         "source": "Al Jazeera",
         "category": "others",
-        "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
-        "published": "2026-12-28T01:29:16+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
+        "published": "2026-12-29T03:57:13+00:00"
       },
       {
-        "id": "216fe36df806fc18b6d947cc3952fec2",
-        "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
-        "summary": "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.",
+        "id": "3512fb7dfb96b9a2f65192eaf4303e0f",
+        "title": "At least two dead, several missing in western Germany building collapse",
+        "summary": "Leverkusen fire department believes 16 people were in the building when it collapsed early on Monday.",
         "source": "Al Jazeera",
         "category": "others",
-        "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
-        "published": "2026-12-28T00:52:59+00:00"
+        "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
+        "published": "2026-12-29T03:20:50+00:00"
       },
       {
-        "id": "2edb00702b6044b022df55d613e70539",
-        "title": "Serbia’s Saicic set to win presidential vote",
-        "summary": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
+        "id": "ae7bb3bf2fdf167cb4d5b957e142594a",
+        "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+        "summary": "Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.",
         "source": "Al Jazeera",
         "category": "others",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
-        "published": "2026-12-28T00:37:14+00:00"
+        "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
+        "published": "2026-12-29T02:30:44+00:00"
       },
       {
-        "id": "5fc8024e78937507372d5db9653bc8cd",
-        "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-        "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-        "source": "BBC World",
-        "category": "others",
-        "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-27T22:37:54+00:00"
-      },
-      {
-        "id": "9fbaa489e55925f61459f0e6a8913d5f",
-        "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-        "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-        "source": "BBC World",
-        "category": "others",
-        "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-27T21:55:31+00:00"
-      },
-      {
-        "id": "35a4877cbaeddccac6ea84869a924d59",
-        "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
-        "summary": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with FoxDonald Trump reportedly cast Cuba’s drones and missiles as a direct threat to the United States during a phone call with a Fox News correspondent on Sunday, during which the president also said: “We have a chance to free Cuba.”Reporting from Tel Aviv, Trey Yingst, the Fox correspondent, said that the US president alleged, during a 20-minute conversation, that Cuba is building more drones",
+        "id": "d2518bbfed220dd282ade45290538cdf",
+        "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+        "summary": "President refuses to rule out further action, signalling possible push to topple island’s governmentUS attacks Cuba – live updatesWhy has the US attacked Cuba?Donald Trump has warned the US “may go all the way” after Monday’s airstrikes on Cuba, signalling a possible push to topple the island’s communist government despite furious global criticism of the US president’s latest unilateral military action.Although Trump had claimed that the “precision strike”, launched in the early hours of Monday ",
         "source": "The Guardian",
         "category": "others",
-        "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-        "published": "2026-12-27T21:47:29+00:00"
+        "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+        "published": "2026-12-29T00:42:34+00:00"
       },
       {
-        "id": "c47bf18fe11fc9736e6f5dd38ed0b3bc",
-        "title": "Serbia's student-led movement declares victory in presidential election",
-        "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+        "id": "07fced1f4b90c3b345c15508c2cacdfd",
+        "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+        "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
         "source": "BBC World",
         "category": "others",
-        "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-27T21:08:48+00:00"
+        "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-29T00:02:30+00:00"
       },
       {
-        "id": "612c7543b22769e1ab54f1fc71795450",
-        "title": "Serbia's student movement declares victory in presidential election",
-        "summary": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.",
+        "id": "30203dba128d5a260bd118d49bb7ad0a",
+        "title": "Why South Korea's students have lost faith in another leader",
+        "summary": "Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?",
         "source": "Deutsche Welle",
         "category": "others",
-        "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
-        "published": "2026-12-27T20:31:00+00:00"
+        "url": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-world-4025-rdf",
+        "published": "2026-12-28T17:38:00+00:00"
+      },
+      {
+        "id": "eb82505d0146f6d1749d7d11c4d2aeae",
+        "title": "Why Cuba's economy is collapsing",
+        "summary": "Donald Trump's airstrikes on Cuba have drawn international condemnation and threaten to deepen an economic and humanitarian crisis already worsened by US sanctions and fuel shortages.",
+        "source": "Deutsche Welle",
+        "category": "others",
+        "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-world-4025-rdf",
+        "published": "2026-12-28T16:33:00+00:00"
+      },
+      {
+        "id": "24ecbba0ab9d0d7889d406383d156bc5",
+        "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+        "summary": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book arguesColonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book.In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the links between today’s global economy and colonialism. Continue reading...",
+        "source": "The Guardian",
+        "category": "others",
+        "url": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+        "published": "2026-12-28T13:00:20+00:00"
       }
     ],
     "tech": [
       {
-        "id": "6376ae97e1c9a178f738e4ce95e8f518",
-        "title": "Ask HN: What are you building in your Christmas holidays?",
-        "summary": "I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on!Still early stage, lots of bugs included, but that's what we're building things like this for, right?Video: https://www.youtube.com/watch?v=cS_yhG3PGwIPS: Also, belated Merry Christmas everyone! Comments URL: https://news.ycombinator.com/item?id=51080177 Points: 9 # Comments: 10",
+        "id": "b8615e55d05fbbed1016e3127764bed5",
+        "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+        "summary": "Article URL: https://facebookresearch.github.io/DeFormer/ Comments URL: https://news.ycombinator.com/item?id=51098063 Points: 5 # Comments: 1",
         "source": "Hacker News (Top)",
         "category": "tech",
-        "url": "https://news.ycombinator.com/item?id=51080177",
-        "published": "2026-12-28T01:14:56+00:00"
+        "url": "https://facebookresearch.github.io/DeFormer/",
+        "published": "2026-12-29T02:34:20+00:00"
       },
       {
-        "id": "168621f7beff41a67aff45da915d8cc6",
-        "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
-        "summary": "Article URL: https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934 Comments URL: https://news.ycombinator.com/item?id=51080089 Points: 69 # Comments: 46",
+        "id": "c633e4ee2c1536164dd1c799425c6f3b",
+        "title": "OpenRouter for Uncensored Models",
+        "summary": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 26 # Comments: 10",
         "source": "Hacker News (Top)",
         "category": "tech",
-        "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-        "published": "2026-12-28T01:04:18+00:00"
+        "url": "https://openuncensored.com",
+        "published": "2026-12-29T01:30:04+00:00"
       },
       {
-        "id": "f40944a1ece02a12839c7563a624cf6f",
-        "title": "Night Pool Anime Water Simulator",
-        "summary": "Article URL: https://scenes.eddietree.xyz/night-pool/ Comments URL: https://news.ycombinator.com/item?id=51080080 Points: 5 # Comments: 0",
+        "id": "3c0558aee537ccbcf38ce93a7eab45c7",
+        "title": "Removing a fraud prevention test from Claude",
+        "summary": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 124 # Comments: 107",
         "source": "Hacker News (Top)",
         "category": "tech",
-        "url": "https://scenes.eddietree.xyz/night-pool/",
-        "published": "2026-12-28T01:02:30+00:00"
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "published": "2026-12-29T01:18:53+00:00"
       },
       {
-        "id": "e6e8c45aa192ec14ec038cc5e34ece2c",
-        "title": "M4 Max on Linux: up to 2.8× the battery life",
-        "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 35 # Comments: 9",
+        "id": "e66edccb1aabed189b0374164c8f2f6d",
+        "title": "Humane",
+        "summary": "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 52 # Comments: 19",
         "source": "Hacker News (Top)",
         "category": "tech",
-        "url": "https://axxzywastaken.github.io/aurora-feed/",
-        "published": "2026-12-28T00:56:44+00:00"
+        "url": "https://www.yanirnulman.com/humane",
+        "published": "2026-12-29T01:13:50+00:00"
       },
       {
-        "id": "d26abf7b9b1cba104ee1aa9447d52457",
-        "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-        "summary": "Article URL: https://status.ansible.community Comments URL: https://news.ycombinator.com/item?id=51079983 Points: 16 # Comments: 0",
+        "id": "1cf99a2123660ba101ccc70ff19f05ee",
+        "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
+        "summary": "Article URL: https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg Comments URL: https://news.ycombinator.com/item?id=51097384 Points: 41 # Comments: 27",
         "source": "Hacker News (Top)",
         "category": "tech",
-        "url": "https://status.ansible.community",
-        "published": "2026-12-28T00:46:43+00:00"
+        "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
+        "published": "2026-12-29T01:12:08+00:00"
       },
       {
-        "id": "3d2bd3897a7e95a22598bab491c3c071",
-        "title": "Yes, P-256 is probably cooked",
-        "summary": "Article URL: https://int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=51079971 Points: 5 # Comments: 2",
+        "id": "b7ba7320835dd6e70bd85a5cb9993f19",
+        "title": "Springer Nature websites offline for days after cyberattack",
+        "summary": "Article URL: https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack Comments URL: https://news.ycombinator.com/item?id=51097345 Points: 47 # Comments: 27",
         "source": "Hacker News (Top)",
         "category": "tech",
-        "url": "https://int08h.com/post/how-cooked-are-your-keys/",
-        "published": "2026-12-28T00:44:18+00:00"
+        "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+        "published": "2026-12-29T01:05:50+00:00"
       },
       {
-        "id": "184027814685b299a7001e62f074f83b",
-        "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-        "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it […]",
-        "source": "The Verge",
+        "id": "fe2738af06f0f2fb54cf790f098e770c",
+        "title": "Trump's attempts to prop up coal aren't working",
+        "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+        "source": "Ars Technica",
         "category": "tech",
-        "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-        "published": "2026-12-27T14:00:00+00:00"
+        "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+        "published": "2026-12-28T21:06:04+00:00"
       },
       {
-        "id": "6c09d8f4aded127bb5a9e19b1c9f49a4",
-        "title": "How China’s EVs became an existential threat to the US",
-        "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in […]",
-        "source": "The Verge",
+        "id": "d2be3c77ba16f45c7a7c0d0b60fb9ffa",
+        "title": "Scientists turned fish cells into lasers",
+        "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
+        "source": "Ars Technica",
         "category": "tech",
-        "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-        "published": "2026-12-27T12:00:00+00:00"
+        "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+        "published": "2026-12-28T19:35:02+00:00"
       }
     ],
     "economist": [
+      {
+        "id": "86cbfd0913622246bccfa6a16bb74931",
+        "title": "AI is making recruiters return to old talent-hunting ways",
+        "summary": "Bot-generated CVs are eroding the value of digital applications",
+        "source": "Finance",
+        "category": "economist",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
+        "published": "2026-12-28T18:44:36+00:00"
+      },
       {
         "id": "976de897af981ce1fe796cfe3099eaa0",
         "title": "Cruise holidays are bigger than ever",
@@ -406,33 +415,6 @@
         "category": "economist",
         "url": "https://www.economist.com/business/2026/12/23/who-was-the-best-ceo-of-2026",
         "published": "2026-12-23T15:32:48+00:00"
-      },
-      {
-        "id": "a9643e69fa35ddccbc1efe62d15d7bd1",
-        "title": "The War Room newsletter: Your questions answered",
-        "summary": "Alex Turner, our defence editor, responds to readers in the final edition of 2026",
-        "source": "International",
-        "category": "economist",
-        "url": "https://www.economist.com/international/2026/12/21/the-war-room-newsletter-your-questions-answered",
-        "published": "2026-12-21T19:31:40+00:00"
-      },
-      {
-        "id": "3e96fecd25a046b3504ee721ef131d50",
-        "title": "Bartleby newsletter: My books of the year",
-        "summary": "Andrew Palmer, our Bartleby columnist, picks his favourites and names the most disappointing",
-        "source": "Business",
-        "category": "economist",
-        "url": "https://www.economist.com/business/2026/12/21/bartleby-newsletter-my-books-of-the-year",
-        "published": "2026-12-21T16:16:23+00:00"
-      },
-      {
-        "id": "bb56dfe13cee1a0fc259ab155c7f1747",
-        "title": "How private credit toughed out its annus horribilis",
-        "summary": "Rising defaults threaten a sequel",
-        "source": "Finance",
-        "category": "economist",
-        "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
-        "published": "2026-12-21T13:45:56+00:00"
       }
     ]
   },
@@ -442,45 +424,45 @@
         "symbol": "^STI",
         "label": "STI",
         "currency": "SGD",
-        "price": 4818.97021484375,
-        "prev_close": 4825.7001953125,
-        "change_pct": -0.14,
-        "direction": "down",
-        "price_fmt": "4,819.0",
-        "change_str": "-0.14%"
+        "price": 4874.3798828125,
+        "prev_close": 4827.81005859375,
+        "change_pct": 0.96,
+        "direction": "up",
+        "price_fmt": "4,874.4",
+        "change_str": "+0.96%"
       },
       {
         "symbol": "^GSPC",
         "label": "S&P 500",
         "currency": "USD",
-        "price": 7430.93017578125,
-        "prev_close": 7378.43994140625,
-        "change_pct": 0.71,
-        "direction": "up",
-        "price_fmt": "7,430.9",
-        "change_str": "+0.71%"
+        "price": 7418.97021484375,
+        "prev_close": 7430.93017578125,
+        "change_pct": -0.16,
+        "direction": "down",
+        "price_fmt": "7,419.0",
+        "change_str": "-0.16%"
       },
       {
         "symbol": "^HSI",
         "label": "Hang Seng",
         "currency": "HKD",
-        "price": 22588.5,
-        "prev_close": 22697.41015625,
-        "change_pct": -0.48,
-        "direction": "down",
-        "price_fmt": "22,588",
-        "change_str": "-0.48%"
+        "price": 22620.439453125,
+        "prev_close": 22383.55078125,
+        "change_pct": 1.06,
+        "direction": "up",
+        "price_fmt": "22,620",
+        "change_str": "+1.06%"
       },
       {
         "symbol": "^N225",
         "label": "Nikkei 225",
         "currency": "JPY",
-        "price": 59914.26171875,
-        "prev_close": 60245.0390625,
-        "change_pct": -0.55,
-        "direction": "down",
-        "price_fmt": "59,914",
-        "change_str": "-0.55%"
+        "price": 60451.94140625,
+        "prev_close": 59947.26953125,
+        "change_pct": 0.84,
+        "direction": "up",
+        "price_fmt": "60,452",
+        "change_str": "+0.84%"
       },
       {
         "symbol": "^FTSE",
@@ -497,64 +479,64 @@
         "symbol": "^AXJO",
         "label": "ASX 200",
         "currency": "AUD",
-        "price": 9026.900390625,
+        "price": 9072.900390625,
         "prev_close": 9026.900390625,
-        "change_pct": 0.0,
-        "direction": "flat",
-        "price_fmt": "9,026.9",
-        "change_str": "0.00%"
+        "change_pct": 0.51,
+        "direction": "up",
+        "price_fmt": "9,072.9",
+        "change_str": "+0.51%"
       }
     ],
     "fx": [
       {
         "symbol": "USDSGD=X",
         "label": "USD/SGD",
-        "price": 1.3003599643707275,
-        "prev_close": 1.301110029220581,
-        "change_pct": -0.06,
-        "direction": "down",
+        "price": 1.300950050354004,
+        "prev_close": 1.299239993095398,
+        "change_pct": 0.13,
+        "direction": "up",
         "price_fmt": "1.30",
-        "change_str": "-0.06%"
+        "change_str": "+0.13%"
       },
       {
         "symbol": "EURSGD=X",
         "label": "EUR/SGD",
-        "price": 1.3895900249481201,
-        "prev_close": 1.3884400129318237,
-        "change_pct": 0.08,
-        "direction": "up",
+        "price": 1.3874499797821045,
+        "prev_close": 1.389739990234375,
+        "change_pct": -0.16,
+        "direction": "down",
         "price_fmt": "1.39",
-        "change_str": "+0.08%"
+        "change_str": "-0.16%"
       },
       {
         "symbol": "GBPSGD=X",
         "label": "GBP/SGD",
-        "price": 1.6604299545288086,
-        "prev_close": 1.6578400135040283,
-        "change_pct": 0.16,
+        "price": 1.6619000434875488,
+        "prev_close": 1.6611000299453735,
+        "change_pct": 0.05,
         "direction": "up",
         "price_fmt": "1.66",
-        "change_str": "+0.16%"
+        "change_str": "+0.05%"
       },
       {
         "symbol": "JPYSGD=X",
         "label": "JPY/SGD",
-        "price": 0.007969999685883522,
+        "price": 0.00795000046491623,
         "prev_close": 0.008,
-        "change_pct": -0.38,
+        "change_pct": -0.62,
         "direction": "down",
         "price_fmt": "0.01",
-        "change_str": "-0.38%"
+        "change_str": "-0.62%"
       },
       {
         "symbol": "CNYSGD=X",
         "label": "CNY/SGD",
-        "price": 0.1941000074148178,
-        "prev_close": 0.1938,
-        "change_pct": 0.15,
+        "price": 0.19439999759197235,
+        "prev_close": 0.1942,
+        "change_pct": 0.1,
         "direction": "up",
         "price_fmt": "0.19",
-        "change_str": "+0.15%"
+        "change_str": "+0.10%"
       }
     ],
     "commodities": [
@@ -562,45 +544,45 @@
         "symbol": "BZ=F",
         "label": "Brent Crude",
         "unit": "USD/bbl",
-        "price": 87.66000366210938,
-        "prev_close": 90.80000305175781,
-        "change_pct": -3.46,
+        "price": 88.98999786376953,
+        "prev_close": 90.1500015258789,
+        "change_pct": -1.29,
         "direction": "down",
-        "price_fmt": "87.66",
-        "change_str": "-3.46%"
+        "price_fmt": "88.99",
+        "change_str": "-1.29%"
       },
       {
         "symbol": "GC=F",
         "label": "Gold",
         "unit": "USD/oz",
-        "price": 3635.199951171875,
-        "prev_close": 3646.699951171875,
-        "change_pct": -0.32,
-        "direction": "down",
-        "price_fmt": "3,635.2",
-        "change_str": "-0.32%"
+        "price": 3627.10009765625,
+        "prev_close": 3603.10009765625,
+        "change_pct": 0.67,
+        "direction": "up",
+        "price_fmt": "3,627.1",
+        "change_str": "+0.67%"
       },
       {
         "symbol": "SI=F",
         "label": "Silver",
         "unit": "USD/oz",
-        "price": 42.584999084472656,
-        "prev_close": 42.42399978637695,
-        "change_pct": 0.38,
+        "price": 42.625,
+        "prev_close": 41.553001403808594,
+        "change_pct": 2.58,
         "direction": "up",
-        "price_fmt": "42.58",
-        "change_str": "+0.38%"
+        "price_fmt": "42.62",
+        "change_str": "+2.58%"
       },
       {
         "symbol": "NG=F",
         "label": "Nat. Gas",
         "unit": "USD/MMBtu",
-        "price": 2.9779999256134033,
-        "prev_close": 3.444000005722046,
-        "change_pct": -13.53,
+        "price": 2.743000030517578,
+        "prev_close": 2.986999988555908,
+        "change_pct": -8.17,
         "direction": "down",
-        "price_fmt": "2.98",
-        "change_str": "-13.53%"
+        "price_fmt": "2.74",
+        "change_str": "-8.17%"
       }
     ],
     "crypto": [
@@ -608,23 +590,23 @@
         "symbol": "BTC-USD",
         "label": "Bitcoin",
         "unit": "USD",
-        "price": 48776.94140625,
-        "prev_close": 49297.64453125,
-        "change_pct": -1.06,
+        "price": 49137.7109375,
+        "prev_close": 49236.98828125,
+        "change_pct": -0.2,
         "direction": "down",
-        "price_fmt": "48,777",
-        "change_str": "-1.06%"
+        "price_fmt": "49,138",
+        "change_str": "-0.20%"
       },
       {
         "symbol": "ETH-USD",
         "label": "Ethereum",
         "unit": "USD",
-        "price": 1563.300048828125,
-        "prev_close": 1578.08056640625,
-        "change_pct": -0.94,
-        "direction": "down",
-        "price_fmt": "1,563.3",
-        "change_str": "-0.94%"
+        "price": 1581.0,
+        "prev_close": 1577.5526123046875,
+        "change_pct": 0.22,
+        "direction": "up",
+        "price_fmt": "1,581.0",
+        "change_str": "+0.22%"
       }
     ]
   },
